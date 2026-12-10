@@ -1,0 +1,106 @@
+[
+  {
+    "step_id": "hook:1",
+    "chapter": "hook",
+    "step": 1,
+    "start_ms": 0,
+    "dur_ms": 8075,
+    "text": "You ask AI the same question three times, and it can give you three answers — the punctuation differs, and by the third run even the conclusion has changed."
+  },
+  {
+    "step_id": "hook:2",
+    "chapter": "hook",
+    "step": 2,
+    "start_ms": 8975,
+    "dur_ms": 15800,
+    "text": "This isn't a bug. It isn't \"thinking\"; it's rolling a die — once for every word it says. This operation is called sampling: draw one from a table and append it. So when you use AI to write copy, edit code, or fill in forms, whether the result is stable all depends on how that die turns."
+  },
+  {
+    "step_id": "mech:1",
+    "chapter": "mech",
+    "step": 1,
+    "start_ms": 25675,
+    "dur_ms": 12626,
+    "text": "Each time it computes only one thing: how likely each next word is. You say \"The weather today is really,\" and it computes a table — \"good\" 60%, \"not bad\" just under 20%, \"hot\" 10%, and everything else combined only 10%."
+  },
+  {
+    "step_id": "mech:2",
+    "chapter": "mech",
+    "step": 2,
+    "start_ms": 39201,
+    "dur_ms": 9825,
+    "text": "Pick one, append it, reread the whole sentence, compute the next word. So if the first die leans a little, the path drifts further and further — one step off, every step off."
+  },
+  {
+    "step_id": "knob:1",
+    "chapter": "knob",
+    "step": 1,
+    "start_ms": 49926,
+    "dur_ms": 9150,
+    "text": "If you want it to behave, there are knobs to turn. The first is called temperature; it controls how sharp this table is — literally: low temperature, sharp table."
+  },
+  {
+    "step_id": "knob:2",
+    "chapter": "knob",
+    "step": 2,
+    "start_ms": 59976,
+    "dur_ms": 13226,
+    "text": "At low temperature, \"good\" is 95%, almost no suspense; at high temperature the table is flattened, \"hot\" also gets a 10% chance, and the language starts to run wild. The same compliment: this time it says \"really nice,\" next time it gives you \"hot enough to fry an egg.\""
+  },
+  {
+    "step_id": "knob:3",
+    "chapter": "knob",
+    "step": 3,
+    "start_ms": 74102,
+    "dur_ms": 12600,
+    "text": "The second knob is more direct: keep only the small set whose cumulative probability reaches 90%, and cut off the entire long tail behind it so it can't improvise. It's called top-p, and that p is the probability line."
+  },
+  {
+    "step_id": "turn:1",
+    "chapter": "turn",
+    "step": 1,
+    "start_ms": 87602,
+    "dur_ms": 6725,
+    "text": "Sounds like if you turn temperature to zero and always pick the highest-scoring word, the output should be identical every time."
+  },
+  {
+    "step_id": "turn:2",
+    "chapter": "turn",
+    "step": 2,
+    "start_ms": 95227,
+    "dur_ms": 9100,
+    "text": "It isn't. The server batches your request together with other people's requests. With one more person in the batch, the order of addition changes."
+  },
+  {
+    "step_id": "turn:3",
+    "chapter": "turn",
+    "step": 3,
+    "start_ms": 105227,
+    "dur_ms": 10700,
+    "text": "The last digit differs by a little, and the word that should have been \"good\" slips to \"not bad.\" From that one word on, everything after it drifts, and you end up on two completely different paths."
+  },
+  {
+    "step_id": "turn:4",
+    "chapter": "turn",
+    "step": 4,
+    "start_ms": 116827,
+    "dur_ms": 10950,
+    "text": "Someone took the same question, temperature zero, and ran it 1000 times, getting 80 different answers. The first 102 words were identical; divergence began at word 103."
+  },
+  {
+    "step_id": "fix:1",
+    "chapter": "fix",
+    "step": 1,
+    "start_ms": 128677,
+    "dur_ms": 13200,
+    "text": "So stability isn't something you tune; it's something you verify. Editing code, running tests, filling in forms: push temperature to 0–0.2, then add a validation step — let it write, let the program judge correctness, rerun on failure, and don't expect one-shot correctness."
+  },
+  {
+    "step_id": "fix:2",
+    "chapter": "fix",
+    "step": 2,
+    "start_ms": 142777,
+    "dur_ms": 14950,
+    "text": "Brainstorming titles, naming things: the opposite — set temperature to 0.8 or above, ask for ten at once, and you pick. Don't turn temperature and top-p together. Back to those three answers at the start — it makes a legal choice at every step; the choice has to stay in your hands."
+  }
+]
