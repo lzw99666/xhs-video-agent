@@ -1,0 +1,111 @@
+/* 03 · 每一轮都要重发整本账 —— 类前缀 r10- */
+.r10-top {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.r10-kick {
+  font-family: var(--font-mono);
+  font-size: 24px;
+  letter-spacing: 0.14em;
+  color: var(--text-mute);
+}
+
+.r10-h2 {
+  margin: 0;
+  font-family: var(--font-display-cn);
+  font-size: 76px;
+  line-height: 1.14;
+  color: var(--text);
+}
+
+.r10-h2 em {
+  font-style: normal;
+  color: var(--accent);
+}
+
+.r10-wrap {
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 22px;
+}
+
+.r10-strip {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  padding-bottom: 34px;
+}
+
+.r10-chip {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 12px 10px;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 18px;
+  background: var(--surface-2);
+  border: var(--bw-1) solid var(--rule);
+}
+
+.r10-chip-3 {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+}
+
+.r10-chip-n {
+  font-family: var(--font-mono);
+  font-size: 18px;
+  color: var(--text-faint);
+}
+
+.r10-chip-3 .r10-chip-n {
+  color: var(--accent);
+}
+
+.r10-chip-t {
+  font-family: var(--font-display-cn);
+  font-size: 21px;
+  line-height: 1.25;
+  color: var(--text);
+}
+
+.r10-arrow {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  font-family: var(--font-mono);
+  font-size: 21px;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+}
+
+.r10-arrow::before {
+  content: "↓ ";
+  font-size: 22px;
+}
+
+.r10-shot {
+  width: 100%;
+  height: 520px;
+  flex: 0 0 auto;
+}
+
+.r10-shot .sf-body > img {
+  object-fit: contain;
+}
+
+.r10-shot .sf-url {
+  min-width: 0;
+}

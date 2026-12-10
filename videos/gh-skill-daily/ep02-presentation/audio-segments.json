@@ -1,0 +1,194 @@
+[
+  {
+    "chapter": "hook",
+    "step": 1,
+    "text": "AI 写代码总翻车？大佬把压箱底技能开源了。",
+    "audio": "hook/1.mp3"
+  },
+  {
+    "chapter": "hook",
+    "step": 2,
+    "text": "mattpocock skills，MIT 开源，TS 大佬 Matt Pocock 写。",
+    "audio": "hook/2.mp3"
+  },
+  {
+    "chapter": "hook",
+    "step": 3,
+    "text": "八个多月，28.5 万 star。",
+    "audio": "hook/3.mp3"
+  },
+  {
+    "chapter": "what",
+    "step": 1,
+    "text": "定位：Skills for Real Engineers，真工程用的。",
+    "audio": "what/1.mp3"
+  },
+  {
+    "chapter": "what",
+    "step": 2,
+    "text": "原话：每天真在用的 agent 技能，干真工程。",
+    "audio": "what/2.mp3"
+  },
+  {
+    "chapter": "what",
+    "step": 3,
+    "text": "核心就一句：not vibe coding，别瞎写。",
+    "audio": "what/3.mp3"
+  },
+  {
+    "chapter": "what",
+    "step": 4,
+    "text": "对你，写代码前先帮你立规矩。",
+    "audio": "what/4.mp3"
+  },
+  {
+    "chapter": "what",
+    "step": 5,
+    "text": "不是网上抄的，来自作者点 agents 目录。",
+    "audio": "what/5.mp3"
+  },
+  {
+    "chapter": "install",
+    "step": 1,
+    "text": "一行命令装，是插件，装完自更新不过期。",
+    "audio": "install/1.mp3"
+  },
+  {
+    "chapter": "install",
+    "step": 2,
+    "text": "主流编辑器都能装，npx 一行。",
+    "audio": "install/2.mp3"
+  },
+  {
+    "chapter": "install",
+    "step": 3,
+    "text": "进仓库跑斜杠 setup-matt-pocock-skills 接工作流。",
+    "audio": "install/3.mp3"
+  },
+  {
+    "chapter": "install",
+    "step": 4,
+    "text": "setup 问三件事：issue 跟踪器、ticket 标签、文档存哪。",
+    "audio": "install/4.mp3"
+  },
+  {
+    "chapter": "tree",
+    "step": 1,
+    "text": "看结构：点 agents、claude 插件、文档，两百多文件。",
+    "audio": "tree/1.mp3"
+  },
+  {
+    "chapter": "tree",
+    "step": 2,
+    "text": "点 agents 是私藏：架构决策记录、变更提案。",
+    "audio": "tree/2.mp3"
+  },
+  {
+    "chapter": "tree",
+    "step": 3,
+    "text": "点 claude 插件有 plugin.json，自动更新。",
+    "audio": "tree/3.mp3"
+  },
+  {
+    "chapter": "tree",
+    "step": 4,
+    "text": "技能在 skills 下，工程类和效率类。",
+    "audio": "tree/4.mp3"
+  },
+  {
+    "chapter": "tree",
+    "step": 5,
+    "text": "结构清楚，挑自己要的搬就行。",
+    "audio": "tree/5.mp3"
+  },
+  {
+    "chapter": "tdd",
+    "step": 1,
+    "text": "重点技能斜杠 tdd，测试驱动，红绿循环。",
+    "audio": "tdd/1.mp3"
+  },
+  {
+    "chapter": "tdd",
+    "step": 2,
+    "text": "红：先写失败测试，跑一下看它红。",
+    "audio": "tdd/2.mp3"
+  },
+  {
+    "chapter": "tdd",
+    "step": 3,
+    "text": "绿：写最少代码跑过。",
+    "audio": "tdd/3.mp3"
+  },
+  {
+    "chapter": "tdd",
+    "step": 4,
+    "text": "自学翻车多半没测试，tdd 正好治。",
+    "audio": "tdd/4.mp3"
+  },
+  {
+    "chapter": "align",
+    "step": 1,
+    "text": "斜杠 grill-me：动手前让 agent 追问需求，先对齐，最火。",
+    "audio": "align/1.mp3"
+  },
+  {
+    "chapter": "align",
+    "step": 2,
+    "text": "斜杠 grill-with-docs：边追问边建共享语言。",
+    "audio": "align/2.mp3"
+  },
+  {
+    "chapter": "align",
+    "step": 3,
+    "text": "斜杠 diagnosing-bugs：出错按阶段查。",
+    "audio": "align/3.mp3"
+  },
+  {
+    "chapter": "align",
+    "step": 4,
+    "text": "斜杠 to-spec：动手前考你碰哪些模块。",
+    "audio": "align/4.mp3"
+  },
+  {
+    "chapter": "foryou",
+    "step": 1,
+    "text": "对你：自学 AI 写代码的，这套正对痛点。",
+    "audio": "foryou/1.mp3"
+  },
+  {
+    "chapter": "foryou",
+    "step": 2,
+    "text": "最有用三个：tdd、diagnosing-bugs、grill-me。",
+    "audio": "foryou/2.mp3"
+  },
+  {
+    "chapter": "foryou",
+    "step": 3,
+    "text": "大实话：得先会用 Cursor 或 Claude Code。",
+    "audio": "foryou/3.mp3"
+  },
+  {
+    "chapter": "verdict",
+    "step": 1,
+    "text": "顺手安利斜杠 improve-codebase-architecture，定期扫库。",
+    "audio": "verdict/1.mp3"
+  },
+  {
+    "chapter": "verdict",
+    "step": 2,
+    "text": "值不值？免费开源、自更新不过期、可改可组合。",
+    "audio": "verdict/2.mp3"
+  },
+  {
+    "chapter": "verdict",
+    "step": 3,
+    "text": "去哪找？搜 mattpocock skills 就有，不贴链接。",
+    "audio": "verdict/3.mp3"
+  },
+  {
+    "chapter": "verdict",
+    "step": 4,
+    "text": "我是 Ziv，明天继续。",
+    "audio": "verdict/4.mp3"
+  }
+]

@@ -1,0 +1,250 @@
+/**
+ * Headless recording driver for personal-agent-compare (vertical / 小红书).
+ *
+ * Project-local copy of tools/record/record.mjs — repointed to THIS project:
+ *   • port 5174 (this project's vite dev server)
+ *   • output → <project>/raw-vertical
+ *   • STORAGE_KEY presentation-cursor-v10 (matches useStepper.ts bump)
+ *   • TOTAL_STEPS = 39 (hook 3 + cue 10 + dots 8 + muse 8 + grok 6 + closing 4)
+ *
+ * Why this exists: the runtime advances on `audio.ended` + 200ms, so the
+ * ONLY reliable way to get a perfectly synced master is to let the real
+ * browser drive the timing. Playwright records the *video* (no audio), and
+ * we rebuild the audio track afterwards from the per-step mp3s using the
+ * *actual* step transition timestamps measured inside the page.
+ *
+ * Output:
+ *   <outDir>/video.webm   — silent 1080x1440 capture
+ *   <outDir>/marks.json   — { t0, start, marks: [{id, t}], total }
+ *                           all in ms on the page's performance.now() clock
+ */
+import { createRequire } from "module";
+const require = createRequire(import.meta.url);
+const { chromium } = require("D:/workbuddy_project/video/tools/record/node_modules/playwright-core");
+import { mkdir, readdir, rename, writeFile } from "node:fs/promises";
+import path from "node:path";
+
+const CHROME =
+  "C:/Program Files/Google/Chrome/Application/chrome.exe";
+
+/**
+ * VARIANT=vertical → 3:4 1080x1440 小红书 → raw-vertical（本项目）
+ */
+const VARIANT = process.env.VARIANT === "vertical" ? "vertical" : "wide";
+const CFG = {
+  wide: {
+    port: 5174,
+    w: 1920,
+    h: 1080,
+    out: "D:/workbuddy_project/video/videos/personal-agent-compare/raw",
+  },
+  vertical: {
+    port: 5174,
+    w: 1080,
+    h: 1440,
+    out: "D:/workbuddy_project/video/videos/personal-agent-compare/raw-vertical",
+  },
+}[VARIANT];
+
+const URL = `http://localhost:${CFG.port}/?auto=1`;
+const OUT_DIR = CFG.out;
+const STAGE_W = CFG.w;
+const STAGE_H = CFG.h;
+const STORAGE_KEY = "presentation-cursor-v10";
+const TOTAL_STEPS = 39;
+
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+const log = (...a) => console.log(`[${new Date().toISOString()}]`, ...a);
+
+await mkdir(OUT_DIR, { recursive: true });
+
+const browser = await chromium.launch({
+  executablePath: CHROME,
+  headless: true,
+  args: [
+    "--autoplay-policy=no-user-gesture-required",
+    "--force-device-scale-factor=1",
+    "--hide-scrollbars",
+    "--disable-background-timer-throttling",
+    "--disable-renderer-backgrounding",
+    "--disable-backgrounding-occluded-windows",
+  ],
+});
+
+const context = await browser.newContext({
+  viewport: { width: STAGE_W, height: STAGE_H },
+  deviceScaleFactor: 1,
+  recordVideo: { dir: OUT_DIR, size: { width: STAGE_W, height: STAGE_H } },
+});
+
+const page = await context.newPage();
+page.on("console", (m) => {
+  const t = m.text();
+  if (t.includes("audio play failed") || m.type() === "error") {
+    log("PAGE:", t);
+  }
+});
+
+log("goto", URL);
+await page.goto(URL, { waitUntil: "load" });
+
+// Force a clean start at the very first step, then reload so both the
+// stepper and the audio player mount from step 0.
+await page.evaluate(
+  (key) =>
+    localStorage.setItem(key, JSON.stringify({ chapter: 0, step: 0 })),
+  STORAGE_KEY,
+);
+await page.reload({ waitUntil: "load" });
+
+await page.evaluate(() => document.fonts.ready);
+await sleep(1200);
+log("fonts ready");
+
+// 成片里不要出现编辑态的 UI：章节进度条 / 模式切换按钮。
+await page.addStyleTag({
+  content: ".pb-hover, .at-hover { display: none !important; }",
+});
+
+// ── instrumentation ────────────────────────────────────────────────────
+await page.evaluate((key) => {
+  const w = window;
+  w.__t0 = performance.now();
+  w.__start = null;
+  w.__marks = [];
+
+  w.addEventListener(
+    "keydown",
+    (e) => {
+      if (e.key === " " && w.__start === null) w.__start = performance.now();
+    },
+    true,
+  );
+
+  let last = null;
+  w.__timer = setInterval(() => {
+    try {
+      const raw = localStorage.getItem(key);
+      if (!raw) return;
+      const c = JSON.parse(raw);
+      const id = `${c.chapter}:${c.step}`;
+      if (id !== last) {
+        last = id;
+        w.__marks.push({ id, t: performance.now() });
+      }
+    } catch {
+      /* ignore */
+    }
+  }, 16);
+}, STORAGE_KEY);
+
+const gate = await page.$(".auto-gate");
+if (!gate) throw new Error("Auto start gate not found — is ?auto=1 active?");
+
+log("pressing Space to release auto playback");
+await page.keyboard.press("Space");
+const press_node = Date.now();
+await sleep(400);
+
+// ── wait for the run to finish ──────────────────────────────────────────
+const startedAt = Date.now();
+const HARD_TIMEOUT_MS = 20 * 60 * 1000;
+let lastCount = -1;
+let stableSince = Date.now();
+let marks = [];
+
+let snapshot = { marks: [], start: null, t0: null };
+
+while (Date.now() - startedAt < HARD_TIMEOUT_MS) {
+  await sleep(2000);
+
+  let snap;
+  try {
+    snap = await page.evaluate(() => ({
+      marks: window.__marks,
+      start: window.__start,
+      t0: window.__t0,
+    }));
+  } catch (err) {
+    log("!! page died:", err.message);
+    break;
+  }
+
+  snapshot = snap;
+  marks = snap.marks;
+
+  await writeFile(
+    path.join(OUT_DIR, "marks.json"),
+    JSON.stringify(snapshot, null, 2),
+    "utf-8",
+  );
+
+  if (marks.length !== lastCount) {
+    lastCount = marks.length;
+    stableSince = Date.now();
+    log(`step ${marks.length}/${TOTAL_STEPS} — ${marks.at(-1)?.id}`);
+    continue;
+  }
+
+  const idle = Date.now() - stableSince;
+  if (marks.length >= TOTAL_STEPS && idle > 12000) {
+    log(`idle ${idle}ms after ${marks.length} marks — finishing`);
+    break;
+  }
+  if (idle > 60000) {
+    log(`stalled at ${marks.length} marks — aborting`);
+    break;
+  }
+}
+
+let final = snapshot;
+try {
+  final = await page.evaluate(() => ({
+    marks: window.__marks,
+    start: window.__start,
+    t0: window.__t0,
+  }));
+} catch {
+  log("(final evaluate failed — using last snapshot)");
+}
+
+await writeFile(
+  path.join(OUT_DIR, "marks.json"),
+  JSON.stringify(final, null, 2),
+  "utf-8",
+);
+log("marks saved:", final.marks.length, "start:", final.start);
+
+const close_node = Date.now();
+await writeFile(
+  path.join(OUT_DIR, "timing.json"),
+  JSON.stringify(
+    { press_node, close_node, page_start: final.start, page_t0: final.t0 },
+    null,
+    2,
+  ),
+  "utf-8",
+);
+log("timing saved — press→close:", (close_node - press_node) / 1000, "s");
+
+try {
+  await context.close();
+} catch (err) {
+  log("context.close failed:", err.message);
+}
+try {
+  await browser.close();
+} catch {
+  /* already gone */
+}
+
+const files = await readdir(OUT_DIR);
+const webm = files.find((f) => f.endsWith(".webm"));
+if (webm) {
+  await rename(path.join(OUT_DIR, webm), path.join(OUT_DIR, "video.webm"));
+  log("video →", path.join(OUT_DIR, "video.webm"));
+} else {
+  log("!! no .webm produced");
+}
+log("done");

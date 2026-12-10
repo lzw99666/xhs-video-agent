@@ -1,0 +1,63 @@
+.fx {
+  padding: var(--stage-pad-y) var(--stage-pad-x);
+}
+.fx-top {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.fx-kick {
+  font-family: var(--font-mono);
+  font-size: 25px;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+}
+.fx-h2 {
+  margin: 0;
+  font-family: var(--font-display-cn);
+  font-weight: 800;
+  font-size: 82px;
+  line-height: 1.08;
+  color: var(--text);
+}
+.fx-h2 em {
+  font-style: normal;
+  color: var(--accent);
+}
+.fx-main {
+  display: grid;
+  grid-template-rows: 1fr;
+  min-height: 0;
+}
+.fx-strips {
+  width: 100%;
+  height: 100%;
+}
+.fx-list {
+  height: 100%;
+  min-height: 0;
+}
+.fx-list > .viz {
+  width: 100%;
+  height: 100%;
+}
+.fx-main2 {
+  min-height: 0;
+  display: flex;
+  align-items: center;
+}
+.fx-main2 > .viz {
+  width: 100%;
+  height: 100%;
+}
+.fx-foot {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  font-family: var(--font-mono);
+  font-size: 23px;
+  color: var(--text-mute);
+}
+.fx-src {
+  color: var(--text-faint);
+}

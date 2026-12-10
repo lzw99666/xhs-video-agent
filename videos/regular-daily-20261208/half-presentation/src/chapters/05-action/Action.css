@@ -1,0 +1,31 @@
+.ac-top { flex-direction: column; align-items: flex-start; gap: 10px; }
+.ac-h2 {
+  font-family: var(--font-display-cn);
+  font-size: 70px;
+  font-weight: 900;
+  line-height: 1.12;
+}
+.ac-em { color: var(--accent); }
+
+.ac-main {
+  width: 100%;
+  justify-items: stretch;
+  align-content: center;
+}
+.ac-main > * { width: 100%; }
+.ac-main svg { width: 100%; height: 100%; display: block; }
+.ac-main .viz-dim { opacity: 0.45; }
+
+.ac-main--cards { display: grid; grid-template-rows: 1fr auto; gap: 22px; }
+.ac-main--cards > div:first-child { height: 560px; overflow: hidden; }
+
+.ac-copy { display: grid; gap: 10px; }
+.ac-copy-row {
+  background: var(--surface);
+  border: 2px dashed var(--accent-glow);
+  border-radius: 12px;
+  padding: 8px 18px;
+  font-family: var(--font-mono);
+  font-size: 26px;
+  color: var(--text);
+}

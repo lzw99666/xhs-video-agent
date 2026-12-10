@@ -1,0 +1,80 @@
+[
+  {
+    "chapter": "hook",
+    "step": 1,
+    "text": "8G 显卡跑大模型，4bit 量化省一半显存。你手里要是 8G 卡，它丢多少脑子？",
+    "audio": "hook/1.mp3"
+  },
+  {
+    "chapter": "hook",
+    "step": 2,
+    "text": "先给数：常用档 Q4，困惑度只涨 0.9%，体积剩三成。困惑度，就是猜下一个词时的意外程度。",
+    "audio": "hook/2.mp3"
+  },
+  {
+    "chapter": "define",
+    "step": 1,
+    "text": "量化，就是把模型存的每个数字，从 16 位小数，砍成 4 位整数。同样叫 4bit，Q4_K_M 的分组更细，重要层还留 6 位。",
+    "audio": "define/1.mp3"
+  },
+  {
+    "chapter": "define",
+    "step": 2,
+    "text": "像尺子从毫米刻度换成厘米刻度：量得粗了，但省三倍空间。",
+    "audio": "define/2.mp3"
+  },
+  {
+    "chapter": "define",
+    "step": 3,
+    "text": "同一张文件列表，最大的 32G，Q4 只要 4.9G。8G 卡从装不下，变成装得下。",
+    "audio": "define/3.mp3"
+  },
+  {
+    "chapter": "quality",
+    "step": 1,
+    "text": "质量呢？llama.cpp 作者 2023 年合并前拿 7B 测过，7B 就是七十亿参数。原版困惑度 5.91，Q4 是 5.96。",
+    "audio": "quality/1.mp3"
+  },
+  {
+    "chapter": "quality",
+    "step": 2,
+    "text": "差 0.9%，日常听不出来；同一模型内能比，跨模型不能比。不同模型耐压程度不一样，Q4 不是对谁都只掉 0.9%。",
+    "audio": "quality/2.mp3"
+  },
+  {
+    "chapter": "quality",
+    "step": 3,
+    "text": "同样显存，4 位的大模型，常常赢过 8 位的小模型。60B 的 4bit，30B 的 8bit，占一样多。显存不够时，先换大模型，别先降精度。",
+    "audio": "quality/3.mp3"
+  },
+  {
+    "chapter": "cliff",
+    "step": 1,
+    "text": "但 4 位是底线。再往下，Q3 涨 4%，Q2 直接涨 15%。省下的那两 G，换来答非所问。",
+    "audio": "cliff/1.mp3"
+  },
+  {
+    "chapter": "cliff",
+    "step": 2,
+    "text": "既然只能到 4 位，那 8G 卡能装多大？7B 的 Q4 约 4G，能进；14B 的 Q4 约 8G，装不下，除非挪一部分层到内存。",
+    "audio": "cliff/2.mp3"
+  },
+  {
+    "chapter": "action",
+    "step": 1,
+    "text": "所以下载认准 Q4_K_M。K 是分组压缩，M 是中等档。Ollama 默认就是它，ollama show，能看到量化等级。",
+    "audio": "action/1.mp3"
+  },
+  {
+    "chapter": "action",
+    "step": 2,
+    "text": "数字、日期、代码这类活，用 Q6 或 Q8 再核一遍。同一组测试里，Q6 只涨 0.07%，几乎无损。",
+    "audio": "action/2.mp3"
+  },
+  {
+    "chapter": "action",
+    "step": 3,
+    "text": "8G 卡跑 4bit，丢的是百分之一，不是一半。认准 Q4_K_M；真正变傻的，是为省 2G 点 Q2。省下的显存，够你把上下文开长一点。",
+    "audio": "action/3.mp3"
+  }
+]

@@ -1,0 +1,97 @@
+/* ─────────────────────────────────────────────────────────────────────
+ * x10.css — exp10 共用版式工具（前缀 `.x10-`，仅本片使用）
+ *
+ * 约定（CHAPTER-CRAFT「版式密度」）：
+ *   · 每章根节点 = `.stage-3band`：band-top 钩子行 / band-main 主视觉 / band-foot 注释
+ *   · band-main 里的具象元素用 `.viz-fill` 撑满
+ *   · 颜色 / 字体一律走 token，本文件不写 hex
+ * ───────────────────────────────────────────────────────────────────── */
+
+.x10-top {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  justify-content: center;
+}
+
+.x10-kick {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-mono);
+  font-size: 20px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--text-mute);
+}
+.x10-kick::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--accent);
+  flex: none;
+}
+
+.x10-h {
+  margin: 0;
+  font-family: var(--font-display-cn);
+  font-weight: 800;
+  font-size: 66px;
+  line-height: 1.14;
+  letter-spacing: -0.015em;
+  color: var(--text);
+}
+.x10-h em {
+  font-style: normal;
+  color: var(--accent);
+}
+
+.x10-foot {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  font-family: var(--font-mono);
+  font-size: 21px;
+  letter-spacing: 0.03em;
+  color: var(--text-mute);
+  padding-bottom: 6px;
+}
+.x10-foot .x10-src {
+  font-size: 18px;
+  color: var(--text-faint);
+  text-align: right;
+}
+
+/* 未点亮项：默认 .viz-dim 0.32 在暖米底上读不清，抬到 0.55 */
+.x10-scene .viz-dim {
+  opacity: 0.55;
+}
+
+/* 主视觉面板：给"高但不满"的图形一个满高容器（边框即内容边界） */
+.x10-panel {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 22px;
+  padding: 26px 22px;
+  border: 1px solid var(--rule);
+  border-radius: 36px;
+  background: var(--surface);
+  box-shadow: var(--card-shadow);
+}
+.x10-panel > svg {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+}
+.x10-panel-note {
+  font-family: var(--font-mono);
+  font-size: 21px;
+  line-height: 1.4;
+  color: var(--text-mute);
+  text-align: center;
+}

@@ -1,0 +1,133 @@
+.lh-scene .band-top {
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  gap: 6px;
+}
+.lh-scene .lh-h {
+  font-family: var(--font-display-cn);
+  font-size: 100px;
+  line-height: 1.06;
+  letter-spacing: -0.02em;
+  margin: 0;
+  max-width: 940px;
+}
+.lh-scene .lh-h em {
+  font-style: normal;
+  color: var(--accent);
+}
+.lh-scene .lh-h2 {
+  font-family: var(--font-display-en);
+  font-size: 100px;
+  line-height: 1;
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}
+.lh-scene .lh-h2 em {
+  font-style: normal;
+  font-size: 60px;
+  color: var(--text-mute);
+}
+
+/* 拍 1：长文档 + 中段被看不见 */
+.lh-scene .lh-doc {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+.lh-scene .lh-doc > .viz {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.lh-scene .lh-blind {
+  position: absolute;
+  left: 7%;
+  right: 7%;
+  top: 50%;
+  height: 19%;
+  background: var(--surface);
+  border-top: 3px dashed var(--rule);
+  border-bottom: 3px dashed var(--rule);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 30px;
+}
+.lh-scene .lh-blind-tag {
+  font-family: var(--font-mono);
+  font-size: 24px;
+  align-self: flex-start;
+  padding-top: 10px;
+  letter-spacing: 0.14em;
+  color: var(--text-faint);
+}
+.lh-scene .lh-blind-word {
+  font-family: var(--font-display-cn);
+  font-size: 72px;
+  color: var(--text-mute);
+  letter-spacing: 0.06em;
+}
+
+/* 拍 2：论文图 + 三格数字 */
+.lh-scene .lh-split {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-rows: 1fr auto;
+  gap: 22px;
+  min-height: 0;
+}
+.lh-scene .lh-shot {
+  position: relative;
+  margin: 0;
+  min-height: 0;
+}
+.lh-scene .lh-shot img {
+  position: absolute;
+  inset: 0 0 34px 0;
+  width: 100%;
+  height: calc(100% - 34px);
+  object-fit: contain;
+  border-radius: var(--r-card);
+  border: var(--bw-1) solid var(--rule);
+  background: var(--surface-2);
+}
+.lh-scene .lh-shot figcaption {
+  position: absolute;
+  left: 4px;
+  bottom: 0;
+}
+.lh-scene .lh-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+.lh-scene .lh-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 14px 20px;
+  border-radius: var(--r-card);
+  background: var(--surface-2);
+  border: var(--bw-1) solid var(--rule);
+}
+.lh-scene .lh-stat--on {
+  border-color: var(--accent);
+}
+.lh-scene .lh-stat--on .hero-num {
+  color: var(--accent);
+}
+.lh-scene .lh-stat--base {
+  border-style: dashed;
+}
+.lh-scene .lh-stat .hero-num {
+  font-size: 46px;
+}
+.lh-scene .lh-stat-k {
+  font-family: var(--font-body);
+  font-size: 22px;
+  color: var(--text-mute);
+}

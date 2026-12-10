@@ -1,0 +1,152 @@
+/* 04 · 三个动作 —— 类前缀 f9- */
+.f9-top {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.f9-kick {
+  font-family: var(--font-mono);
+  font-size: 24px;
+  letter-spacing: 0.16em;
+  color: var(--text-mute);
+}
+
+.f9-h2 {
+  margin: 0;
+  font-family: var(--font-display-cn);
+  font-size: 78px;
+  line-height: 1.14;
+  color: var(--text);
+}
+
+.f9 em {
+  font-style: normal;
+  color: var(--accent);
+}
+
+/* 上下堆叠：主视觉 + 真实截图 / 事实行 */
+.f9-lay {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.f9-term {
+  flex: 1 1 auto;
+  min-height: 0;
+}
+
+.f9-term > svg {
+  width: 100%;
+  height: 100%;
+}
+
+.f9-shot {
+  flex: 0 0 auto;
+  height: 300px;
+}
+
+.f9-facts {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 18px;
+}
+
+.f9-fact {
+  display: flex;
+  align-items: baseline;
+  gap: 24px;
+  padding: 16px 22px;
+  border-left: 4px solid var(--accent);
+  background: var(--surface-2);
+  border-radius: 4px 12px 12px 4px;
+}
+
+.f9-fact-k {
+  flex: 0 0 150px;
+  font-family: var(--font-mono);
+  font-size: 24px;
+  color: var(--text-faint);
+  letter-spacing: 0.06em;
+}
+
+.f9-fact-v {
+  font-family: var(--font-display-cn);
+  font-size: 38px;
+  color: var(--text);
+}
+
+/* 草稿纸 */
+.f9-paper {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  gap: 20px;
+  padding: 44px 48px;
+  background: var(--surface-2);
+  border: var(--bw-1) solid var(--rule);
+  border-radius: 20px;
+}
+
+.f9-line {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 30px 26px;
+  border-radius: 12px;
+  background: var(--surface-3);
+}
+
+.f9-line.is-bad {
+  border: 3px solid var(--accent);
+  background: var(--accent-soft, var(--surface-3));
+}
+
+.f9-no {
+  font-family: var(--font-mono);
+  font-size: 28px;
+  color: var(--text-faint);
+}
+
+.f9-line code {
+  font-family: var(--font-mono);
+  font-size: 44px;
+  color: var(--text);
+  letter-spacing: 0.01em;
+}
+
+.f9-bad {
+  margin-left: auto;
+  font-family: var(--font-display-cn);
+  font-size: 28px;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.f9-stack {
+  height: 100%;
+  width: 94%;
+  margin: 0 auto;
+}
+
+.f9-foot {
+  justify-content: space-between;
+  gap: 20px;
+  font-size: 25px;
+  color: var(--text-mute);
+}
+
+.f9-src {
+  font-family: var(--font-mono);
+  font-size: 21px;
+  color: var(--text-faint);
+  white-space: nowrap;
+}

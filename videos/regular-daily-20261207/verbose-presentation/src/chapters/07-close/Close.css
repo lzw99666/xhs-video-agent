@@ -1,0 +1,49 @@
+.cl-top { flex-direction: column; align-items: flex-start; gap: 12px; }
+.cl-h2 {
+  font-family: var(--font-display-cn);
+  font-size: 68px;
+  font-weight: 900;
+  line-height: 1.14;
+}
+.cl-em { color: var(--accent); }
+.cl-warn { color: #b4432c; }
+
+.cl-main {
+  width: 100%;
+  display: grid;
+  grid-template-rows: auto auto minmax(0, 1fr);
+  gap: 10px;
+  align-content: center;
+}
+.cl-list { width: 100%; height: 600px; }
+.cl-list svg { width: 100%; height: 100%; }
+
+.cl-rule { display: flex; flex-direction: column; gap: 14px; padding: 40px 10px 0; }
+.cl-rule-head { font-size: 32px; color: var(--text-mute); }
+.cl-rule-track { position: relative; height: 10px; border-radius: 5px; background: var(--rule); margin: 70px 10px 34px; }
+.cl-tick { position: absolute; top: -8px; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; }
+.cl-tick::before { content: ""; width: 3px; height: 26px; background: var(--text-faint); border-radius: 2px; }
+.cl-tick em {
+  position: absolute;
+  top: 34px;
+  font-style: normal;
+  font-family: var(--font-mono);
+  font-size: 24px;
+  color: var(--text-mute);
+}
+.cl-tick--hit::before { background: var(--accent); height: 52px; }
+.cl-tick--hit em { color: var(--accent); font-weight: 800; font-size: 34px; top: 60px; }
+.cl-word {
+  font-family: var(--font-display-cn);
+  font-size: 64px;
+  font-weight: 900;
+  color: var(--text);
+  text-align: center;
+  margin-top: 40px;
+}
+.cl-mag { width: 100%; height: 320px; opacity: 0.92; }
+.cl-mag svg { width: 100%; height: 100%; }
+.cl-main .viz-dim { opacity: 0.62; }
+
+.cl-main { justify-items: stretch; }
+.cl-main > * { width: 100%; }

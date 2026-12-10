@@ -1,0 +1,27 @@
+.qhk-scene .qhk-h {
+  font-family: var(--font-display-cn);
+  font-size: 96px;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  margin: 16px 0 0;
+  max-width: 900px;
+}
+.qhk-scene .qhk-h em {
+  font-family: var(--font-display-en);
+  font-style: italic;
+  color: var(--accent);
+}
+.qhk-scene .qhk-h2 {
+  font-family: var(--font-display-cn);
+  font-size: 84px;
+  line-height: 1.1;
+  margin: 14px 0 0;
+}
+.qhk-scene .qhk-h2::after {
+  content: "";
+  display: block;
+  width: 120px;
+  height: 6px;
+  margin-top: 18px;
+  background: var(--accent);
+}

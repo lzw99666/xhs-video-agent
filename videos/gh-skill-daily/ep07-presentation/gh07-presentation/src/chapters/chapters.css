@@ -1,0 +1,1711 @@
+/* ─────────────────────────────────────────────────────────────────────
+ * chapters.css —— 本片 8 章共用的小零件
+ *   只用主题 token 取色，不硬编码 hex。
+ *   类名统一 `g-` 前缀，避开 base.css 的 .row / .col / .card 等原语。
+ * ───────────────────────────────────────────────────────────────────── */
+
+.g-spacer {
+  flex: 1;
+}
+
+.g-kicker {
+  font-family: var(--font-mono);
+  font-size: 26px;
+  letter-spacing: 0.08em;
+  color: var(--text-mute);
+}
+
+.g-mono {
+  font-family: var(--font-mono);
+  font-size: 26px;
+  color: var(--text-mute);
+}
+
+.g-title-xl {
+  font-family: var(--font-display-cn);
+  font-weight: 800;
+  font-size: 96px;
+  line-height: 1.12;
+  letter-spacing: -0.01em;
+  color: var(--text);
+  margin: 0;
+}
+
+.g-title-lg {
+  font-family: var(--font-display-cn);
+  font-weight: 750;
+  font-size: 62px;
+  line-height: 1.2;
+  color: var(--text);
+  margin: 0;
+}
+
+.g-title-md {
+  font-family: var(--font-display-cn);
+  font-weight: 700;
+  font-size: 46px;
+  line-height: 1.3;
+  color: var(--text);
+  margin: 0;
+}
+
+.g-accent {
+  color: var(--accent);
+}
+
+.g-foot-note {
+  font-family: var(--font-body);
+  font-size: 28px;
+  line-height: 1.5;
+  color: var(--text-mute);
+}
+
+.g-foot-note strong {
+  color: var(--text-2);
+  font-weight: 600;
+}
+
+/* ── 窗口框（GitHub 风）── */
+.g-window {
+  width: 100%;
+  border: 1px solid var(--chrome-frame);
+  border-radius: var(--r-window);
+  background: var(--surface);
+  overflow: hidden;
+  box-shadow: var(--shadow-window);
+}
+
+.g-winbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 62px;
+  padding: 0 26px;
+  background: var(--chrome-bar);
+  border-bottom: 1px solid var(--chrome-line);
+}
+
+.g-winbar i {
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: var(--text-faint);
+  display: block;
+}
+
+.g-winbar span {
+  margin-left: 14px;
+  font-family: var(--font-mono);
+  font-size: 22px;
+  color: var(--text-mute);
+}
+
+.g-shot {
+  display: block;
+  width: 100%;
+  object-fit: contain;
+  background: var(--surface);
+}
+
+/* ── 数据行 ── */
+.g-data {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+}
+
+.g-data-row {
+  display: flex;
+  align-items: baseline;
+  gap: 20px;
+  border-top: 1px solid var(--rule);
+  padding-top: 14px;
+}
+
+.g-data-row .k {
+  font-family: var(--font-mono);
+  font-size: 24px;
+  color: var(--text-mute);
+  min-width: 150px;
+}
+
+.g-data-row .v {
+  font-family: var(--font-mono);
+  font-size: 44px;
+  font-weight: 600;
+  color: var(--text);
+  letter-spacing: -0.02em;
+}
+
+.g-data-row .v.hi {
+  color: var(--accent);
+}
+
+/* ── chip ── */
+.g-chips {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.g-chip {
+  font-family: var(--font-body);
+  font-size: 26px;
+  color: var(--text-2);
+  background: var(--surface-3);
+  border: 1px solid var(--rule);
+  border-radius: var(--r-pill);
+  padding: 12px 28px;
+  white-space: nowrap;
+}
+
+.g-chip.on {
+  color: var(--accent);
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+/* ── 覆盖式角标（SRC n）── */
+.g-src {
+  position: absolute;
+  font-family: var(--font-mono);
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #06131f;
+  background: var(--accent);
+  border-radius: 6px;
+  padding: 6px 12px;
+  box-shadow: 0 0 0 3px rgba(47, 129, 247, 0.25);
+}
+
+.g-src.dim {
+  background: var(--surface-3);
+  color: var(--text-2);
+  box-shadow: none;
+}
+
+/* ── 代码行卡 ── */
+.g-codepill {
+  font-family: var(--font-mono);
+  font-size: 26px;
+  color: var(--text-2);
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--accent);
+  border-radius: 6px;
+  padding: 16px 24px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
+
+/* ── 两栏判断 ── */
+.g-two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  width: 100%;
+}
+
+.g-panel {
+  background: var(--surface-2);
+  border: 1px solid var(--rule);
+  border-radius: var(--r-card);
+  padding: 32px 30px;
+  min-height: 0;
+}
+
+.g-panel h4 {
+  margin: 0 0 22px;
+  font-family: var(--font-display-cn);
+  font-size: 34px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.g-panel ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.g-panel li {
+  font-family: var(--font-body);
+  font-size: 30px;
+  line-height: 1.35;
+  color: var(--text-2);
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.g-mark {
+  font-family: var(--font-mono);
+  font-size: 30px;
+  line-height: 1.1;
+}
+
+.g-mark.yes { color: var(--pos); }
+.g-mark.no { color: var(--neg); }
+
+/* ── CTA ── */
+.g-cta {
+  font-family: var(--font-display-cn);
+  font-weight: 800;
+  font-size: 66px;
+  line-height: 1.25;
+  color: var(--text);
+  text-align: center;
+}
+
+.g-rule-red {
+  font-family: var(--font-body);
+  font-size: 27px;
+  line-height: 1.5;
+  color: var(--gh-red);
+}
+
+/* ── 上下堆叠（图 + 数据）── */
+.g-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+  width: 100%;
+  height: 100%;
+  justify-content: center;
+}
+
+/* ── 图 + 覆盖层容器 ── */
+.g-stage-shot {
+  position: relative;
+  width: 100%;
+  border: 1px solid var(--rule);
+  border-radius: var(--r-card);
+  overflow: hidden;
+  background: var(--surface);
+  display: grid;
+  place-items: center;
+}
+
+.g-stage-shot img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* 旧式画图线框（hook 第 2 拍）：三个空框 + 虚线 */
+.g-wire {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  width: 100%;
+}
+
+.g-wf-box {
+  width: 168px;
+  height: 108px;
+  border: 2px dashed var(--text-faint);
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  font-family: var(--font-mono);
+  font-size: 30px;
+  color: var(--text-faint);
+}
+
+.g-wf-box:nth-child(3) { transform: translateY(16px); }
+.g-wf-box:nth-child(5) { transform: translateY(-12px); }
+
+.g-wf-line {
+  width: 76px;
+  height: 0;
+  border-top: 2px dashed var(--text-faint);
+}
+
+/* hook 第 2 拍：旧的画图动作被划掉 */
+.g-wire-off {
+  opacity: 0.32;
+  text-decoration: line-through;
+  position: relative;
+}
+.g-wire-off::after {
+  content: "不用了";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  font-family: var(--font-display-cn);
+  font-size: 34px;
+  font-weight: 700;
+  color: var(--text-faint);
+  background: var(--shell);
+  padding: 4px 22px;
+  border-radius: 999px;
+}
+
+/* ── 前后对照两栏（hook 第 1 拍）── */
+.g-compare {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  /* 4:5 的截图要占满高度就别再压缩宽度：向两侧各借 40px（仍在 120px 舞台内边距里） */
+  width: calc(100% + 80px);
+  margin-left: -40px;
+}
+
+.g-cmp {
+  margin: 0;
+  border: 1px solid var(--rule);
+  border-radius: var(--r-card);
+  background: var(--surface);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.g-cmp img {
+  display: block;
+  width: 100%;
+  height: 560px;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.g-cmp figcaption {
+  font-family: var(--font-display-cn);
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--text-mute);
+  padding: 16px 22px;
+  border-top: 1px solid var(--rule);
+}
+
+.g-cmp.is-after {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px var(--accent), 0 0 0 8px rgba(47, 129, 247, 0.12);
+}
+
+.g-cmp.is-after figcaption {
+  color: var(--accent);
+}
+
+/* ── 星数行（hook 第 2 拍）── */
+.g-starline {
+  display: flex;
+  align-items: baseline;
+  gap: 20px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.g-star-num {
+  font-family: var(--hero-num-font);
+  font-size: 104px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--accent);
+  line-height: 1.05;
+}
+
+.g-star-sub {
+  font-family: var(--font-mono);
+  font-size: 28px;
+  color: var(--text-mute);
+}
+
+/* ── 设计系统规格卡（skill1 第 1 拍）── */
+.g-spec {
+  width: 100%;
+  border: 1px solid var(--rule);
+  border-radius: var(--r-card);
+  background: var(--surface-2);
+  padding: 8px 34px;
+}
+
+.g-spec-row {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  padding: 34px 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.g-spec-row:last-child {
+  border-bottom: 0;
+}
+
+.g-spec-row .k {
+  font-family: var(--font-mono);
+  font-size: 26px;
+  color: var(--text-mute);
+  min-width: 96px;
+}
+
+.g-spec-row .v {
+  font-family: var(--font-display-cn);
+  font-size: 42px;
+  font-weight: 650;
+  color: var(--text);
+}
+
+.g-swatches {
+  display: flex;
+  gap: 28px;
+}
+
+.g-sw {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.g-sw i {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  border: 2px solid rgba(240, 246, 252, 0.25);
+  display: block;
+}
+
+.g-sw em {
+  font-family: var(--font-mono);
+  font-size: 26px;
+  font-style: normal;
+  color: var(--text-2);
+}
+
+/* ── 否定卡（skill1 第 2 拍）── */
+.g-negs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  width: 100%;
+}
+
+.g-neg {
+  border: 2px solid var(--gh-red);
+  border-radius: var(--r-card);
+  background: rgba(248, 81, 73, 0.08);
+  padding: 26px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.g-neg-title {
+  font-family: var(--font-display-cn);
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.g-neg-sub {
+  font-family: var(--font-body);
+  font-size: 24px;
+  line-height: 1.4;
+  color: var(--text-mute);
+}
+
+.g-negs.is-col {
+  grid-template-columns: 1fr;
+  grid-auto-rows: 1fr;
+  height: 100%;
+}
+
+.g-neg {
+  justify-content: center;
+}
+
+/* ─────────────────────────────────────────────────────────────────────
+ * ep05 新增：两栏版式 / 真实截图条 / 提问卡 / 路由对比 / 图例
+ * ───────────────────────────────────────────────────────────────────── */
+
+/* 两栏：左图右信息 */
+.g-split {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 26px;
+  width: 100%;
+  align-items: center;
+}
+
+.g-split-wide {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 26px;
+  width: 100%;
+  align-items: center;
+}
+
+/* 真实截图盒（保比例、带描边） */
+.g-shot-box {
+  border: 1px solid var(--rule);
+  border-radius: var(--r-card);
+  overflow: hidden;
+  background: var(--surface);
+  display: grid;
+  place-items: center;
+  width: 100%;
+}
+
+.g-shot-box img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* 截图条（横条，用来当证据，不当主角） */
+.g-shot-strip {
+  border: 1px solid var(--rule);
+  border-radius: var(--r-card);
+  overflow: hidden;
+  background: var(--surface);
+  width: 100%;
+}
+
+.g-shot-strip img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* 提问行（hook 第 1 拍） */
+.g-ask-line {
+  font-family: var(--font-body);
+  font-size: 34px;
+  line-height: 1.4;
+  color: var(--text-2);
+  margin: 0;
+  text-align: center;
+}
+
+/* 引用卡（what 第 1 拍：抽出那一行） */
+.g-quote-card {
+  background: var(--surface-2);
+  border: 1px solid var(--rule);
+  border-left: 6px solid var(--accent);
+  border-radius: var(--r-card);
+  padding: 34px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.g-quote-tag {
+  font-family: var(--font-mono);
+  font-size: 24px;
+  color: var(--text-mute);
+  letter-spacing: 0.06em;
+}
+
+.g-quote-en {
+  font-family: var(--font-mono);
+  font-size: 34px;
+  line-height: 1.35;
+  color: var(--accent);
+  margin: 0;
+  word-break: break-word;
+}
+
+.g-quote-cn {
+  font-family: var(--font-display-cn);
+  font-size: 42px;
+  font-weight: 700;
+  color: var(--text);
+  margin: 0;
+}
+
+/* 图例（tree 第 1 拍：三个有用目录） */
+.g-legend {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.g-legend-row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  border: 1px solid var(--rule);
+  border-radius: var(--r-card);
+  background: var(--surface-2);
+  padding: 22px 24px;
+}
+
+.g-legend-row.is-on {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.g-legend-k {
+  font-family: var(--font-mono);
+  font-size: 30px;
+  color: var(--accent);
+}
+
+.g-legend-row:not(.is-on) .g-legend-k {
+  color: var(--text-mute);
+}
+
+.g-legend-v {
+  font-family: var(--font-display-cn);
+  font-size: 34px;
+  font-weight: 650;
+  color: var(--text);
+}
+
+/* 路由对比（skill1 第 2 拍） */
+.g-ask-stage {
+  display: flex;
+  flex-direction: column;
+  gap: 34px;
+  width: 100%;
+  align-items: center;
+}
+
+.g-ask-card {
+  border: 2px solid var(--accent);
+  border-radius: var(--r-card);
+  background: var(--surface-2);
+  padding: 30px 34px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+}
+
+.g-ask-tag {
+  font-family: var(--font-mono);
+  font-size: 24px;
+  color: var(--text-mute);
+  letter-spacing: 0.06em;
+}
+
+.g-ask-text {
+  margin: 0;
+  font-family: var(--font-display-cn);
+  font-size: 46px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--text);
+}
+
+.g-route {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 26px;
+  width: 100%;
+  position: relative;
+}
+
+.g-route-arrow {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 0;
+  height: 0;
+  border-left: 18px solid transparent;
+  border-right: 18px solid transparent;
+  border-bottom: 30px solid var(--accent);
+  rotate: 90deg;
+}
+
+.g-skill-card {
+  border: 1px solid var(--rule);
+  border-radius: var(--r-card);
+  background: var(--surface-2);
+  padding: 28px 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.g-skill-card.is-right {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px var(--accent), 0 0 0 10px var(--accent-soft);
+}
+
+.g-skill-card.is-wrong {
+  opacity: 0.45;
+  text-decoration: line-through;
+  text-decoration-color: var(--neg);
+  text-decoration-thickness: 3px;
+}
+
+.g-skill-name {
+  font-family: var(--font-mono);
+  font-size: 38px;
+  color: var(--text);
+}
+
+.g-skill-card.is-right .g-skill-name {
+  color: var(--accent);
+}
+
+.g-skill-sub {
+  font-family: var(--font-body);
+  font-size: 28px;
+  color: var(--text-mute);
+  text-decoration: none;
+}
+
+.g-skill-badge {
+  font-family: var(--font-mono);
+  font-size: 24px;
+  letter-spacing: 0.08em;
+  padding: 6px 16px;
+  border-radius: var(--r-pill);
+  border: 1px solid var(--rule);
+  align-self: flex-start;
+  color: var(--text-mute);
+}
+
+.g-skill-card.is-right .g-skill-badge {
+  color: var(--pos);
+  border-color: var(--pos);
+}
+
+.g-noise-line {
+  font-family: var(--font-mono);
+  font-size: 30px;
+  color: var(--text-2);
+  margin: 0;
+  text-align: center;
+}
+
+/* 判断面板：绿 / 灰 */
+.g-panel.is-yes {
+  border-color: var(--pos);
+}
+
+.g-panel.is-no {
+  opacity: 0.72;
+}
+
+/* ep05 全局修正：深色主题下 0.32 的"未点亮"几乎看不见 → 抬到 0.6
+   （viz.css 由组件导入，晚于本文件 → 必须提高优先级才能覆盖） */
+.band-main .viz-dim {
+  opacity: 0.8;
+}
+
+.band-main .viz-dim text {
+  fill: var(--text-2);
+}
+
+/* ── 终端（自绘：viz 库的 Terminal 在深色主题下反色，命令过长会溢出）── */
+.g-term {
+  width: 100%;
+  border: 1px solid var(--rule);
+  border-radius: var(--r-window);
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.g-term-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 88px;
+  padding: 0 30px;
+  background: var(--surface-2);
+  border-bottom: 1px solid var(--rule);
+}
+
+.g-term-bar i {
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background: var(--text-faint);
+  display: block;
+}
+
+.g-term-bar span {
+  margin-left: 16px;
+  font-family: var(--font-mono);
+  font-size: 26px;
+  color: var(--text-mute);
+}
+
+.g-term-body {
+  padding: 40px 34px 46px;
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+.g-term-line {
+  display: flex;
+  align-items: baseline;
+  gap: 18px;
+  font-family: var(--font-mono);
+  font-size: 32px;
+  line-height: 1.35;
+  color: var(--text-2);
+  word-break: break-all;
+}
+
+.g-term-line .p {
+  color: var(--accent);
+  flex: none;
+}
+
+.g-term-line.is-hi {
+  color: var(--accent);
+}
+
+/* ── 三个数字块（hook 第 2 拍）── */
+.g-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  width: 100%;
+}
+
+.g-stat {
+  border: 1px solid var(--rule);
+  border-radius: var(--r-card);
+  background: var(--surface-2);
+  padding: 26px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.g-stat.is-on {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.g-stat .n {
+  font-family: var(--hero-num-font);
+  font-size: 56px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--text);
+  line-height: 1.1;
+}
+
+.g-stat.is-on .n {
+  color: var(--accent);
+}
+
+.g-stat .l {
+  font-family: var(--font-mono);
+  font-size: 24px;
+  color: var(--text-mute);
+}
+
+/* 两栏判断撑满中部 */
+.g-two.is-tall {
+  height: auto;
+  align-items: stretch;
+}
+
+.g-two.is-tall .g-panel {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+  min-height: 620px;
+}
+
+.g-two.is-tall .g-panel h4 {
+  font-size: 48px;
+  margin-bottom: 30px;
+}
+
+.g-two.is-tall .g-panel li {
+  font-size: 36px;
+  gap: 18px;
+}
+
+.g-two.is-tall .g-mark {
+  font-size: 36px;
+}
+
+/* ── ep06 布局修正：band-main 的 grid 轨道默认按 max-content，
+   导致 width:100% 的子元素退化成图片原始宽度（截图只占中间一小块）。
+   这里把轨道锁成 1fr，并让直接子元素撑满。 ── */
+.band-main {
+  grid-template-columns: minmax(0, 1fr);
+}
+.band-main > * {
+  width: 100%;
+}
+
+/* ══════════════════════════════════════════════════════════════════════
+ * ep07 · 仓库名 scientific-agent-skills
+ * ══════════════════════════════════════════════════════════════════════ */
+
+/* hook 第 1 拍：大字 + 带红章的引文堆 */
+.g-hook {
+  display: grid;
+  grid-template-columns: 1.18fr 0.82fr;
+  gap: 26px;
+  width: 100%;
+  height: 100%;
+  align-items: center;
+}
+
+.g-hook-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+.g-hook-title span {
+  display: block;
+}
+
+.g-hook-title {
+  margin: 0;
+  font-family: var(--font-display-cn);
+  font-weight: 850;
+  font-size: 86px;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--text);
+  word-break: keep-all;
+}
+
+.g-hook-sub {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 32px;
+  line-height: 1.45;
+  color: var(--text-mute);
+}
+
+.g-doc-wrap {
+  position: relative;
+  width: 100%;
+  height: 92%;
+  min-height: 520px;
+}
+
+.g-doc-wrap .viz {
+  width: 100%;
+  height: 100%;
+}
+
+.g-stamp {
+  position: absolute;
+  font-family: var(--font-display-cn);
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: var(--gh-red);
+  border: 4px solid var(--gh-red);
+  border-radius: 8px;
+  padding: 8px 18px;
+  background: rgba(13, 17, 23, 0.82);
+  transform: rotate(-12deg);
+  box-shadow: 0 0 0 6px rgba(248, 81, 73, 0.12);
+}
+
+.g-stamp.s1 { top: 20%; left: 6%; }
+.g-stamp.s2 { bottom: 16%; right: 2%; transform: rotate(9deg); }
+
+/* 真实截图：当证据时裁到内容区，不留大片空白 */
+.g-shot-tall {
+  height: 100%;
+  max-height: 760px;
+}
+
+.g-shot-tall img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top left;
+}
+
+.g-shot-crop {
+  max-height: 620px;
+}
+
+.g-shot-crop img {
+  width: 100%;
+  height: 100%;
+  max-height: 620px;
+  object-fit: cover;
+  object-position: top center;
+}
+
+/* 大号百分比 */
+.g-big-num {
+  font-family: var(--hero-num-font);
+  font-size: 150px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: var(--accent);
+}
+
+.g-big-num span {
+  font-size: 84px;
+  margin-left: 4px;
+}
+
+.g-big-note {
+  margin: 0 0 8px;
+  font-family: var(--font-body);
+  font-size: 28px;
+  line-height: 1.45;
+  color: var(--text-mute);
+}
+
+/* 文件夹 / 说明书 */
+.g-folder-box {
+  width: 100%;
+  max-height: 720px;
+}
+
+.g-folder-box .viz {
+  width: 100%;
+  height: 100%;
+}
+
+.g-spec {
+  width: 100%;
+  border: 1px solid var(--rule);
+  border-radius: var(--r-card);
+  background: var(--surface-2);
+  padding: 10px 34px;
+}
+
+.g-spec-row {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 34px 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.g-spec-row:last-child { border-bottom: 0; }
+
+.g-spec-row .k {
+  font-family: var(--font-mono);
+  font-size: 24px;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+}
+
+.g-spec-row .v {
+  font-family: var(--font-display-cn);
+  font-size: 40px;
+  font-weight: 650;
+  color: var(--text);
+}
+
+/* 安装 */
+.g-term-box {
+  width: 100%;
+  max-height: 640px;
+}
+
+.g-term-box .viz {
+  width: 100%;
+  height: 100%;
+}
+
+/* 七道门 */
+.g-gates {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+  width: 100%;
+}
+
+.g-gate {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-family: var(--font-mono);
+  font-size: 27px;
+  color: var(--text-2);
+  border: 1px solid var(--rule);
+  border-left: 5px solid var(--rule);
+  border-radius: 6px;
+  background: var(--surface-2);
+  padding: 18px 22px;
+}
+
+.g-gate.on {
+  border-left-color: var(--accent);
+  color: var(--text);
+  background: var(--accent-soft);
+}
+
+.g-gate i {
+  font-style: normal;
+  font-size: 22px;
+  color: var(--text-faint);
+  min-width: 34px;
+}
+
+.g-gate.on i { color: var(--accent); }
+
+.g-side {
+  width: 100%;
+  height: 74%;
+  align-self: center;
+}
+
+.g-side .viz { width: 100%; height: 100%; }
+
+/* 数据库网格 */
+.g-dbgrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  width: 100%;
+}
+
+.g-db {
+  font-family: var(--font-mono);
+  font-size: 24px;
+  color: var(--text-2);
+  text-align: center;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  background: var(--surface-2);
+  padding: 22px 8px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.g-db:nth-child(1),
+.g-db:nth-child(5) {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--text);
+}
+
+/* 统计时间轴 + 红框 */
+.g-rail-box {
+  width: 100%;
+  height: 300px;
+}
+
+.g-rail-box .viz { width: 100%; height: 100%; }
+
+.g-note-red {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border: 2px solid var(--gh-red);
+  border-radius: var(--r-card);
+  background: rgba(248, 81, 73, 0.08);
+  padding: 34px 36px;
+}
+
+.g-note-k {
+  font-family: var(--font-mono);
+  font-size: 22px;
+  letter-spacing: 0.08em;
+  color: var(--gh-red);
+}
+
+.g-note-t {
+  font-family: var(--font-display-cn);
+  font-size: 54px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--text);
+}
+
+.g-note-s {
+  font-family: var(--font-body);
+  font-size: 28px;
+  color: var(--text-mute);
+}
+
+/* 谁该装 */
+.g-fit {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+
+.g-fit-tag {
+  font-family: var(--font-mono);
+  font-size: 24px;
+  letter-spacing: 0.1em;
+  color: var(--text-mute);
+}
+
+.g-fit-tag.yes { color: var(--pos); }
+
+.g-fit .viz { width: 100%; flex: 1; min-height: 0; }
+
+.g-panel-note {
+  margin: 24px 0 0;
+  font-family: var(--font-body);
+  font-size: 24px;
+  line-height: 1.45;
+  color: var(--text-mute);
+}
+
+/* 收口 */
+.g-final-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.g-final-title {
+  margin: 0;
+  font-family: var(--font-display-cn);
+  font-size: 96px;
+  font-weight: 850;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+
+.g-final-sub {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 32px;
+  color: var(--text-mute);
+}
+
+/* 仓库全名卡 + 开关 */
+.g-repo-box {
+  width: 100%;
+  height: 360px;
+}
+
+.g-repo-box .viz { width: 100%; height: 100%; }
+
+.g-switch-wrap {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  border: 1px solid var(--rule);
+  border-radius: var(--r-card);
+  background: var(--surface-2);
+  padding: 22px 26px;
+}
+
+.g-switch-k {
+  font-family: var(--font-mono);
+  font-size: 24px;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.g-switches {
+  display: grid;
+  grid-template-columns: repeat(15, 1fr);
+  gap: 10px;
+  width: 100%;
+}
+
+.g-sw {
+  height: 26px;
+  border-radius: 6px;
+  background: var(--surface-3);
+  border: 1px solid var(--rule);
+  display: block;
+}
+
+.g-sw.on {
+  background: var(--accent);
+  border-color: var(--accent);
+  box-shadow: 0 0 0 4px var(--accent-soft);
+}
+
+.g-og {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  width: 100%;
+}
+
+.g-og img {
+  width: 62%;
+  border: 1px solid var(--rule);
+  border-radius: var(--r-card);
+  display: block;
+}
+
+.g-og span {
+  font-family: var(--font-mono);
+  font-size: 22px;
+  color: var(--text-mute);
+}
+
+/* band-main 的直接子级撑满，避免 SVG 退化成固有比例、上下留大条空色 */
+.band-main > .g-split,
+.band-main > .g-hook,
+.band-main > .g-stack,
+.band-main > .g-two {
+  height: 100%;
+}
+.band-main > .g-split { align-items: stretch; }
+.band-main > .g-split > .viz { height: 100%; }
+.g-split-wide2 { grid-template-columns: 1.42fr 0.58fr; }
+
+/* ── 布局修正：竖版舞台里，方形元素单挂撑满，横向元素成对/上下叠 ── */
+.g-hook {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+}
+
+.g-hook-title { font-size: 96px; }
+
+.g-doc-wrap { height: 520px; min-height: 0; width: 100%; }
+
+.g-shot-hero {
+  width: 100%;
+  max-height: 600px;
+  position: relative;
+}
+
+.g-shot-hero img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.g-flow-box {
+  width: 700px;
+  height: 860px;
+  margin: 0 auto;
+}
+
+.g-flow-box.short {
+  width: 440px;
+  height: 520px;
+}
+
+.g-folder-box {
+  width: 100%;
+  height: 660px;
+  max-height: none;
+}
+
+.g-folder-box .viz { width: 100%; height: 100%; }
+
+.g-spec { margin-top: 4px; }
+
+.g-mag-corner {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  width: 190px;
+  height: 190px;
+  background: rgba(1, 4, 9, 0.72);
+  border: 1px solid var(--rule);
+  border-radius: var(--r-card);
+}
+
+.g-mag-corner .viz { width: 100%; height: 100%; }
+
+.g-flow3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  width: 100%;
+}
+
+.g-flow3-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border: 1px solid var(--rule);
+  border-radius: var(--r-card);
+  background: var(--surface-2);
+  padding: 22px 24px;
+}
+
+.g-flow3-item.is-on {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.g-flow3-item .n {
+  font-family: var(--font-mono);
+  font-size: 22px;
+  color: var(--text-faint);
+}
+
+.g-flow3-item.is-on .n { color: var(--accent); }
+
+.g-flow3-item .t {
+  font-family: var(--font-display-cn);
+  font-size: 34px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.g-flow3-item .s {
+  font-family: var(--font-mono);
+  font-size: 20px;
+  color: var(--text-mute);
+}
+
+/* 七道门：两列 + 侧栏 */
+.g-gate-layout {
+  display: grid;
+  grid-template-columns: 1fr 250px;
+  gap: 26px;
+  width: 100%;
+  height: 100%;
+  align-items: center;
+}
+
+.g-gates {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.g-gate {
+  font-size: 23px;
+  padding: 20px 18px;
+  gap: 14px;
+}
+
+.g-gate-side {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.g-gate-side .viz {
+  width: 220px;
+  height: 220px;
+}
+
+.g-gate-note {
+  font-family: var(--font-mono);
+  font-size: 20px;
+  color: var(--text-mute);
+  text-align: center;
+}
+
+.g-gate-note.hi { color: var(--accent); }
+
+/* 数据库：4 列 */
+.g-dbgrid { grid-template-columns: repeat(4, 1fr); }
+
+.g-db {
+  font-size: 22px;
+  padding: 18px 6px;
+}
+
+.g-rail-box { height: 360px; }
+
+.g-note-red { padding: 30px 34px; }
+
+/* 谁该装：整宽清单 */
+.g-list-box {
+  width: 860px;
+  height: 760px;
+  margin: 0 auto;
+}
+
+.g-list-box .viz { width: 100%; height: 100%; }
+
+/* 收口 */
+.g-final {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+  height: 100%;
+  justify-content: center;
+}
+
+.g-final-head {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 24px;
+  align-items: center;
+}
+
+.g-loop-box { width: 300px; height: 300px; }
+
+.g-loop-box .viz { width: 100%; height: 100%; }
+
+.g-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.g-action {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  border: 1px solid var(--rule);
+  border-radius: var(--r-card);
+  background: var(--surface-2);
+  padding: 24px 26px;
+}
+
+.g-action .n {
+  font-family: var(--font-mono);
+  font-size: 24px;
+  color: var(--accent);
+}
+
+.g-action .t {
+  font-family: var(--font-display-cn);
+  font-size: 34px;
+  font-weight: 650;
+  color: var(--text);
+}
+
+.g-repo-box { height: 350px; }
+
+.g-og img { width: 58%; }
+
+/* 卡片网格在竖版里别被压扁 */
+.g-repo-box .viz { height: 100%; }
+
+/* viz 里裸文本默认黑 → 深色主题要补默认填充（内联 fill 的仍优先） */
+.band-main .viz text { fill: var(--text); }
+
+/* 修正：说明章文件夹缩半、七道门不许溢出、仓库卡横向两列 */
+.g-folder-box.sm { height: 380px; }
+.g-spec-row { padding: 26px 0; }
+.g-spec-row .v { font-size: 36px; }
+.g-gate-layout { grid-template-columns: minmax(0, 1fr) 250px; }
+.g-gates { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.g-gate {
+  font-size: 20px;
+  padding: 26px 16px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.g-gate i { min-width: 26px; font-size: 20px; }
+.g-repo-box { height: 640px; }
+.g-rail-box { height: 400px; }
+.g-final-title { font-size: 104px; }
+.g-loop-box { width: 330px; height: 330px; }
+.g-action { padding: 32px 26px; }
+
+/* 说明章：文件夹放大、三条规格压紧 */
+.g-folder-box.sm { height: 600px; }
+.g-spec-row { padding: 16px 0; gap: 6px; }
+.g-spec-row .k { font-size: 22px; }
+.g-spec-row .v { font-size: 32px; }
+
+/* 七道门：长域名换行、门更高 */
+.g-gate {
+  font-size: 19px;
+  padding: 30px 16px;
+  white-space: normal;
+  word-break: break-all;
+  line-height: 1.25;
+  min-height: 104px;
+}
+
+/* 收口第 2 拍：仓库名大卡 + 放大镜 + 开关 */
+.g-repo-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border: 1px solid var(--rule);
+  border-left: 6px solid var(--accent);
+  border-radius: var(--r-card);
+  background: var(--surface-2);
+  padding: 30px 32px;
+}
+
+.g-repo-k {
+  font-family: var(--font-mono);
+  font-size: 22px;
+  letter-spacing: 0.08em;
+  color: var(--text-mute);
+}
+
+.g-repo-name {
+  font-family: var(--font-mono);
+  font-size: 40px;
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--accent);
+  word-break: break-all;
+}
+
+.g-repo-old {
+  font-family: var(--font-body);
+  font-size: 26px;
+  color: var(--text-2);
+}
+
+.g-last-row {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  gap: 24px;
+  align-items: center;
+}
+
+.g-last-mag { width: 260px; height: 260px; }
+.g-last-mag .viz { width: 100%; height: 100%; }
+
+.g-repo-name { font-size: 34px; }
+.g-last-row { grid-template-columns: 300px minmax(0, 1fr); }
+.g-last-mag { width: 300px; height: 300px; }
+.g-switch-wrap { padding: 34px 28px; }
+
+.g-shot-free {
+  width: 100%;
+  border: 1px solid var(--rule);
+  border-radius: var(--r-card);
+  overflow: hidden;
+  background: var(--surface);
+}
+
+.g-shot-free img { display: block; width: 100%; height: auto; }
+
+.g-gate-layout { height: 780px; }
+.g-gates { height: 100%; grid-auto-rows: 1fr; }
+.g-gate { align-items: center; }
+
+/* 七道门：域名 + 用途 */
+.g-gate { flex-direction: column; align-items: flex-start; gap: 6px; position: relative; }
+.g-gate i { position: absolute; left: 14px; top: 12px; }
+.g-gate b { font: inherit; font-weight: 600; color: inherit; padding-left: 34px; }
+.g-gate em { font-style: normal; font-family: var(--font-body); font-size: 20px; color: var(--text-mute); padding-left: 34px; }
+
+/* 树第 2 拍：统计行压缩 */
+.g-stats { gap: 14px; }
+.g-stat { padding: 18px 20px; }
+.g-stat .n { font-size: 44px; }
+.g-stat .l { font-size: 22px; }
+
+/* 收口补充 */
+.g-close-note {
+  display: flex;
+  align-items: baseline;
+  gap: 20px;
+  border-top: 1px solid var(--rule);
+  padding-top: 18px;
+}
+.g-close-num { font-family: var(--hero-num-font); font-size: 64px; color: var(--accent); }
+.g-close-t { font-family: var(--font-body); font-size: 30px; color: var(--text-2); }
+.g-foot-note { font-size: 24px; }
+.g-rail-box { height: 450px; }
+.g-note-red { padding: 40px 36px; }
+.g-mag-corner { left: 12px; right: auto; }

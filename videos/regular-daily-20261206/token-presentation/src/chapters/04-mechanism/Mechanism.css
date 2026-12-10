@@ -1,0 +1,238 @@
+.mc .band-top {
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  gap: 8px;
+}
+.mc-h2 {
+  font-family: var(--font-display-cn);
+  font-size: 64px;
+  line-height: 1.06;
+  margin: 0;
+}
+.mc-em {
+  color: var(--accent);
+}
+.mc-arrow {
+  color: var(--text-faint);
+}
+
+/* ── step 0 ── */
+.mc-split {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-rows: auto auto;
+  gap: 22px;
+  align-content: center;
+}
+.mc-clip {
+  margin: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.mc-clip img {
+  width: 100%;
+  height: auto;
+  max-height: 560px;
+  object-fit: contain;
+  object-position: center;
+  border-radius: 14px;
+  border: 3px solid var(--rule);
+  background: var(--surface-2);
+}
+.mc-chunks {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.mc-chunk {
+  flex: 1 1 0;
+  text-align: center;
+  padding: 14px 0;
+  border-radius: 16px;
+  background: var(--accent);
+  color: var(--surface-2);
+  font-family: var(--font-display-en);
+  font-weight: 800;
+  font-size: 58px;
+  letter-spacing: 0.01em;
+  opacity: 0;
+  transform: translateY(16px);
+  animation: mc-pop 480ms cubic-bezier(0.22, 1.2, 0.36, 1) forwards;
+}
+.mc-chunk-note {
+  flex: 0 0 auto;
+  font-family: var(--font-mono);
+  font-size: 18px;
+  color: var(--text-mute);
+}
+@keyframes mc-pop {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ── step 1 ── */
+.mc-term {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  gap: 20px;
+}
+.mc-terminal {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+}
+.mc-terms {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+.mc-termcard {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 18px 24px;
+  border-radius: 20px;
+  background: var(--surface);
+  border: 3px solid var(--rule);
+}
+.mc-termcard--on {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+.mc-termcard-v {
+  font-family: var(--font-display-cn);
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+/* ── step 2 ── */
+.mc-cost {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  gap: 16px;
+  align-content: center;
+}
+.mc-bars { max-height: 660px; }
+.mc-bars {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+}
+.mc-costcards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.mc-costcard {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 18px 22px;
+  border-radius: 18px;
+  background: var(--surface);
+  border: 3px solid var(--rule);
+}
+.mc-costcard--on {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+.mc-costcard-k {
+  font-family: var(--font-display-cn);
+  font-size: 30px;
+  font-weight: 800;
+}
+.mc-costcard-d {
+  font-family: var(--font-body);
+  font-size: 22px;
+  color: var(--text-2);
+}
+
+/* ── step 3 ── */
+.mc-boxes {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-rows: auto auto;
+  gap: 26px;
+  align-content: center;
+  align-items: stretch;
+}
+.mc-boxrow {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 20px;
+  min-height: 0;
+}
+.mc-box {
+  position: relative;
+  flex: 1 1 0;
+  max-width: 240px;
+  height: 340px;
+  border-radius: 14px 14px 20px 20px;
+  background: var(--surface);
+  border: 4px solid var(--text);
+  display: grid;
+  place-items: center;
+  gap: 4px;
+  opacity: 0;
+  animation: mc-rise 560ms cubic-bezier(0.22, 1.2, 0.36, 1) forwards;
+}
+.mc-box-lid {
+  position: absolute;
+  top: -18px;
+  left: -8px;
+  right: -8px;
+  height: 26px;
+  border-radius: 10px;
+  background: var(--text);
+}
+.mc-box-id {
+  font-family: var(--font-mono);
+  font-size: 54px;
+  font-weight: 700;
+  color: var(--text);
+}
+.mc-box-hidden {
+  font-family: var(--font-display-en);
+  font-size: 26px;
+  color: var(--text-faint);
+  text-decoration: line-through;
+}
+@keyframes mc-rise {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.mc-boxnote {
+  display: grid;
+  grid-template-columns: 130px minmax(0, 1fr);
+  gap: 20px;
+  align-items: center;
+}
+.mc-boxnote-t {
+  font-family: var(--font-display-cn);
+  font-size: 38px;
+  font-weight: 700;
+  color: var(--text-2);
+}
+.mc-mag {
+  width: 130px;
+  height: 130px;
+}

@@ -1,0 +1,64 @@
+/* 01 · hook —— 前缀 .hk- */
+.hk-top {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.hk-kick {
+  font-family: var(--font-mono);
+  font-size: 22px;
+  letter-spacing: 0.16em;
+  color: var(--text-mute);
+  white-space: nowrap;
+}
+
+.hk-h1 {
+  font-family: var(--font-display-cn);
+  font-size: 96px;
+  line-height: 1.1;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  color: var(--text);
+  margin: 0;
+}
+
+.hk-h2 {
+  font-family: var(--font-display-cn);
+  font-size: 66px;
+  line-height: 1.15;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--text);
+  margin: 0;
+}
+
+.hk-h1 em,
+.hk-h2 em {
+  font-style: normal;
+  color: var(--accent);
+}
+
+.hk-foot {
+  justify-content: space-between;
+  font-family: var(--font-body);
+  font-size: 26px;
+  color: var(--text-2);
+}
+
+.hk-src {
+  font-family: var(--font-mono);
+  font-size: 20px;
+  color: var(--text-faint);
+}
+
+.hk-vf {
+  width: 100%;
+  height: 100%;
+}
+
+/* 首帧即封面：三根柱统一实色，别用软色（信息流里太淡） */
+.hk .viz rect.viz-grow {
+  fill: var(--accent) !important;
+  opacity: 0.9;
+}

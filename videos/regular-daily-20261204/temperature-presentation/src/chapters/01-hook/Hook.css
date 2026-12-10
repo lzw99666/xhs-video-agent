@@ -1,0 +1,158 @@
+.tk-hook .band-top {
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  gap: 6px;
+}
+.tk-hook .tk-h1 {
+  font-family: var(--font-display-cn);
+  font-size: 108px;
+  line-height: 1.04;
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+.tk-hook .tk-h1 em {
+  font-style: normal;
+  color: var(--accent);
+}
+.tk-hook .tk-h2 {
+  font-family: var(--font-display-cn);
+  font-size: 80px;
+  line-height: 1;
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}
+.tk-hook .tk-h2 em {
+  font-style: normal;
+  color: var(--accent);
+}
+
+/* 拍 1：同一句提问 + 三次回答 */
+.tk-answers {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 26px;
+  padding-top: 10px;
+}
+.tk-q {
+  align-self: center;
+  font-family: var(--font-display-cn);
+  font-size: 34px;
+  color: var(--text-2);
+  background: var(--surface-3);
+  border-radius: 999px;
+  padding: 12px 36px;
+  margin-bottom: 6px;
+}
+.tk-ans {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+.tk-run {
+  flex: 0 0 92px;
+  font-family: var(--font-mono);
+  font-size: 20px;
+  letter-spacing: 0.06em;
+  color: var(--text-faint);
+  text-align: right;
+}
+.tk-bubble {
+  flex: 1 1 auto;
+  font-family: var(--font-display-cn);
+  font-size: 42px;
+  line-height: 1.35;
+  color: var(--text);
+  background: var(--surface);
+  border: 3px solid var(--accent-soft);
+  border-left: 10px solid var(--accent);
+  border-radius: 22px;
+  padding: 22px 30px;
+}
+.tk-ans:nth-child(4) .tk-bubble {
+  border-left-color: var(--text-faint);
+  background: var(--surface-3);
+}
+
+/* 拍 2：实验截图 + 两个大数字 */
+.tk-split {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-rows: 1fr 260px;
+  gap: 22px;
+}
+.tk-shot {
+  margin: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  position: relative;
+}
+.tk-shot img {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: cover;
+  object-position: 50% 0%;
+  border-radius: 18px;
+  border: 2px solid var(--rule);
+  background: var(--surface);
+}
+.tk-shot figcaption {
+  font-size: 20px;
+  color: var(--text-mute);
+}
+.tk-mag {
+  position: absolute;
+  right: -6px;
+  bottom: 54px;
+  width: 210px;
+  height: 210px;
+  background: var(--surface);
+  border-radius: 50%;
+  box-shadow: 0 12px 30px rgba(67, 48, 43, 0.16);
+}
+.tk-mag .viz {
+  width: 100%;
+  height: 100%;
+}
+.tk-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+.tk-stat {
+  background: var(--surface);
+  border: 2px solid var(--rule);
+  border-radius: 22px;
+  padding: 20px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+}
+.tk-stat--on {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+.tk-stat-n {
+  font-family: var(--font-display-en);
+  font-size: 84px;
+  line-height: 1;
+  font-weight: 800;
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+}
+.tk-stat--on .tk-stat-n {
+  color: var(--accent);
+}
+.tk-stat-k {
+  font-size: 24px;
+  color: var(--text-2);
+}

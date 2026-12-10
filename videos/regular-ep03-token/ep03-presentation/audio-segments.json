@@ -1,0 +1,104 @@
+[
+  {
+    "chapter": "hook",
+    "step": 1,
+    "text": "你每次调 AI，其实都在烧一样东西——Token。但你大概率从没见过它长什么样，也不知道它怎么扣你钱。它就像 AI 时代的水电煤，看不见，却一直在计费。",
+    "audio": "hook/1.mp3"
+  },
+  {
+    "chapter": "hook",
+    "step": 2,
+    "text": "我是 Ziv，中国地质大学，非科班，正在自学 AI。今天用两分钟，把 Token 这件事讲明白，顺便教你几招真能省钱的。看完这篇，你至少知道账单是怎么算出来的。",
+    "audio": "hook/2.mp3"
+  },
+  {
+    "chapter": "what",
+    "step": 1,
+    "text": "先说结论：Token 不是字母，也不是单词，它是模型「切文本」的最小单位——模型眼里的「字数」。你发出的每个字，模型都得先切成 Token 才读得懂。",
+    "audio": "what/1.mp3"
+  },
+  {
+    "chapter": "what",
+    "step": 2,
+    "text": "而且不同语言切法不一样。英文常按词片切，像 Unbelievable 可能被劈成 Un + believable 两三块；中文基本按字或词，一个汉字往往就占一个 Token。所以同样一句中文，切出来的块常常比英文多。",
+    "audio": "what/2.mp3"
+  },
+  {
+    "chapter": "what",
+    "step": 3,
+    "text": "所以同一个意思，中文的 Token 数常常比英文多。这也就是为什么同样一段话，你用中文问，账单会比用英文贵一点。别小看这点差价，长文本会把它放大。",
+    "audio": "what/3.mp3"
+  },
+  {
+    "chapter": "cost",
+    "step": 1,
+    "text": "那它跟你有啥关系？最直接的就是：各家 API 都是按 Token 算钱的，不是按你敲的字数。你以为在聊天，其实在按量计费。",
+    "audio": "cost/1.mp3"
+  },
+  {
+    "chapter": "cost",
+    "step": 2,
+    "text": "你看到的报价大多是「每 1K Token 多少钱」。你每发一句、AI 每回一句，都在累计消耗。有的模型输入便宜、输出贵，所以让 AI 少说废话也能省。",
+    "audio": "cost/2.mp3"
+  },
+  {
+    "chapter": "cost",
+    "step": 3,
+    "text": "而且上下文越长越贵——你前面聊的所有历史，模型都得重新读一遍，全算 Token。所以长对话越聊越烧钱，是真的，不是错觉。",
+    "audio": "cost/3.mp3"
+  },
+  {
+    "chapter": "window",
+    "step": 1,
+    "text": "这就牵出第二个概念：上下文窗口。简单说，就是模型一次能「看见」的 Token 上限。常见从几 K 到几十 K 不等。",
+    "audio": "window/1.mp3"
+  },
+  {
+    "chapter": "window",
+    "step": 2,
+    "text": "你的 system 设定、你们的聊天历史、你这次发的内容，再加上它要生成的回答，全都要塞进这个窗口。窗口越大，能记住的越多，但也越贵。",
+    "audio": "window/2.mp3"
+  },
+  {
+    "chapter": "window",
+    "step": 3,
+    "text": "塞太满会怎样？最早的对话会被截掉，模型就「失忆」了——明明前面说过的事，它转头就忘。这就是为什么有时候 AI 越聊越糊涂。",
+    "audio": "window/3.mp3"
+  },
+  {
+    "chapter": "save",
+    "step": 1,
+    "text": "讲完原理，上点真能用的。省 Token，第一招：把 system prompt 里的废话和重复指令删干净。模型不用读多余的话，自然就省。",
+    "audio": "save/1.mp3"
+  },
+  {
+    "chapter": "save",
+    "step": 2,
+    "text": "第二招：长文档别整篇丢进去，先摘要再喂。几千字的资料，先压成几百字重点，Token 直接砍一大半。这是我最常用的省法。",
+    "audio": "save/2.mp3"
+  },
+  {
+    "chapter": "save",
+    "step": 3,
+    "text": "第三招：同一个会话别无限累积历史，聊清楚一段就开新会话。别让旧废话一直占着窗口烧钱。三招加起来，账单能肉眼可见地降。",
+    "audio": "save/3.mp3"
+  },
+  {
+    "chapter": "count",
+    "step": 1,
+    "text": "想心里有数，就去看各家官方的 tokenizer 在线工具，粘一段文字就能看到切成了几个 Token。不用装软件，网页打开就能试。",
+    "audio": "count/1.mp3"
+  },
+  {
+    "chapter": "count",
+    "step": 2,
+    "text": "如果你在写代码调 API，返回结果里通常带一个 usage 字段，prompt_tokens 和 completion_tokens 写得清清楚楚。不同模型切法也不同，值得对比看看。",
+    "audio": "count/2.mp3"
+  },
+  {
+    "chapter": "ending",
+    "step": 1,
+    "text": "所以 Token 这事，懂了不难，但真能帮你少花冤枉钱。我是 Ziv，AI 这么大，一次啃一口。下期聊 Temperature，为什么同一问题 AI 答案忽灵忽傻。",
+    "audio": "ending/1.mp3"
+  }
+]

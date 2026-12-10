@@ -1,0 +1,148 @@
+.ev .band-top {
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  gap: 8px;
+}
+.ev-h2 {
+  font-family: var(--font-display-cn);
+  font-size: 66px;
+  line-height: 1.06;
+  margin: 0;
+}
+.ev-em {
+  color: var(--accent);
+}
+
+/* ── step 0: two verdict cards + paper strip ── */
+.ev-wrap {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-rows: auto auto;
+  align-content: center;
+  gap: 22px;
+  gap: 18px;
+}
+.ev-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+.ev-card {
+  position: relative;
+  border-radius: 26px;
+  padding: 26px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  background: var(--surface);
+  border: 3px solid var(--rule);
+  overflow: hidden;
+  min-height: 470px;
+}
+.ev-card--yes {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+.ev-card--no {
+  filter: saturate(0.6);
+}
+.ev-card-k {
+  color: var(--text-mute);
+}
+.ev-card-v {
+  font-family: var(--font-display-en);
+  font-weight: 800;
+  font-size: 120px;
+  line-height: 0.95;
+  color: var(--accent);
+}
+.ev-card--no .ev-card-v {
+  color: var(--text-faint);
+}
+.ev-card-t {
+  font-family: var(--font-display-cn);
+  font-size: 34px;
+  font-weight: 700;
+  color: var(--text);
+}
+.ev-mag {
+  position: absolute;
+  right: 18px;
+  bottom: 10px;
+  width: 190px;
+  height: 190px;
+}
+.ev-clip {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.ev-clip img {
+  width: 100%;
+  height: auto;
+  max-height: 300px;
+  object-fit: contain;
+  object-position: left;
+  border-radius: 10px;
+  border: 2px solid var(--rule);
+  background: var(--surface-2);
+}
+
+/* ── step 1: pipeline + note ── */
+.ev-pipe {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr);
+  gap: 26px;
+  align-items: center;
+}
+.ev-flow {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+}
+.ev-note {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+  padding: 30px 32px;
+  border-radius: 26px;
+  align-self: stretch;
+  justify-content: center;
+  background: var(--surface);
+  border: 3px solid var(--rule);
+}
+.ev-note-v {
+  font-family: var(--font-display-cn);
+  font-weight: 800;
+  font-size: 74px;
+  line-height: 1.05;
+  color: var(--text);
+}
+.ev-note-s {
+  font-family: var(--font-body);
+  font-size: 26px;
+  line-height: 1.45;
+  color: var(--text-2);
+}
+
+.ev-ids {
+  display: flex;
+  gap: 12px;
+  margin-top: 18px;
+}
+.ev-ids span {
+  flex: 1 1 0;
+  text-align: center;
+  padding: 12px 0;
+  border-radius: 12px;
+  border: 2px dashed var(--text-faint);
+  font-family: var(--font-mono);
+  font-size: 30px;
+  color: var(--text-2);
+}

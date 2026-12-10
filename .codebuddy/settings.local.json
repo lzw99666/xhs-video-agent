@@ -1,0 +1,5 @@
+{
+  "model": "deepseek-v4.1-flash",
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": ["xiaohongshu"]
+}

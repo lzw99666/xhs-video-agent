@@ -1,0 +1,423 @@
+/* d06.css —— reg-daily-20261106 六章共用样式（前缀 d06-，颜色字体全走 token） */
+
+.d06-scene {
+  width: 100%;
+  height: 100%;
+}
+
+.d06-scene .band-top {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.d06-kick {
+  font-family: var(--font-mono);
+  font-size: 25px;
+  letter-spacing: 0.12em;
+  color: var(--text-mute);
+  white-space: nowrap;
+}
+
+.d06-h1 {
+  margin: 6px 0 0;
+  font-family: var(--font-display-cn);
+  font-weight: 800;
+  font-size: 78px;
+  line-height: 1.08;
+  letter-spacing: -0.01em;
+  color: var(--text);
+}
+
+.d06-h1.sm {
+  font-size: 62px;
+}
+
+.d06-h1 em {
+  font-style: normal;
+  color: var(--accent);
+}
+
+.d06-foot {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  width: 100%;
+  font-size: 25px;
+  line-height: 1.4;
+  color: var(--text-2);
+}
+
+.d06-src {
+  font-family: var(--font-mono);
+  font-size: 18px;
+  color: var(--text-faint);
+  white-space: nowrap;
+}
+
+/* ── 中部：主视觉容器 ── */
+.d06-main {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: stretch;
+}
+
+.band-main.two {
+  grid-template-columns: 1fr 1fr;
+  gap: 26px;
+  place-items: stretch;
+}
+
+.d06-main.two {
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  place-items: stretch;
+}
+
+/* ── 笔记卡 / 稿纸 ── */
+.d06-note {
+  position: relative;
+  padding: 34px 38px;
+  border-radius: 22px;
+  background: var(--surface-2);
+  border: 2px solid var(--rule);
+  box-shadow: 0 10px 30px rgba(67, 48, 43, 0.06);
+}
+
+.d06-note .t {
+  font-family: var(--font-display-cn);
+  font-weight: 800;
+  font-size: 34px;
+  color: var(--text);
+  margin-bottom: 14px;
+}
+
+.d06-note .b {
+  font-family: var(--font-body);
+  font-size: 25px;
+  line-height: 1.72;
+  color: var(--text-2);
+}
+
+/* ── 删除线词块 ── */
+.d06-strikes {
+  position: absolute;
+  inset: auto 0 0 0;
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding-top: 18px;
+}
+
+.d06-strike {
+  position: relative;
+  font-family: var(--font-display-cn);
+  font-weight: 700;
+  font-size: 28px;
+  padding: 8px 18px;
+  border-radius: 999px;
+  background: var(--surface-3);
+  color: var(--text-mute);
+}
+
+.d06-strike::after {
+  content: "";
+  position: absolute;
+  left: 8%;
+  right: 8%;
+  top: 52%;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--accent);
+  transform-origin: left center;
+  animation: d06-strike 520ms ease-out both;
+}
+
+@keyframes d06-strike {
+  from { transform: scaleX(0); }
+  to   { transform: scaleX(1); }
+}
+
+/* ── hero 数字 / 角标 ── */
+.d06-big {
+  position: absolute;
+  right: 2%;
+  top: 2%;
+  font-family: var(--font-display-en);
+  font-weight: 800;
+  font-size: 128px;
+  line-height: 1;
+  color: var(--accent);
+  letter-spacing: -0.03em;
+}
+
+.d06-big small {
+  font-size: 44px;
+  font-weight: 700;
+}
+
+.d06-mark {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  max-width: 46%;
+  font-family: var(--font-display-cn);
+  font-weight: 700;
+  font-size: 27px;
+  line-height: 1.5;
+  color: var(--text);
+  padding: 16px 20px;
+  border-left: 6px solid var(--accent);
+  background: var(--accent-soft);
+  border-radius: 0 14px 14px 0;
+}
+
+/* ── 分割条（词性） ── */
+.d06-splitbar {
+  display: flex;
+  width: 100%;
+  height: 120px;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 2px solid var(--rule);
+}
+
+.d06-splitbar > div {
+  display: grid;
+  place-items: center;
+  font-family: var(--font-display-cn);
+  font-weight: 800;
+  font-size: 30px;
+}
+
+.d06-splitbar .l {
+  background: var(--surface-3);
+  color: var(--text-2);
+}
+
+.d06-splitbar .r {
+  background: var(--accent-soft);
+  color: var(--text);
+  border-left: 2px solid var(--rule);
+}
+
+/* ── 裂句 ── */
+.d06-crack {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  width: 100%;
+}
+
+.d06-crack .half {
+  display: grid;
+  place-items: center;
+  min-height: 300px;
+  padding: 30px 22px;
+  background: var(--surface-2);
+  border: 2px solid var(--rule);
+  font-family: var(--font-display-cn);
+  font-weight: 800;
+  font-size: 52px;
+  color: var(--text);
+}
+
+.d06-crack .half:first-child {
+  border-radius: 20px 0 0 20px;
+}
+
+.d06-crack .half:last-child {
+  border-radius: 0 20px 20px 0;
+  color: var(--accent);
+}
+
+.d06-crack .slash {
+  position: absolute;
+  left: 50%;
+  top: -4%;
+  bottom: -4%;
+  width: 8px;
+  background: var(--text);
+  transform: translateX(-50%) rotate(9deg);
+  border-radius: 4px;
+}
+
+/* ── 人物卡 / 空槽 ── */
+.d06-figure {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 34px;
+  align-items: center;
+  padding: 38px;
+  border-radius: 24px;
+  background: var(--surface-2);
+  border: 2px solid var(--rule);
+  height: auto;
+}
+
+.d06-avatar {
+  width: 220px;
+  height: 260px;
+  border-radius: 18px;
+  border: 4px dashed var(--text-faint);
+  display: grid;
+  place-items: center;
+  font-family: var(--font-mono);
+  font-size: 22px;
+  color: var(--text-faint);
+  text-align: center;
+  line-height: 1.6;
+}
+
+.d06-slots {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.d06-slot {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 22px;
+  border-radius: 14px;
+  background: var(--surface-3);
+  border: 2px dashed var(--text-faint);
+  animation: d06-blink 1.6s ease-in-out infinite;
+}
+
+.d06-slot .k {
+  font-family: var(--font-display-cn);
+  font-weight: 700;
+  font-size: 28px;
+  color: var(--text-mute);
+}
+
+.d06-slot .v {
+  margin-left: auto;
+  font-family: var(--font-mono);
+  font-size: 30px;
+  color: var(--text-faint);
+}
+
+@keyframes d06-blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.55; }
+}
+
+/* ── 改前 / 改后 ── */
+.d06-ba {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+  width: 100%;
+}
+
+.d06-ba .d06-line {
+  padding: 26px 30px;
+  border-radius: 18px;
+  border: 2px solid var(--rule);
+  background: var(--surface-2);
+  font-family: var(--font-body);
+  font-size: 30px;
+  line-height: 1.6;
+  color: var(--text);
+}
+
+.d06-ba .d06-line.before {
+  color: var(--text-mute);
+  text-decoration: line-through;
+  text-decoration-thickness: 3px;
+  text-decoration-color: var(--text-faint);
+}
+
+.d06-ba .d06-line.after {
+  border-color: var(--accent);
+  box-shadow: 0 8px 26px rgba(20, 184, 166, 0.14);
+}
+
+.d06-ba .taghead {
+  display: block;
+  margin-bottom: 10px;
+  font-family: var(--font-mono);
+  font-size: 19px;
+  letter-spacing: 0.14em;
+  color: var(--text-faint);
+  text-decoration: none;
+}
+
+.d06-ba .tagline {
+  display: block;
+  margin-bottom: 10px;
+  font-family: var(--font-mono);
+  font-size: 20px;
+  letter-spacing: 0.14em;
+  color: var(--text-faint);
+  text-decoration: none;
+}
+
+.d06-annos {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 6px;
+}
+
+.d06-anno {
+  font-family: var(--font-display-cn);
+  font-weight: 700;
+  font-size: 24px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--text);
+  border: 2px solid var(--accent);
+}
+
+/* ── 通用小标签 ── */
+.d06-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-display-cn);
+  font-weight: 700;
+  font-size: 26px;
+  padding: 10px 20px;
+  border-radius: 999px;
+  background: var(--surface-3);
+  color: var(--text-2);
+  white-space: nowrap;
+}
+
+.d06-chip.accent {
+  background: var(--accent-soft);
+  color: var(--text);
+  border: 2px solid var(--accent);
+}
+
+.d06-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  width: 100%;
+  height: 100%;
+  justify-content: center;
+}
+
+/* ── 裂句斜杠（叠在 CardGrid 上） ── */
+.d06-crack-slash {
+  position: absolute;
+  left: 50%;
+  top: -2%;
+  bottom: -2%;
+  width: 8px;
+  background: var(--text);
+  transform: translateX(-50%) rotate(9deg);
+  border-radius: 4px;
+  pointer-events: none;
+}

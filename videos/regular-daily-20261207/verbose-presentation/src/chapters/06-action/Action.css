@@ -1,0 +1,44 @@
+.ac-top { flex-direction: column; align-items: flex-start; gap: 12px; }
+.ac-h2 {
+  font-family: var(--font-display-cn);
+  font-size: 68px;
+  font-weight: 900;
+  line-height: 1.14;
+}
+.ac-em { color: var(--accent); }
+
+.ac-main {
+  width: 100%;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  gap: 24px;
+  align-content: center;
+}
+.ac-old {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 22px 26px;
+  border-radius: 18px;
+  background: var(--surface);
+  border: 2px dashed var(--rule);
+}
+.ac-old-tag { font-size: 26px; color: var(--text-mute); }
+.ac-old-word {
+  font-size: 40px;
+  font-weight: 800;
+  color: var(--text-mute);
+  text-decoration: line-through;
+  text-decoration-color: #b4432c;
+  text-decoration-thickness: 3px;
+}
+.ac-old-note { font-size: 26px; color: var(--text-faint); margin-left: auto; }
+
+.ac-term { width: 100%; height: 460px; }
+.ac-term svg { width: 100%; height: 100%; }
+
+.ac-cards { width: 100%; height: 640px; }
+.ac-cards svg { width: 100%; height: 100%; }
+
+.ac-main { justify-items: stretch; }
+.ac-main > * { width: 100%; }

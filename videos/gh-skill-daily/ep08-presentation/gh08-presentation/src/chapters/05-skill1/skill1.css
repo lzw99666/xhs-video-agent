@@ -1,0 +1,78 @@
+/* 05 · skill1 —— 前缀 s1- */
+.s1-vert {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 28px;
+  width: 100%;
+  height: 100%;
+}
+
+.s1-vert .g-ban-list {
+  flex: none;
+}
+
+.s1-vert .g-ban {
+  padding: 26px 26px;
+  font-size: 36px;
+}
+
+.s1-vert .g-ban .x {
+  width: 40px;
+  height: 40px;
+  font-size: 28px;
+}
+
+.s1-win {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+}
+
+.s1-principles {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.s1-anti {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 30px;
+  width: 100%;
+  height: 100%;
+}
+
+.s1-quote {
+  font-size: 30px;
+}
+
+.s1-slides {
+  height: 420px;
+}
+
+.s1-slide {
+  position: relative;
+  height: 100%;
+}
+
+.s1-fake {
+  position: absolute;
+  left: 50%;
+  top: 46%;
+  transform: translate(-50%, -50%) rotate(-7deg);
+  padding: 6px 12px;
+  border: 2px dashed var(--gh-red);
+  border-radius: 6px;
+  font-family: var(--font-mono);
+  font-size: 17px;
+  color: var(--gh-red);
+  background: color-mix(in srgb, var(--gh-red) 10%, transparent);
+  text-decoration: line-through;
+  white-space: nowrap;
+}
+
+.s1-note {
+  text-align: center;
+}

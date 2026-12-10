@@ -1,0 +1,483 @@
+/* p12.css —— ep12 六章共用样式（前缀 p12- / hk- / zr- / ld- / cs- / wr- / fx-，颜色字体全走 token） */
+
+.p12-scene {
+  width: 100%;
+  height: 100%;
+}
+
+.p12-scene .band-top {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.p12-kick {
+  font-family: var(--font-mono);
+  font-size: 26px;
+  letter-spacing: 0.12em;
+  color: var(--text-mute);
+  white-space: nowrap;
+}
+
+.p12-h1 {
+  margin: 6px 0 0;
+  font-family: var(--font-display-cn);
+  font-weight: 800;
+  font-size: 80px;
+  line-height: 1.08;
+  letter-spacing: -0.01em;
+  color: var(--text);
+}
+
+.p12-h1 em {
+  font-style: normal;
+  color: var(--accent);
+}
+
+.p12-h1.sm {
+  font-size: 66px;
+}
+
+.p12-foot {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 18px;
+  width: 100%;
+  font-size: 25px;
+  color: var(--text-2);
+}
+
+.p12-src {
+  font-family: var(--font-mono);
+  font-size: 19px;
+  color: var(--text-faint);
+  white-space: nowrap;
+}
+
+.p12-chip {
+  display: inline-flex;
+  align-items: center;
+  font-size: 24px;
+  line-height: 1.2;
+  padding: 9px 18px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  border: 1px solid var(--rule);
+  color: var(--text-mute);
+  white-space: nowrap;
+}
+
+.p12-chip.on {
+  background: var(--accent-soft);
+  border-color: var(--accent-glow);
+  color: var(--text);
+}
+
+.p12-box {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.p12-grid2 {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+
+.p12-grid2.narrow {
+  grid-template-columns: 1.15fr 1fr;
+}
+
+.p12-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-height: 0;
+  padding: 18px 18px 14px;
+  border-radius: 26px;
+  background: var(--surface-2);
+  border: 1px solid var(--rule);
+}
+
+.p12-card.on {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.p12-card-h {
+  font-family: var(--font-mono);
+  font-size: 21px;
+  color: var(--text-faint);
+  white-space: nowrap;
+}
+
+.p12-card-b {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+}
+
+.p12-card-b > * {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.p12-tag {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  font-size: 22px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: var(--shell);
+  border: 1px solid var(--accent);
+  color: var(--text);
+  white-space: nowrap;
+}
+
+/* ── hook ─────────────────────────────────────────────────────────── */
+
+.hk-req {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  text-align: center;
+  font-size: 26px;
+  color: var(--text-2);
+}
+
+.hk-req b {
+  color: var(--text);
+  font-weight: 700;
+}
+
+.hk-bad {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -6%;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.hk-name {
+  position: absolute;
+  left: 50%;
+  bottom: 6%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.hk-name .n {
+  font-family: var(--font-mono);
+  font-size: 34px;
+  color: var(--text);
+  padding: 8px 18px;
+  border-radius: 12px;
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-glow);
+}
+
+.hk-name .l {
+  font-size: 24px;
+  color: var(--text-2);
+}
+
+/* ── zero ─────────────────────────────────────────────────────────── */
+
+.zr-wrap {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-rows: 58% 1fr;
+  row-gap: 18px;
+}
+
+.zr-board {
+  position: relative;
+  border-radius: 26px;
+  background: var(--surface-2);
+  border: 1px dashed var(--rule);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+.zr-board .t {
+  font-family: var(--font-display-cn);
+  font-weight: 800;
+  font-size: 96px;
+  color: var(--text-mute);
+  letter-spacing: 0.08em;
+}
+
+.zr-board .s {
+  position: absolute;
+  bottom: 26px;
+  font-size: 26px;
+  color: var(--text-2);
+}
+
+.zr-board .wipe {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(100deg, transparent 0%, var(--surface-2) 42%, var(--surface-2) 58%, transparent 100%);
+  opacity: 0.9;
+}
+
+.zr-chips {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 33%;
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+}
+
+.zr-chips .p12-chip {
+  font-size: 24px;
+}
+
+.zr-rail {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+/* ── load ─────────────────────────────────────────────────────────── */
+
+.ld-two {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 24px;
+  align-items: center;
+}
+
+.ld-pipe {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.ld-notes {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.ld-notes .p12-chip {
+  font-size: 26px;
+}
+
+.ld-badge {
+  position: absolute;
+  right: 0;
+  top: 0;
+  font-size: 22px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--accent);
+  background: var(--shell);
+  color: var(--text);
+  white-space: nowrap;
+}
+
+.ld-foot-note {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  font-size: 24px;
+  color: var(--text-2);
+}
+
+/* ── cost ─────────────────────────────────────────────────────────── */
+
+.cs-wrap {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-rows: 132px 1fr;
+  row-gap: 54px;
+}
+
+.cs-bar {
+  position: relative;
+  border-radius: 18px;
+  background: var(--surface-2);
+  border: 1px solid var(--rule);
+  overflow: hidden;
+}
+
+.cs-seg {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  padding: 0 18px;
+  font-family: var(--font-mono);
+  font-size: 22px;
+  white-space: nowrap;
+}
+
+.cs-seg.doc {
+  left: 0;
+  background: var(--accent-soft);
+  border-right: 2px solid var(--accent);
+  color: var(--text);
+}
+
+.cs-seg.code {
+  right: 0;
+  background: transparent;
+  color: var(--text-mute);
+}
+
+.cs-cap {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -38px;
+  text-align: center;
+  font-size: 22px;
+  color: var(--text-faint);
+}
+
+.cs-chart {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.cs-badge {
+  position: absolute;
+  right: 0;
+  top: 0;
+  font-size: 22px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--accent);
+  background: var(--shell);
+  color: var(--text);
+  white-space: nowrap;
+}
+
+.cs-sticker {
+  position: absolute;
+  right: 0;
+  bottom: 4%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+/* ── write ────────────────────────────────────────────────────────── */
+
+.wr-wrap {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-rows: 1fr;
+}
+
+.wr-cards,
+.wr-term {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.wr-pair {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+
+.wr-strike {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 25px;
+  color: var(--text-mute);
+}
+
+.wr-strike .x {
+  position: relative;
+  color: var(--text-faint);
+}
+
+.wr-strike .x::after {
+  content: "";
+  position: absolute;
+  left: -6px;
+  right: -6px;
+  top: 52%;
+  height: 3px;
+  background: var(--accent);
+  transform: rotate(-2deg);
+}
+
+/* ── fix ──────────────────────────────────────────────────────────── */
+
+.fx-loop {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.fx-nodes {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 2%;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.fx-term {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.fx-code {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-mono);
+  font-size: 30px;
+  color: var(--text);
+}
+
+.fx-code .lab {
+  font-family: var(--font-body);
+  font-size: 22px;
+  color: var(--text-faint);
+}

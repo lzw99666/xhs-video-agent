@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>ep02 封面 · 阿囤囤风格一</title>
+<style>
+  @font-face {
+    /* 系统无综艺专用字体时回退到超粗黑体 */
+    font-family: "Zongyi";
+    src: local("Microsoft YaHei"), local("PingFang SC"), local("Noto Sans SC"), local("Source Han Sans SC");
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1440px; overflow: hidden; }
+
+  .cover {
+    position: relative;
+    width: 1080px;
+    height: 1440px;
+    background:
+      radial-gradient(120% 80% at 50% 0%, #161b22 0%, #0d1117 55%, #06080b 100%);
+    font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", "Source Han Sans SC", sans-serif;
+    overflow: hidden;
+  }
+
+  /* ---------- 背景：虚化深色代码编辑器 ---------- */
+  .code-bg {
+    position: absolute;
+    inset: 0;
+    opacity: 0.30;
+    filter: blur(2px);
+    color: #3d444d;
+    font-family: "Cascadia Code", "Consolas", "SFMono-Regular", monospace;
+    font-size: 26px;
+    line-height: 1.55;
+    letter-spacing: 0.5px;
+    white-space: pre;
+    user-select: none;
+    pointer-events: none;
+    padding: 40px 60px;
+    transform: scale(1.05);
+  }
+  .code-bg .kw  { color: #6e7681; }
+  .code-bg .fn  { color: #2d333b; }
+  .code-bg .cm  { color: #2d333b; }
+
+  /* 顶部暗角压暗，让标题更突出 */
+  .vignette {
+    position: absolute; inset: 0;
+    background: radial-gradient(110% 70% at 50% 38%, rgba(13,17,23,0) 40%, rgba(6,8,11,0.85) 100%);
+    pointer-events: none;
+  }
+
+  /* ---------- 顶部超大主标题 ---------- */
+  .title-wrap {
+    position: absolute;
+    top: 70px;
+    left: 0; right: 0;
+    text-align: center;
+    z-index: 5;
+  }
+  .title {
+    display: inline-block;
+    font-weight: 900;
+    font-size: 132px;
+    line-height: 1.06;
+    color: #FDFFA7;
+    -webkit-text-stroke: 14px #0a0a0a;
+    paint-order: stroke fill;
+    letter-spacing: 4px;
+    text-shadow:
+      0 2px 0 rgba(255,255,255,0.55),
+      3px 4px 0 rgba(0,0,0,0.35);
+  }
+
+  .subtitle {
+    margin-top: 26px;
+    display: inline-block;
+    font-weight: 900;
+    font-size: 56px;
+    color: #ffffff;
+    -webkit-text-stroke: 8px #0a0a0a;
+    paint-order: stroke fill;
+    letter-spacing: 3px;
+    text-shadow: 2px 3px 0 rgba(0,0,0,0.45);
+  }
+
+  /* ---------- 人物：真实 GitHub 头像，圆形 + #FDFFA7 描边 ---------- */
+  .avatar {
+    position: absolute;
+    left: 50%;
+    bottom: 182px;
+    transform: translateX(-50%);
+    width: 528px;
+    height: 528px;
+    border-radius: 50%;
+    border: 13px solid #FDFFA7;
+    box-shadow:
+      0 0 0 6px #0a0a0a,
+      0 18px 55px rgba(0,0,0,0.6);
+    object-fit: cover;
+    background: #0d1117;
+    z-index: 4;
+  }
+  /* 头像下方柔和浅黄托底，强化抠图感 */
+  .avatar-pedestal {
+    position: absolute;
+    left: 50%;
+    bottom: 120px;
+    transform: translateX(-50%);
+    width: 820px;
+    height: 260px;
+    background: radial-gradient(60% 100% at 50% 0%, rgba(253,255,167,0.20), rgba(253,255,167,0) 70%);
+    z-index: 3;
+  }
+
+  /* 底部来源条 */
+  .source-bar {
+    position: absolute;
+    left: 0; right: 0; bottom: 0;
+    height: 86px;
+    background: linear-gradient(180deg, rgba(13,17,23,0) 0%, rgba(13,17,23,0.9) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #8b949e;
+    font-size: 26px;
+    letter-spacing: 1px;
+    z-index: 6;
+  }
+  .source-bar b { color: #FDFFA7; font-weight: 700; }
+
+  /* ---------- 主题贴纸 ---------- */
+  .sticker {
+    position: absolute;
+    z-index: 7;
+    font-weight: 900;
+    user-select: none;
+  }
+  .st-code {
+    top: 470px; left: 60px;
+    font-family: "Cascadia Code", "Consolas", monospace;
+    font-size: 78px;
+    color: #FDFFA7;
+    -webkit-text-stroke: 6px #0a0a0a;
+    paint-order: stroke fill;
+    transform: rotate(-12deg);
+  }
+  .st-arrow {
+    top: 300px; right: 70px;
+    font-size: 96px;
+    color: #FDFFA7;
+    -webkit-text-stroke: 5px #0a0a0a;
+    paint-order: stroke fill;
+    transform: rotate(18deg);
+    text-shadow: 2px 3px 0 rgba(0,0,0,0.4);
+  }
+  .st-check {
+    bottom: 560px; right: 80px;
+    font-size: 84px;
+    filter: drop-shadow(2px 3px 0 rgba(0,0,0,0.5));
+  }
+  /* 技能包小卡 */
+  .skill-card {
+    bottom: 700px; left: 52px;
+    width: 260px;
+    padding: 22px 24px;
+    background: #FDFFA7;
+    border: 7px solid #0a0a0a;
+    border-radius: 22px;
+    color: #0a0a0a;
+    transform: rotate(-7deg);
+    box-shadow: 4px 6px 0 rgba(0,0,0,0.4);
+  }
+  .skill-card .k { font-size: 30px; font-weight: 900; line-height: 1.15; }
+  .skill-card .v { font-size: 22px; font-weight: 700; margin-top: 6px; }
+</style>
+</head>
+<body>
+  <div class="cover">
+    <!-- 背景代码 -->
+    <div class="code-bg"><span class="cm">// mattpocock/skills</span>
+<span class="kw">export</span> <span class="kw">const</span> <span class="fn">skills</span> = {
+  tdd: <span class="kw">true</span>,
+  <span class="fn">grillMe</span>(),
+  <span class="fn">shipFast</span>(),
+}
+<span class="cm"># 一行命令装，自更新不过期</span>
+<span class="kw">npx</span> <span class="fn">skills add mattpocock</span>
+<span class="kw">import</span> { tdd } <span class="kw">from</span> <span class="fn">'skills'</span>
+<span class="kw">function</span> <span class="fn">aiWrite</span>() {
+  <span class="kw">return</span> safeCode();
+}</div>
+
+    <div class="vignette"></div>
+
+    <!-- 顶部标题 -->
+    <div class="title-wrap">
+      <div class="title">大佬开源压箱底</div>
+      <div class="subtitle">AI 写代码不再翻车</div>
+    </div>
+
+    <!-- 贴纸 -->
+    <div class="sticker st-code">&lt;/&gt;</div>
+    <div class="sticker st-arrow">➜</div>
+    <div class="sticker st-check">✅</div>
+    <div class="sticker skill-card">
+      <div class="k">技能包小卡</div>
+      <div class="v">tdd / grill-me</div>
+    </div>
+
+    <!-- 人物 -->
+    <div class="avatar-pedestal"></div>
+    <img class="avatar" src="assets/mattpocock-avatar.png" alt="Matt Pocock">
+
+    <!-- 来源条 -->
+    <div class="source-bar">封面人物：<b>Matt Pocock</b>&nbsp;公开 GitHub 头像 · 仅作素材引用</div>
+  </div>
+</body>
+</html>

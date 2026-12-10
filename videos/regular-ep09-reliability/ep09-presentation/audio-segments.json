@@ -1,0 +1,146 @@
+[
+  {
+    "chapter": "hook",
+    "step": 1,
+    "text": "AI 考医生执照快满分了。可为什么一到真活，最好的模型一次只完成百分之四十六？",
+    "audio": "hook/1.mp3"
+  },
+  {
+    "chapter": "hook",
+    "step": 2,
+    "text": "它不缺脑子。它缺的是把事办完。",
+    "audio": "hook/2.mp3"
+  },
+  {
+    "chapter": "exam",
+    "step": 1,
+    "text": "考试考的是，选哪个答案。",
+    "audio": "exam/1.mp3"
+  },
+  {
+    "chapter": "exam",
+    "step": 2,
+    "text": "干活是另一回事：打开病历，翻出两年前的超声，对上今天的化验，下单，写记录。",
+    "audio": "exam/2.mp3"
+  },
+  {
+    "chapter": "exam",
+    "step": 3,
+    "text": "少一步，整件事就废了。可只看一句话打分，也看不出它废在哪。",
+    "audio": "exam/3.mp3"
+  },
+  {
+    "chapter": "how",
+    "step": 1,
+    "text": "斯坦福做了两套基准，就是两套标准题，都让模型在系统里真跑。",
+    "audio": "how/1.mp3"
+  },
+  {
+    "chapter": "how",
+    "step": 2,
+    "text": "一套一百个长任务，跨二十一个专科，平均一个任务要调二十七次工具。",
+    "audio": "how/2.mp3"
+  },
+  {
+    "chapter": "how",
+    "step": 3,
+    "text": "另一套是医院后台：一百三十五个任务，一千六百九十八个检查点，每一步都是关卡。",
+    "audio": "how/3.mp3"
+  },
+  {
+    "chapter": "how",
+    "step": 4,
+    "text": "评分不看它写得多漂亮，只看系统里有没有真的多出那张单子。",
+    "audio": "how/4.mp3"
+  },
+  {
+    "chapter": "numbers",
+    "step": 1,
+    "text": "结果，最好的单次完成百分之四十六，开源最好百分之十九。",
+    "audio": "numbers/1.mp3"
+  },
+  {
+    "chapter": "numbers",
+    "step": 2,
+    "text": "连跑三次全对，只剩百分之二十八。",
+    "audio": "numbers/2.mp3"
+  },
+  {
+    "chapter": "numbers",
+    "step": 3,
+    "text": "行政那套最好百分之三十六点三。两套不能直接比，但方向一样：一半都不到。",
+    "audio": "numbers/3.mp3"
+  },
+  {
+    "chapter": "gap",
+    "step": 1,
+    "text": "最扎心的是：动手类的错里，百分之六十二是写对了记录却没下单。",
+    "audio": "gap/1.mp3"
+  },
+  {
+    "chapter": "gap",
+    "step": 2,
+    "text": "还有个数字更狠：分步做对百分之八十二点八，整件事做完百分之二十六点七。",
+    "audio": "gap/2.mp3"
+  },
+  {
+    "chapter": "gap",
+    "step": 3,
+    "text": "每一段都对，拼起来不对。",
+    "audio": "gap/3.mp3"
+  },
+  {
+    "chapter": "cause",
+    "step": 1,
+    "text": "原因很具体：病历里查到的信息，后面到保险门户要用，它没记下来，就丢了。",
+    "audio": "cause/1.mp3"
+  },
+  {
+    "chapter": "cause",
+    "step": 2,
+    "text": "它很少回头改上一步，跑到一半，步数烧完了。",
+    "audio": "cause/2.mp3"
+  },
+  {
+    "chapter": "cause",
+    "step": 3,
+    "text": "所以问题不在脑子，在交接。",
+    "audio": "cause/3.mp3"
+  },
+  {
+    "chapter": "actions",
+    "step": 1,
+    "text": "那还能不能交给它？能，但得换一种派活方式。",
+    "audio": "actions/1.mp3"
+  },
+  {
+    "chapter": "actions",
+    "step": 2,
+    "text": "第一个动作，切段：长流程拆成几段，每段都要能验收。",
+    "audio": "actions/2.mp3"
+  },
+  {
+    "chapter": "actions",
+    "step": 3,
+    "text": "第二个动作，留卡：每次交接写清楚，查到了什么，下一步要什么。",
+    "audio": "actions/3.mp3"
+  },
+  {
+    "chapter": "actions",
+    "step": 4,
+    "text": "第三个动作，验结果：看系统里多了什么，别只看它的总结。",
+    "audio": "actions/4.mp3"
+  },
+  {
+    "chapter": "ending",
+    "step": 1,
+    "text": "下次派活，先切段，再留卡，最后验结果，它才可能真的办完。",
+    "audio": "ending/1.mp3"
+  },
+  {
+    "chapter": "ending",
+    "step": 2,
+    "text": "回到开头那句：执照考满分，不等于能上班。",
+    "audio": "ending/2.mp3"
+  }
+]

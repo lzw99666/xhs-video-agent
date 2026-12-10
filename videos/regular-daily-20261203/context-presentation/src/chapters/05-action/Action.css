@@ -1,0 +1,148 @@
+.ac-scene .band-top {
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  gap: 6px;
+}
+.ac-scene .ac-h2 {
+  font-family: var(--font-display-cn);
+  font-size: 64px;
+  line-height: 1.14;
+  margin: 0;
+  max-width: 980px;
+}
+.ac-scene .ac-h2 em {
+  font-style: normal;
+  color: var(--accent);
+}
+
+/* 拍 10：PDF 首尾高亮 */
+.ac-scene .ac-doc {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+.ac-scene .ac-doc > .viz {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.ac-scene .ac-band {
+  position: absolute;
+  left: 8%;
+  right: 8%;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  font-family: var(--font-body);
+  font-size: 27px;
+  color: var(--surface);
+  background: var(--accent);
+  border-radius: 6px;
+  animation: ac-pop 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.ac-scene .ac-band--top {
+  top: 17%;
+}
+.ac-scene .ac-band--bottom {
+  bottom: 12%;
+  animation-delay: 220ms;
+}
+@keyframes ac-pop {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.ac-scene .ac-mid {
+  position: absolute;
+  left: 50%;
+  top: 46%;
+  background: var(--surface);
+  padding: 12px 20px;
+  transform: translate(-50%, -50%);
+  font-family: var(--font-mono);
+  font-size: 22px;
+  color: var(--text-mute);
+  border-top: 2px dashed var(--rule);
+  border-bottom: 2px dashed var(--rule);
+  padding: 10px 16px;
+  white-space: nowrap;
+}
+
+/* 拍 12：对话 + 提示卡 */
+.ac-scene .ac-chat {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+}
+.ac-scene .ac-chat > .viz {
+  position: absolute;
+  inset: 0 0 104px 0;
+  width: 100%;
+  height: calc(100% - 104px);
+  transform: scale(1.18) translateY(40px);
+}
+.ac-scene .viz-dim {
+  opacity: 0.72;
+}
+.ac-scene .ac-hint {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  padding: 14px 30px;
+  white-space: nowrap;
+}
+.ac-scene .ac-hint-k {
+  font-family: var(--font-display-cn);
+  font-size: 38px;
+  color: var(--text);
+}
+.ac-scene .ac-hint-v {
+  font-family: var(--font-body);
+  font-size: 26px;
+  color: var(--text-mute);
+}
+
+/* 拍 13：回收 */
+.ac-scene .ac-loop {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+.ac-scene .ac-loop > .viz {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.ac-scene .ac-tags {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 2%;
+  display: flex;
+  justify-content: center;
+  gap: 22px;
+}
+.ac-scene .ac-tag {
+  font-family: var(--font-mono);
+  font-size: 24px;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  border: 2px solid var(--accent);
+  border-radius: 999px;
+  padding: 8px 22px;
+}

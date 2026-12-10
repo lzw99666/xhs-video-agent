@@ -1,0 +1,106 @@
+[
+ {
+  "step_id": "hook:1",
+  "chapter": "hook",
+  "step": 1,
+  "start_ms": 0,
+  "dur_ms": 1000,
+  "text": "你问 AI：strawberry 里有几个 r。十个字母，三个 r。这题小孩都会。它经常答不对。问过它数数的人，多半撞上过。"
+ },
+ {
+  "step_id": "hook:2",
+  "chapter": "hook",
+  "step": 2,
+  "start_ms": 21,
+  "dur_ms": 10456,
+  "text": "这不是段子。有论文专门测过一圈模型。他们拿一大堆单词让不同模型数。错得很有规律。"
+ },
+ {
+  "step_id": "evidence:1",
+  "chapter": "evidence",
+  "step": 1,
+  "start_ms": 10478,
+  "dur_ms": 9314,
+  "text": "结论是：它们能认出字母，但数不清。字母出现超过两次，多数模型就数不对了。"
+ },
+ {
+  "step_id": "evidence:2",
+  "chapter": "evidence",
+  "step": 2,
+  "start_ms": 19792,
+  "dur_ms": 12807,
+  "text": "为什么？因为 AI 根本没看见这十个字母。单词进模型之前，先被切成几块。它读到的是一串数字，字母已经被打包了。"
+ },
+ {
+  "step_id": "mechanism:1",
+  "chapter": "mechanism",
+  "step": 1,
+  "start_ms": 32599,
+  "dur_ms": 16708,
+  "text": "strawberry 被切成三块：st、raw、berry。每块换成一个数字编号。本机跑出来是 302、1618、19772。连整句问话，也要先拆成几块才进去。"
+ },
+ {
+  "step_id": "mechanism:2",
+  "chapter": "mechanism",
+  "step": 2,
+  "start_ms": 49308,
+  "dur_ms": 15170,
+  "text": "干这活的叫分词器，就是把文字切成块的工序。切出来的块，叫 token，词元，就是切字出来的那一块。它只负责装箱、贴号。箱子里装了什么，它不管。"
+ },
+ {
+  "step_id": "mechanism:3",
+  "chapter": "mechanism",
+  "step": 3,
+  "start_ms": 64479,
+  "dur_ms": 11223,
+  "text": "那为什么不干脆一个字母一块？字母只代表拼写，不携带意思。全切成字母，块数翻几倍，又慢又贵。"
+ },
+ {
+  "step_id": "mechanism:4",
+  "chapter": "mechanism",
+  "step": 4,
+  "start_ms": 75702,
+  "dur_ms": 8868,
+  "text": "模型拿到手的，是三个编号。让它数里面的 r，等于隔着封好的箱子数螺丝。"
+ },
+ {
+  "step_id": "action:1",
+  "chapter": "action",
+  "step": 1,
+  "start_ms": 84571,
+  "dur_ms": 12790,
+  "text": "凡是需要看字的活，都容易翻车。数某个字母出现几次。把单词倒着拼。数一段话有几个汉字。问它第三个字符是什么。"
+ },
+ {
+  "step_id": "action:2",
+  "chapter": "action",
+  "step": 2,
+  "start_ms": 97362,
+  "dur_ms": 16628,
+  "text": "第一种修法：让它先拆开，再数。要它把每个字母单独写出来，一个一个划。拆成 s、t、r、a、w、b、e、r、r、y，再回答。这一招不用工具，改一句提问就行。"
+ },
+ {
+  "step_id": "action:3",
+  "chapter": "action",
+  "step": 3,
+  "start_ms": 113990,
+  "dur_ms": 13632,
+  "text": "第二种更稳：让代码去数。让它写一行 count，把结果交给电脑算。模型只负责报数，不负责数。代码看得见每一个字母，它不用猜。"
+ },
+ {
+  "step_id": "action:4",
+  "chapter": "action",
+  "step": 4,
+  "start_ms": 127623,
+  "dur_ms": 11411,
+  "text": "记住这个分工。能交给工具的，交给工具。只能问模型的，让它先把字母拆开。要懂意思的活，留给模型。"
+ },
+ {
+  "step_id": "close:1",
+  "chapter": "close",
+  "step": 1,
+  "start_ms": 139034,
+  "dur_ms": 6000,
+  "text": "下次它再数错，你就知道：它在数箱子，不是数字母。"
+ }
+]

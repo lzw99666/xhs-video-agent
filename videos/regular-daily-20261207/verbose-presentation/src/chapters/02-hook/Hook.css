@@ -1,0 +1,56 @@
+.hk-top { flex-direction: column; align-items: flex-start; gap: 14px; }
+.hk-h1 {
+  font-family: var(--font-display-cn);
+  font-size: 108px;
+  line-height: 1.02;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.hk-h1-em { color: var(--accent); }
+.hk-sub { margin: 8px 0 0; font-size: 32px; color: var(--text-2); font-weight: 700; }
+.hk-h2 {
+  font-family: var(--font-display-cn);
+  font-size: 72px;
+  line-height: 1.15;
+  font-weight: 900;
+}
+.hk-h2-em { color: var(--accent); }
+
+.hk-main { width: 100%; align-content: center; gap: 26px; display: grid; }
+.hk-chart { width: 100%; height: 560px; }
+.hk-chart svg { width: 100%; height: 100%; }
+
+.hk-note {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 18px 30px;
+  border-radius: 22px;
+  background: var(--accent-soft);
+  border: 2px solid var(--accent-glow);
+}
+.hk-note-num {
+  font-family: var(--font-display-en);
+  font-weight: 900;
+  font-size: 52px;
+  color: var(--accent);
+  line-height: 1;
+}
+.hk-note-txt { font-size: 34px; color: var(--text-2); }
+
+.hk-chat { width: 100%; height: 700px; }
+.hk-chat svg { width: 100%; height: 100%; }
+
+.hk-foot {
+  font-size: 36px;
+  line-height: 1.45;
+  color: var(--text-2);
+  font-weight: 700;
+}
+
+.hk-main { justify-items: stretch; }
+.hk-main > * { width: 100%; }

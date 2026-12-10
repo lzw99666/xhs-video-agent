@@ -1,0 +1,210 @@
+/* ─────────────────────────────────────────────────────────────────────
+ * Shared building blocks for Skill 日报 ep02 (github-dark theme).
+ * All colours come from the active theme tokens — never hard-coded hex
+ * except the GitHub semantic accents already defined in tokens.css.
+ * ───────────────────────────────────────────────────────────────────── */
+
+.gh-scene {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  color: var(--text);
+  font-family: var(--font-body);
+  padding: var(--stage-pad-y) var(--stage-pad-x);
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+/* ─── GitHub repository window chrome ─── */
+.gh-window {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--r-window);
+  overflow: hidden;
+  box-shadow: var(--shadow-window);
+}
+.gh-bar {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 22px;
+  background: var(--chrome-bar);
+  border-bottom: 1px solid var(--rule);
+}
+.gh-dots { display: flex; gap: 8px; }
+.gh-dots i {
+  width: 13px; height: 13px; border-radius: 50%;
+  background: var(--chrome-btn-border); display: inline-block;
+}
+.gh-dots i:nth-child(1){ background:#ff5f56; }
+.gh-dots i:nth-child(2){ background:#ffbd2e; }
+.gh-dots i:nth-child(3){ background:#27c93f; }
+.gh-repo {
+  font-family: var(--font-mono);
+  font-size: 19px;
+  color: var(--text);
+  display: flex; align-items: center; gap: 8px;
+}
+.gh-repo b { color: var(--accent); font-weight: 600; }
+.gh-repo .sep { color: var(--text-faint); }
+.gh-tab {
+  margin-left: auto;
+  font-family: var(--font-mono);
+  font-size: 15px;
+  color: var(--chrome-tab-underline);
+  border-bottom: 2px solid var(--chrome-tab-underline);
+  padding-bottom: 4px;
+}
+.gh-body { flex: 1; padding: 30px 34px; overflow: hidden; min-height: 0; }
+
+/* ─── text primitives ─── */
+.kicker {
+  font-family: var(--font-mono);
+  font-size: 17px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 18px;
+}
+.hero {
+  font-size: 64px;
+  line-height: 1.12;
+  font-weight: 800;
+  margin: 0;
+  color: var(--text);
+  max-width: 18ch;
+}
+.hero .hl { color: var(--accent); }
+.hero .strike {
+  position: relative; color: var(--gh-red);
+  text-decoration: line-through; text-decoration-thickness: 4px;
+}
+.sub {
+  font-size: 28px; line-height: 1.5; color: var(--text-2);
+  margin-top: 18px; max-width: 24ch;
+}
+.lead { font-size: 30px; line-height: 1.55; color: var(--text); }
+
+/* ─── cards / grids ─── */
+.gh-card {
+  background: var(--surface-2);
+  border: 1px solid var(--rule);
+  border-radius: var(--r-card);
+  padding: 24px 26px;
+}
+.gh-grid {
+  display: grid; gap: 18px; margin-top: 22px;
+}
+.gh-grid.c2 { grid-template-columns: 1fr 1fr; }
+.gh-grid.c3 { grid-template-columns: repeat(3, 1fr); }
+
+/* ─── badge row (MIT / Shell / etc.) ─── */
+.gh-badges { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 22px; }
+.gh-badge {
+  font-family: var(--font-mono); font-size: 17px;
+  color: var(--text-2);
+  border: 1px solid var(--rule);
+  background: var(--surface-2);
+  border-radius: var(--r-pill);
+  padding: 7px 16px;
+}
+.gh-badge b { color: var(--accent); }
+
+/* ─── data stat ─── */
+.gh-stat { text-align: center; }
+.gh-stat .num {
+  font-family: var(--font-mono); font-weight: 600;
+  font-size: 52px; color: var(--text);
+}
+.gh-stat .lab { font-size: 18px; color: var(--text-mute); margin-top: 6px; }
+.gh-stat .num.accent { color: var(--accent); }
+
+/* ─── list reveal ─── */
+.gh-list { display: flex; flex-direction: column; gap: 14px; margin-top: 20px; }
+.gh-item {
+  display: flex; align-items: center; gap: 14px;
+  font-size: 27px; color: var(--text);
+}
+.gh-item .mark {
+  font-family: var(--font-mono); color: var(--gh-green);
+  font-size: 24px; width: 26px; text-align: center; flex: none;
+}
+.gh-item .mono { font-family: var(--font-mono); color: var(--accent); }
+.gh-item.dim { color: var(--text-mute); }
+
+/* ─── quote card ─── */
+.gh-quote {
+  border-left: 4px solid var(--accent);
+  background: var(--accent-soft);
+  padding: 20px 24px; border-radius: var(--r-card);
+  font-size: 30px; line-height: 1.5; color: var(--text);
+}
+
+/* ─── terminal block ─── */
+.gh-term {
+  font-family: var(--font-mono); font-size: 22px; line-height: 1.7;
+  background: var(--surface-3);
+  border: 1px solid var(--rule);
+  border-radius: var(--r-card);
+  padding: 22px 24px; color: var(--text-2);
+  margin-top: 18px;
+}
+.gh-term .pr { color: var(--gh-green); }
+.gh-term .cmd { color: var(--text); }
+.gh-term .c { color: var(--gh-yellow); }
+
+/* ─── file tree ─── */
+.gh-tree {
+  font-family: var(--font-mono); font-size: 21px; line-height: 1.7;
+  color: var(--text-2); margin-top: 14px;
+  max-height: 760px; overflow: hidden; position: relative;
+}
+.gh-tree .row {
+  display: flex; align-items: center; gap: 8px;
+  padding: 3px 8px; border-radius: 4px; white-space: nowrap;
+}
+.gh-tree .ico { color: var(--gh-purple); width: 18px; text-align: center; flex: none; }
+.gh-tree .dir { color: var(--accent); }
+.gh-tree .row.muted { color: var(--text-faint); }
+.gh-tree .row.hot {
+  background: var(--accent-soft);
+  outline: 1px solid var(--accent);
+}
+.gh-tree .row.hot .name { color: var(--text); font-weight: 600; }
+.gh-tree .tag {
+  margin-left: auto; font-size: 14px; color: var(--accent);
+  border: 1px solid var(--accent); border-radius: 999px; padding: 1px 9px;
+}
+.gh-fade {
+  position: absolute; left: 0; right: 0; bottom: 0; height: 140px;
+  background: linear-gradient(transparent, var(--surface));
+  pointer-events: none;
+}
+
+/* ─── highlight note pill ─── */
+.gh-note {
+  margin-top: 22px; font-size: 24px; color: var(--text-2);
+  border-left: 3px solid var(--gh-yellow); padding-left: 16px;
+}
+.gh-note b { color: var(--text); }
+
+/* ─── footer brand ─── */
+.gh-foot {
+  margin-top: auto; padding-top: 26px;
+  display: flex; align-items: center; justify-content: space-between;
+  font-family: var(--font-mono); font-size: 16px; color: var(--text-mute);
+}
+.gh-foot .ep { color: var(--accent); }
+
+/* ─── center hero scene ─── */
+.gh-center { flex: 1; display: flex; flex-direction: column; justify-content: center; }
+.gh-center .big {
+  font-size: 80px; font-weight: 800; line-height: 1.1; color: var(--text);
+}
+.gh-center .big .hl { color: var(--accent); }

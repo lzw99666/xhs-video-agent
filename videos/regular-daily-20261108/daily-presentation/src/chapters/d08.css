@@ -1,0 +1,297 @@
+/* d08 —《一张截图，等于三页字》章节共用样式
+   只做版式与局部图形；颜色一律走 token（warm-keynote）。 */
+
+.d08-scene {
+  color: var(--text);
+  font-family: var(--font-body);
+}
+
+/* ── 顶部 ── */
+.d08-kick {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--text-mute);
+  white-space: nowrap;
+}
+.d08-kick::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.d08-h1 {
+  font-family: var(--font-display-cn);
+  font-size: 92px;
+  line-height: 1.08;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin: 20px 0 0;
+  color: var(--text);
+}
+.d08-h2 {
+  font-family: var(--font-display-cn);
+  font-size: 62px;
+  line-height: 1.14;
+  font-weight: 800;
+  letter-spacing: -0.015em;
+  margin: 18px 0 0;
+  color: var(--text);
+}
+.d08-h2 em,
+.d08-h1 em {
+  font-style: normal;
+  color: var(--accent);
+}
+
+/* ── 底部 ── */
+.d08-foot {
+  justify-content: space-between;
+  align-items: flex-end;
+  font-size: 28px;
+  line-height: 1.4;
+  color: var(--text-2);
+  border-top: 1px solid var(--rule);
+  padding-top: 18px;
+}
+.d08-src {
+  font-size: 21px;
+  color: var(--text-faint);
+  white-space: nowrap;
+  padding-left: 20px;
+}
+
+/* ── 真实截图窗（自绘 chrome + img，不是伪造界面） ── */
+.d08-shot {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 2px solid var(--rule);
+  background: var(--surface-2);
+  box-shadow: 0 24px 60px rgba(67, 48, 43, 0.14);
+}
+.d08-shot-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 18px;
+  background: var(--surface-3);
+  border-bottom: 1px solid var(--rule);
+}
+.d08-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--rule);
+}
+.d08-url {
+  margin-left: 12px;
+  font-family: var(--font-mono);
+  font-size: 20px;
+  color: var(--text-mute);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.d08-shot-body {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+.d08-shot-body img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top left;
+}
+
+/* ── 切块网格叠层 ── */
+.d08-grid {
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(
+      to right,
+      rgba(20, 184, 166, 0.42) 1px,
+      transparent 1px
+    ),
+    linear-gradient(to bottom, rgba(20, 184, 166, 0.42) 1px, transparent 1px);
+  background-size: 34px 34px;
+  mix-blend-mode: multiply;
+}
+
+/* ── 计数器 ── */
+.d08-counter {
+  position: absolute;
+  right: 22px;
+  bottom: 22px;
+  padding: 14px 22px;
+  border-radius: 16px;
+  background: var(--accent);
+  color: #fff;
+  font-family: var(--font-display-en);
+  font-feature-settings: var(--font-features);
+  font-size: 56px;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+.d08-counter small {
+  display: block;
+  margin-top: 6px;
+  font-family: var(--font-body);
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  opacity: 0.9;
+}
+
+/* ── 576 格阵（24×24） ── */
+.d08-cells {
+  display: grid;
+  gap: 4px;
+  padding: 18px;
+  border-radius: 20px;
+  background: var(--surface-2);
+  border: 2px solid var(--rule);
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+}
+.d08-cell {
+  background: var(--accent-soft);
+  border: 1px solid rgba(20, 184, 166, 0.18);
+  border-radius: 3px;
+}
+.d08-cell.on {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+/* ── 双图对比 ── */
+.d08-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+  width: 100%;
+  height: 100%;
+}
+.d08-blur img {
+  filter: blur(5px) saturate(0.8);
+}
+.d08-tag {
+  position: absolute;
+  left: 16px;
+  bottom: 58px;
+  padding: 8px 16px;
+  border-radius: 12px;
+  background: rgba(67, 48, 43, 0.86);
+  color: #fff;
+  font-size: 22px;
+  font-weight: 600;
+}
+.d08-tag.bad {
+  background: #c2503c;
+}
+
+/* ── 裁剪演示 ── */
+.d08-crop-mask {
+  position: absolute;
+  inset: 0;
+  background: rgba(67, 48, 43, 0.62);
+}
+.d08-crop-box {
+  position: absolute;
+  left: 8%;
+  top: 26%;
+  width: 52%;
+  height: 30%;
+  border: 4px solid var(--accent);
+  border-radius: 8px;
+  box-shadow: 0 0 0 9999px rgba(67, 48, 43, 0.62);
+  box-sizing: border-box;
+}
+.d08-crop-label {
+  position: absolute;
+  left: 8%;
+  top: calc(26% - 46px);
+  padding: 6px 14px;
+  border-radius: 10px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+/* ── 大字 / 引文 ── */
+.d08-big {
+  font-family: var(--font-display-cn);
+  font-size: 104px;
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  margin: 0;
+  color: var(--text);
+}
+.d08-big em {
+  font-style: normal;
+  color: var(--accent);
+}
+.d08-note {
+  font-size: 26px;
+  color: var(--text-mute);
+  margin: 0;
+}
+.d08-figure {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+  width: 100%;
+  height: 100%;
+  justify-content: center;
+}
+
+/* ── 版式修正（首轮抽帧目检后，2026-11-08） ── */
+/* base.css 的 .band-top 是 flex 行，kicker 与 h1/h2 会挤在一行并互相重叠 */
+.d08-scene .band-top {
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 8px;
+}
+/* 首轮 92px 在 1080 宽下换行溢出，收到 80px */
+.d08-scene .d08-h1 { font-size: 80px; }
+.d08-scene .d08-foot { font-size: 26px; gap: 14px; flex-wrap: wrap; }
+.d08-scene .d08-src { font-size: 19px; padding-left: 12px; }
+/* 未点亮的项 0.32 在暖米底上几乎看不见，抬到 0.62 */
+.d08-scene .viz-dim { opacity: 0.62; }
+/* 576 格阵必须是正方形，否则 24 列会把格子拉成竖条 */
+.d08-cells {
+  grid-template-columns: repeat(24, 1fr);
+  grid-template-rows: repeat(24, 1fr);
+  aspect-ratio: 1 / 1;
+  height: 100%;
+  width: auto;
+  max-width: 100%;
+  gap: 3px;
+}
+/* 双栏时两列都要能各自撑满，不允许被 SVG 固有比例顶破 */
+.d08-scene .viz-fill { min-width: 0; min-height: 0; }
+
+/* 首帧：放大镜做成贴在截图上的「镜头」，而不是右侧空栏里的孤零零图标 */
+.d08-lens {
+  position: absolute;
+  left: 16px;
+  bottom: 58px;
+  width: 32%;
+  aspect-ratio: 1 / 1;
+  filter: drop-shadow(0 16px 30px rgba(67, 48, 43, 0.25));
+}

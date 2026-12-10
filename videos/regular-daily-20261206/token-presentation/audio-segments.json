@@ -1,0 +1,80 @@
+[
+  {
+    "chapter": "hook",
+    "step": 1,
+    "text": "你问 AI：strawberry 里有几个 r。十个字母，三个 r。这题小孩都会。它经常答不对。问过它数数的人，多半撞上过。",
+    "audio": "hook/1.mp3"
+  },
+  {
+    "chapter": "hook",
+    "step": 2,
+    "text": "这不是段子。有论文专门测过一圈模型。他们拿一大堆单词让不同模型数。错得很有规律。",
+    "audio": "hook/2.mp3"
+  },
+  {
+    "chapter": "evidence",
+    "step": 1,
+    "text": "结论是：它们能认出字母，但数不清。字母出现超过两次，多数模型就数不对了。",
+    "audio": "evidence/1.mp3"
+  },
+  {
+    "chapter": "evidence",
+    "step": 2,
+    "text": "为什么？因为 AI 根本没看见这十个字母。单词进模型之前，先被切成几块。它读到的是一串数字，字母已经被打包了。",
+    "audio": "evidence/2.mp3"
+  },
+  {
+    "chapter": "mechanism",
+    "step": 1,
+    "text": "strawberry 被切成三块：st、raw、berry。每块换成一个数字编号。本机跑出来是 302、1618、19772。连整句问话，也要先拆成几块才进去。",
+    "audio": "mechanism/1.mp3"
+  },
+  {
+    "chapter": "mechanism",
+    "step": 2,
+    "text": "干这活的叫分词器，就是把文字切成块的工序。切出来的块，叫 token，词元，就是切字出来的那一块。它只负责装箱、贴号。箱子里装了什么，它不管。",
+    "audio": "mechanism/2.mp3"
+  },
+  {
+    "chapter": "mechanism",
+    "step": 3,
+    "text": "那为什么不干脆一个字母一块？字母只代表拼写，不携带意思。全切成字母，块数翻几倍，又慢又贵。",
+    "audio": "mechanism/3.mp3"
+  },
+  {
+    "chapter": "mechanism",
+    "step": 4,
+    "text": "模型拿到手的，是三个编号。让它数里面的 r，等于隔着封好的箱子数螺丝。",
+    "audio": "mechanism/4.mp3"
+  },
+  {
+    "chapter": "action",
+    "step": 1,
+    "text": "凡是需要看字的活，都容易翻车。数某个字母出现几次。把单词倒着拼。数一段话有几个汉字。问它第三个字符是什么。",
+    "audio": "action/1.mp3"
+  },
+  {
+    "chapter": "action",
+    "step": 2,
+    "text": "第一种修法：让它先拆开，再数。要它把每个字母单独写出来，一个一个划。拆成 s、t、r、a、w、b、e、r、r、y，再回答。这一招不用工具，改一句提问就行。",
+    "audio": "action/2.mp3"
+  },
+  {
+    "chapter": "action",
+    "step": 3,
+    "text": "第二种更稳：让代码去数。让它写一行 count，把结果交给电脑算。模型只负责报数，不负责数。代码看得见每一个字母，它不用猜。",
+    "audio": "action/3.mp3"
+  },
+  {
+    "chapter": "action",
+    "step": 4,
+    "text": "记住这个分工。能交给工具的，交给工具。只能问模型的，让它先把字母拆开。要懂意思的活，留给模型。",
+    "audio": "action/4.mp3"
+  },
+  {
+    "chapter": "close",
+    "step": 1,
+    "text": "下次它再数错，你就知道：它在数箱子，不是数字母。",
+    "audio": "close/1.mp3"
+  }
+]

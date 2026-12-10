@@ -1,0 +1,202 @@
+/* ─────────────────────────────────────────────────────────────────────
+ * ep09.css — 本章集共用版式工具（前缀 `.e9-`，仅本集使用）
+ *
+ * 约定（CHAPTER-CRAFT「版式密度」）：
+ *   · 每章根节点 = `.stage-3band`：band-top 钩子行 / band-main 主视觉 / band-foot 注释
+ *   · band-main 里的具象元素用 `.viz-fill` 撑满；并置用 `.e9-pair`
+ *   · 颜色 / 字体一律走 token，本文件不写 hex
+ * ───────────────────────────────────────────────────────────────────── */
+
+.e9-top {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  justify-content: center;
+}
+
+.e9-kicker {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-mono);
+  font-size: 20px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--text-mute);
+}
+.e9-kicker::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--accent);
+  flex: none;
+}
+
+.e9-h1 {
+  margin: 0;
+  font-family: var(--font-display-cn);
+  font-weight: 900;
+  font-size: 86px;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+.e9-h1 em {
+  font-style: normal;
+  color: var(--accent);
+}
+
+.e9-h2 {
+  margin: 0;
+  font-family: var(--font-display-cn);
+  font-weight: 800;
+  font-size: 64px;
+  line-height: 1.12;
+  letter-spacing: -0.015em;
+  color: var(--text);
+}
+.e9-h2 em {
+  font-style: normal;
+  color: var(--accent);
+}
+
+.e9-foot {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  font-family: var(--font-mono);
+  font-size: 21px;
+  letter-spacing: 0.03em;
+  color: var(--text-mute);
+  padding-bottom: 6px;
+}
+.e9-foot .e9-src {
+  font-size: 18px;
+  color: var(--text-faint);
+  text-align: right;
+}
+
+/* 主视觉盒：单元素撑满 / 双元素并置 */
+.e9-hero {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.e9-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 26px;
+  align-items: stretch;
+}
+.e9-pair > * {
+  height: 100%;
+  min-width: 0;
+}
+
+/* 角标：叠在主视觉上的一枚小元素（给"主角 + 上下文"） */
+.e9-overlay {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 44%;
+  aspect-ratio: 1 / 1;
+  padding: 10px;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: 28px;
+  box-shadow: var(--card-shadow);
+}
+
+/* 右侧窄栏：给主视觉配一句"成品/结果"的对照 */
+.e9-side {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 26px;
+  align-items: center;
+  height: 100%;
+}
+.e9-side-note {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 12px;
+  padding: 26px 22px;
+  border: 1px dashed var(--rule);
+  border-radius: 26px;
+  background: var(--surface-2);
+  font-family: var(--font-display-cn);
+  color: var(--text-mute);
+}
+.e9-side-note b {
+  font-size: 40px;
+  color: var(--text-faint);
+  font-weight: 800;
+}
+.e9-side-note span {
+  font-size: 22px;
+  line-height: 1.3;
+}
+
+/* 全亮态：给"三项全亮"的收束拍用（默认 ListStack 只亮一格） */
+.e9-all .viz-dim {
+  opacity: 1 !important;
+}
+
+/* 大数字（hero 级） */
+.e9-num {
+  font-family: var(--font-display-en);
+  font-weight: 900;
+  font-size: 132px;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: var(--accent);
+}
+
+/* 未点亮项：默认 .viz-dim 0.32 在暖米底上读不清（ep08 同款坑），本集抬到 0.55 */
+.e9-scene .viz-dim {
+  opacity: 0.55;
+}
+
+/* 侧栏大数字（给"主视觉 + 一句结论"的右侧窄栏用） */
+.e9-side-big {
+  font-family: var(--font-display-en);
+  font-weight: 900;
+  font-size: 92px;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: var(--accent);
+}
+.e9-side-label {
+  font-family: var(--font-display-cn);
+  font-weight: 700;
+  font-size: 26px;
+  color: var(--text-mute);
+  line-height: 1.3;
+}
+
+/* 柱图外框：BarChart 原生 1.45 横版，在 3:4 中部盒里会上下留大空；
+   套一层满高卡片框，把"留白"变成卡片内边距（视觉上不再像没内容） */
+.e9-chart-frame {
+  height: 100%;
+  padding: 26px 22px;
+  border: 1px solid var(--rule);
+  border-radius: 34px;
+  background: var(--surface);
+  box-shadow: var(--card-shadow);
+  display: grid;
+  place-items: center;
+}
+.e9-chart-frame > svg {
+  width: 100%;
+  height: 100%;
+}
+
+.e9-side-sub {
+  font-family: var(--font-display-cn);
+  font-size: 21px;
+  line-height: 1.4;
+  color: var(--text-faint);
+}

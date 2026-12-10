@@ -1,0 +1,171 @@
+/* x10.css —— ep10 四章共用样式（类前缀 x10-，不跨章 import，颜色/字体全走 token） */
+
+.x10-scene {
+  width: 100%;
+  height: 100%;
+}
+
+/* 三段式的顶部带默认是 flex 行，竖版里 kicker 会被大标题挤成两三行 → 改成上下堆叠 */
+.x10-scene .band-top {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.x10-kick {
+  font-family: var(--font-mono);
+  font-size: 26px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-mute);
+}
+
+.x10-h1 {
+  margin: 14px 0 0;
+  font-family: var(--font-display-cn);
+  font-weight: 800;
+  font-size: 76px;
+  line-height: 1.12;
+  letter-spacing: -0.01em;
+  color: var(--text);
+}
+
+.x10-h1 em {
+  font-style: normal;
+  color: var(--accent);
+}
+
+.x10-src {
+  font-family: var(--font-mono);
+  font-size: 20px;
+  color: var(--text-faint);
+}
+
+/* 中部叠放容器（chips / 放大镜 / 时间轴 + 分支块） */
+.x10-rel {
+  position: relative;
+}
+
+/* `.viz-fill > *` 会把直接子元素钉成 100%×100%（base.css），所以浮层元素
+   必须包一层 overlay 再绝对定位，否则徽章会被拉成整屏大圆 */
+.x10-overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.x10-tl {
+  width: 100%;
+  height: 330px;
+}
+
+.x10-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: space-evenly;
+  gap: 22px;
+}
+
+/* 终端命令行偏长（41 字符），32px mono 会顶出右边界 → 本片专用收紧到 26px */
+.x10-term text {
+  font-size: 24px !important;
+}
+
+.x10-term-title text {
+  font-size: 22px !important;
+}
+
+/* ── 首个版本徽章（step 2） ── */
+.x10-chip {
+  position: absolute;
+  right: 3%;
+  padding: 16px 26px;
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 30px;
+  letter-spacing: 0.02em;
+  background: var(--surface);
+  border: 3px solid var(--rule);
+  color: var(--text-mute);
+  animation: x10-pop 110ms ease-out both;
+}
+
+.x10-chip-bad {
+  top: 26%;
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.x10-chip-ok {
+  bottom: 30%;
+}
+
+/* ── 放大镜（step 7） ── */
+.x10-mag {
+  position: absolute;
+  right: 1%;
+  top: 58%;
+  width: 26%;
+  animation: x10-pop 110ms ease-out both;
+}
+
+/* ── 二分支动作块（step 8） ── */
+.x10-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.x10-act {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 34px 30px;
+  border-radius: 22px;
+  background: var(--surface-2);
+  border: 2px solid var(--rule);
+}
+
+.x10-act-on {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+}
+
+.x10-act-k {
+  font-family: var(--font-display-cn);
+  font-weight: 800;
+  font-size: 36px;
+  min-width: 84px;
+  color: var(--text);
+}
+
+.x10-act-on .x10-act-k {
+  color: var(--accent);
+}
+
+.x10-act-v {
+  font-family: var(--font-body);
+  font-size: 32px;
+  color: var(--text-2);
+}
+
+/* ── 底部金句（step 8） ── */
+.x10-line {
+  font-family: var(--font-display-cn);
+  font-weight: 800;
+  font-size: 44px;
+  color: var(--accent);
+}
+
+@keyframes x10-pop {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}

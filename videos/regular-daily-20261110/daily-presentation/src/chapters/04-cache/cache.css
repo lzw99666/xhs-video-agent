@@ -1,0 +1,124 @@
+/* 04 · 一折，一改就作废 —— 类前缀 c10- */
+.c10-top {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.c10-kick {
+  font-family: var(--font-mono);
+  font-size: 24px;
+  letter-spacing: 0.14em;
+  color: var(--text-mute);
+}
+
+.c10-h2 {
+  margin: 0;
+  font-family: var(--font-display-cn);
+  font-size: 76px;
+  line-height: 1.14;
+  color: var(--text);
+}
+
+.c10-h2 em {
+  font-style: normal;
+  color: var(--accent);
+}
+
+.c10-shotwrap {
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+}
+
+.c10-frame {
+  width: 100%;
+  height: 400px;
+  flex: 0 0 auto;
+}
+
+.c10-frame .sf-body > img {
+  object-fit: contain;
+}
+
+.c10-tag {
+  align-self: flex-start;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 22px;
+  border-radius: 20px;
+  background: var(--accent);
+  box-shadow: 0 16px 38px rgba(20, 184, 166, 0.35);
+}
+
+.c10-tag-n {
+  font-size: 42px;
+  line-height: 1;
+  font-weight: 900;
+  color: #fff;
+}
+
+.c10-tag-t {
+  font-family: var(--font-display-cn);
+  font-size: 26px;
+  color: rgba(255, 255, 255, 0.94);
+}
+
+.c10-wrap {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.c10-stamp {
+  position: absolute;
+  right: 26px;
+  bottom: 34px;
+  transform: rotate(-9deg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.c10-stamp-t {
+  font-family: var(--font-mono);
+  font-size: 54px;
+  font-weight: 700;
+  color: var(--text-faint);
+  letter-spacing: 0.04em;
+}
+
+.c10-stamp-l {
+  width: 100%;
+  height: 6px;
+  border-radius: 3px;
+  background: #c0392b;
+  opacity: 0.85;
+  transform: rotate(-3deg);
+}
+
+.c10-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.c10-src {
+  font-family: var(--font-mono);
+  font-size: 20px;
+  color: var(--text-faint);
+  white-space: nowrap;
+}

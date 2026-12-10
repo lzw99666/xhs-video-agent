@@ -1,0 +1,47 @@
+/* 04 · burn —— 前缀 .bn- */
+.bn-top {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.bn-kick {
+  font-family: var(--font-mono);
+  font-size: 22px;
+  letter-spacing: 0.16em;
+  color: var(--text-mute);
+}
+
+.bn-h2 {
+  font-family: var(--font-display-cn);
+  font-size: 62px;
+  line-height: 1.15;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--text);
+  margin: 0;
+}
+
+.bn-h2 em {
+  font-style: normal;
+  color: var(--accent);
+}
+
+.bn-band,
+.bn-rects {
+  width: 100%;
+  height: 100%;
+}
+
+.bn-foot {
+  justify-content: space-between;
+  font-family: var(--font-body);
+  font-size: 26px;
+  color: var(--text-2);
+}
+
+.bn-src {
+  font-family: var(--font-mono);
+  font-size: 20px;
+  color: var(--text-faint);
+}

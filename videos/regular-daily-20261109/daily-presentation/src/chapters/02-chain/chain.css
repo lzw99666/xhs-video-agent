@@ -1,0 +1,130 @@
+/* 02 · 它不是算，是接龙 —— 类前缀 c9- */
+.c9-top {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.c9-kick {
+  font-family: var(--font-mono);
+  font-size: 24px;
+  letter-spacing: 0.16em;
+  color: var(--text-mute);
+}
+
+.c9-h2 {
+  margin: 0;
+  font-family: var(--font-display-cn);
+  font-size: 78px;
+  line-height: 1.14;
+  color: var(--text);
+}
+
+.c9 em {
+  font-style: normal;
+  color: var(--accent);
+}
+
+.c9-stack {
+  height: 100%;
+  width: 94%;
+  margin: 0 auto;
+}
+
+.c9-two {
+  height: 100%;
+  display: grid;
+  grid-template-columns: 0.92fr 1fr;
+  gap: 34px;
+  align-items: stretch;
+}
+
+.c9-doc {
+  height: 100%;
+  min-height: 0;
+}
+
+.c9-doc > svg {
+  width: 100%;
+  height: 100%;
+}
+
+.c9-side {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 16px;
+}
+
+.c9-big {
+  font-size: 132px;
+  color: var(--accent);
+  line-height: 0.95;
+}
+
+.c9-side-t {
+  font-family: var(--font-display-cn);
+  font-size: 38px;
+  color: var(--text-2);
+  line-height: 1.35;
+}
+
+.c9-div {
+  margin: 12px 0;
+}
+
+.c9-side-t2 {
+  font-size: 29px;
+  line-height: 1.6;
+  color: var(--text-mute);
+}
+
+/* step 3：真实截图 + 中文原话 */
+.c9-lay {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.c9-shot {
+  flex: 0 0 auto;
+  height: 320px;
+}
+
+.c9-quote {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 14px;
+  padding: 8px 4px;
+}
+
+.c9-quote p {
+  margin: 0;
+  font-family: var(--font-display-cn);
+  font-size: 48px;
+  line-height: 1.38;
+  color: var(--text);
+}
+
+.c9-quote span {
+  font-family: var(--font-mono);
+  font-size: 21px;
+  color: var(--text-faint);
+}
+
+.c9-foot {
+  justify-content: space-between;
+  font-size: 25px;
+  color: var(--text-mute);
+}
+
+.c9-src {
+  font-family: var(--font-mono);
+  font-size: 21px;
+  color: var(--text-faint);
+}

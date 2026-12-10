@@ -1,0 +1,54 @@
+/* 05 · action —— 前缀 .ac- */
+.ac-top {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.ac-kick {
+  font-family: var(--font-mono);
+  font-size: 22px;
+  letter-spacing: 0.16em;
+  color: var(--text-mute);
+}
+
+.ac-h2 {
+  font-family: var(--font-display-cn);
+  font-size: 62px;
+  line-height: 1.15;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--text);
+  margin: 0;
+}
+
+.ac-h2 em {
+  font-style: normal;
+  color: var(--accent);
+}
+
+.ac-foot {
+  justify-content: space-between;
+  align-items: flex-end;
+  font-family: var(--font-body);
+  font-size: 26px;
+  color: var(--text-2);
+}
+
+.ac-close {
+  font-size: 38px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.ac-src {
+  font-family: var(--font-mono);
+  font-size: 20px;
+  color: var(--text-faint);
+}
+
+/* 收尾页：三根柱统一实色（BarChart 在 activeIndex<0 时用软色，这里盖成主色） */
+.ac .viz rect.viz-grow {
+  fill: var(--accent) !important;
+  opacity: 0.82;
+}

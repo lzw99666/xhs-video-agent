@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "xiaohongshu": {
+      "url": "http://localhost:18060/mcp",
+      "transport": "streamable-http"
+    }
+  },
+  "_说明": "WorkBuddy 自定义连接器填这项。先运行 start-mcp.ps1 确保服务在线，再在 WorkBuddy 设置>MCP>手动配置 中填入上面的 URL。若 WorkBuddy 只支持 stdio 型 command 配置，则改用: command=D:\\workbuddy_project\\video\\mcp\\xiaohongshu-mcp.exe"
+}

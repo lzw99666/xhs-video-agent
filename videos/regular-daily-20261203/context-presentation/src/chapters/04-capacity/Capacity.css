@@ -1,0 +1,79 @@
+.cp-scene .band-top {
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  gap: 6px;
+}
+.cp-scene .cp-h2 {
+  font-family: var(--font-display-cn);
+  font-size: 64px;
+  line-height: 1.14;
+  margin: 0;
+  max-width: 980px;
+}
+.cp-scene .cp-h2 em {
+  font-style: normal;
+  color: var(--accent);
+}
+
+.cp-scene .cp-shot {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+}
+.cp-scene .cp-shot img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border: var(--bw-1) solid var(--rule);
+  border-radius: var(--r-card);
+  background: var(--surface-2);
+}
+/* 框住 Claimed / Effective 两列的 128K→64K 行 */
+.cp-scene .cp-box {
+  position: absolute;
+  left: 26.5%;
+  right: 50.5%;
+  top: 72%;
+  height: 17.5%;
+  border: 4px solid var(--accent);
+  border-radius: 8px;
+  background: color-mix(in srgb, var(--accent) 7%, transparent);
+  pointer-events: none;
+}
+.cp-scene .cp-box-k {
+  position: absolute;
+  left: 50%;
+  bottom: -44px;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  font-family: var(--font-mono);
+  font-size: 21px;
+  letter-spacing: 0.05em;
+  color: var(--accent);
+  background: var(--surface);
+  padding: 3px 12px;
+  border-radius: 4px;
+}
+.cp-scene .cp-mag {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 220px;
+}
+.cp-scene .cp-mag > .viz {
+  width: 100%;
+  height: auto;
+}
+
+.cp-scene .cp-cards {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+.cp-scene .viz-dim {
+  opacity: 0.72;
+}

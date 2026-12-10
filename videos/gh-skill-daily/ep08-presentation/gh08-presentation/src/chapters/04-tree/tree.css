@@ -1,0 +1,189 @@
+/* 04 · tree —— 前缀 tr- */
+.tr-split {
+  height: 100%;
+  grid-template-columns: 1.15fr 0.85fr;
+}
+
+.tr-tree-col {
+  position: relative;
+  justify-content: center;
+  height: 100%;
+}
+
+.tr-tree-col .viz {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.tr-side {
+  justify-content: space-between;
+  gap: 18px;
+  height: 100%;
+}
+
+.tr-side .tr-window {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.tr-side .tr-window .g-shot {
+  flex: 1 1 auto;
+  min-height: 0;
+  height: 0;
+  object-fit: cover;
+  object-position: top left;
+}
+
+.tr-four {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.tr-four-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 12px 16px;
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  background: var(--surface-2);
+}
+
+.tr-four-row.is-on {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.tr-four-row .k {
+  font-family: var(--font-display-cn);
+  font-weight: 700;
+  font-size: 26px;
+  color: var(--text);
+  white-space: nowrap;
+}
+
+.tr-four-row .v {
+  font-family: var(--font-mono);
+  font-size: 20px;
+  color: var(--text-mute);
+  text-align: right;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tr-vert {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  height: 100%;
+}
+
+.tr-win2 {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.tr-templates {
+  flex: 1 1 auto;
+  min-height: 0;
+  height: 0;
+  object-fit: cover;
+  object-position: top left;
+}
+
+.tr-dir-row {
+  display: flex;
+  gap: 18px;
+  flex: none;
+}
+
+.tr-dir-row .tr-dir {
+  flex: 1 1 0;
+}
+
+.tr-dir {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 20px 18px 18px;
+  border: 1px solid var(--rule);
+  border-left: 3px solid var(--rule);
+  border-radius: 10px;
+  background: var(--surface-2);
+  opacity: 0.7;
+}
+
+.tr-dir.is-on {
+  opacity: 1;
+  border-color: var(--accent);
+  border-left-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.tr-dir .n {
+  font-family: var(--font-mono);
+  font-size: 27px;
+  color: var(--text);
+}
+
+.tr-dir.is-on .n {
+  color: var(--accent);
+}
+
+.tr-dir .t {
+  font-family: var(--font-body);
+  font-size: 21px;
+  line-height: 1.4;
+  color: var(--text-mute);
+}
+
+/* 结构树第一拍：树通栏 + 四样条带 */
+.tr-top {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  width: 100%;
+  height: 100%;
+}
+
+.tr-folder {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 0;
+}
+
+.tr-folder .viz {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.tr-top .tr-four {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  flex: none;
+}
+
+.tr-top .tr-four-row {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  padding: 14px 16px;
+}
+
+.tr-top .tr-four-row .v {
+  text-align: left;
+  font-size: 19px;
+}

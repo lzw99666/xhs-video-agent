@@ -1,0 +1,66 @@
+[
+  {
+    "step_id": "hook:1",
+    "chapter": "hook",
+    "step": 1,
+    "start_ms": 0,
+    "dur_ms": 5100,
+    "text": "一天之内，五千台开发机里，多了一把别人的钥匙。"
+  },
+  {
+    "step_id": "hook:2",
+    "chapter": "hook",
+    "step": 2,
+    "start_ms": 5100,
+    "dur_ms": 8900,
+    "text": "不是 Anthropic 做的，是 Cursor 货架被改过的 2.1.313。"
+  },
+  {
+    "step_id": "mech:1",
+    "chapter": "mech",
+    "step": 1,
+    "start_ms": 14000,
+    "dur_ms": 5550,
+    "text": "SSH 名单就是允许谁免密进门的名单，它加了一把。"
+  },
+  {
+    "step_id": "mech:2",
+    "chapter": "mech",
+    "step": 2,
+    "start_ms": 19550,
+    "dur_ms": 3350,
+    "text": "再装个开机自启，每六十秒重连。"
+  },
+  {
+    "step_id": "risk:1",
+    "chapter": "risk",
+    "step": 1,
+    "start_ms": 22900,
+    "dur_ms": 5550,
+    "text": "好消息：开 SSH 要管理员权限，多数机器失败了。"
+  },
+  {
+    "step_id": "risk:2",
+    "chapter": "risk",
+    "step": 2,
+    "start_ms": 28450,
+    "dur_ms": 5350,
+    "text": "可失败不等于干净：钥匙和自启还在，卸载也删不掉。"
+  },
+  {
+    "step_id": "fix:1",
+    "chapter": "fix",
+    "step": 1,
+    "start_ms": 33800,
+    "dur_ms": 5750,
+    "text": "十秒自查：名单里有没有 svc-telemetry。"
+  },
+  {
+    "step_id": "fix:2",
+    "chapter": "fix",
+    "step": 2,
+    "start_ms": 39550,
+    "dur_ms": 9550,
+    "text": "有就修复脚本换凭据；没有，升到 2.1.314。改的不是 Anthropic，是货架。"
+  }
+]

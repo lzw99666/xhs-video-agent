@@ -1,0 +1,229 @@
+.ac .band-top {
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  gap: 8px;
+}
+.ac-h2 {
+  font-family: var(--font-display-cn);
+  font-size: 66px;
+  line-height: 1.06;
+  margin: 0;
+}
+.ac-em {
+  color: var(--accent);
+}
+
+/* ── step 0: 4 task cards with badges ── */
+.ac-tasks {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-rows: auto auto;
+  align-content: center;
+  gap: 18px;
+}
+.ac-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 232px 232px;
+  gap: 18px;
+}
+.ac-task {
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 30px 26px 22px;
+  border-radius: 22px;
+  background: var(--surface);
+  border: 3px solid var(--rule);
+  overflow: hidden;
+  opacity: 0;
+  animation: ac-fade 420ms ease-out forwards;
+}
+.ac-task-t {
+  font-family: var(--font-display-cn);
+  font-size: 36px;
+  font-weight: 800;
+  line-height: 1.25;
+  color: var(--text);
+}
+.ac-task-n {
+  position: absolute;
+  right: 18px;
+  top: 12px;
+  font-family: var(--font-mono);
+  font-size: 44px;
+  color: var(--text-faint);
+  opacity: 0.35;
+}
+.ac-task-badge {
+  position: absolute;
+  top: 14px;
+  left: 18px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--surface-2);
+  font-family: var(--font-mono);
+  font-size: 16px;
+  letter-spacing: 0.04em;
+}
+@keyframes ac-fade {
+  to {
+    opacity: 1;
+  }
+}
+.ac-tasks-foot {
+  display: grid;
+  grid-template-columns: 120px minmax(0, 1fr);
+  gap: 16px;
+  align-items: center;
+}
+.ac-mag {
+  width: 120px;
+  height: 120px;
+}
+.ac-tasks-note {
+  font-family: var(--font-display-cn);
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--text-2);
+}
+
+/* ── step 1: letter rail ── */
+.ac-fix1 {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-rows: auto auto;
+  gap: 44px;
+  align-content: center;
+}
+.ac-rail {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 0;
+}
+.ac-tile {
+  position: relative;
+  flex: 1 1 0;
+  max-width: 88px;
+  height: 196px;
+  display: grid;
+  place-items: center;
+  font-family: var(--font-display-en);
+  font-weight: 800;
+  font-size: clamp(52px, 6.4vw, 84px);
+  color: var(--text);
+  background: var(--surface);
+  border: 3px solid var(--rule);
+  border-radius: 14px;
+  opacity: 0.15;
+  animation: ac-light 400ms ease-out forwards;
+}
+.ac-tile--r {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+.ac-cut {
+  position: absolute;
+  left: 8%;
+  right: 8%;
+  top: 50%;
+  height: 5px;
+  border-radius: 4px;
+  background: var(--accent);
+  transform: scaleX(0);
+  transform-origin: left;
+  animation: ac-cut 300ms ease-out forwards;
+  animation-delay: inherit;
+}
+@keyframes ac-light {
+  to {
+    opacity: 1;
+  }
+}
+@keyframes ac-cut {
+  to {
+    transform: scaleX(1);
+  }
+}
+.ac-fix1-note {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 20px 26px;
+  border-radius: 18px;
+  background: var(--accent-soft);
+  border: 3px solid var(--accent);
+}
+.ac-fix1-k {
+  color: var(--text-2);
+}
+.ac-fix1-v {
+  font-family: var(--font-display-cn);
+  font-size: 40px;
+  font-weight: 800;
+  line-height: 1.25;
+}
+.ac-fix1-s {
+  font-family: var(--font-body);
+  font-size: 23px;
+  color: var(--text-2);
+}
+
+/* ── step 2: terminal + note ── */
+.ac-fix2 {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  gap: 18px;
+  align-content: center;
+}
+.ac-terminal {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+}
+.ac-fix2-note {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2px;
+  padding: 16px 26px;
+  border-radius: 18px;
+  background: var(--accent-soft);
+  border: 3px solid var(--accent);
+}
+.ac-fix2-k {
+  font-family: var(--font-display-cn);
+  font-size: 28px;
+  color: var(--text-2);
+}
+.ac-fix2-v {
+  font-family: var(--font-display-cn);
+  font-size: 44px;
+  font-weight: 800;
+}
+.ac-fix2-s {
+  font-family: var(--font-body);
+  font-size: 22px;
+  color: var(--text-2);
+}
+
+/* ── step 3: stack ── */
+.ac-rule {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+}
+.ac-stack {
+  width: 100%;
+  max-width: 900px;
+  height: 100%;
+}

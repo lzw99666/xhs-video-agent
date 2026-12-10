@@ -1,0 +1,103 @@
+.qql-scene .qql-h2 {
+  font-family: var(--font-display-cn);
+  font-size: 96px;
+  line-height: 1.08;
+  margin: 14px 0 0;
+}
+.qql-scene .qql-h2-sm { font-size: 72px; }
+.qql-scene .qql-h2 em {
+  font-family: var(--font-display-en);
+  font-style: italic;
+  color: var(--accent);
+}
+.qql-scene .qql-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 28px;
+  align-items: center;
+  height: 100%;
+  width: 100%;
+}
+.qql-scene .qql-shot {
+  margin: 0;
+  height: 100%;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.qql-scene .qql-shot img {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: contain;
+  object-position: top center;
+  border: 1px solid var(--rule);
+  background: var(--surface);
+}
+.qql-scene .qql-shot figcaption {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--text-mute);
+}
+.qql-scene .qql-split2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 36px;
+  align-items: center;
+  height: 100%;
+  width: 100%;
+}
+.qql-scene .qql-notes { display: flex; flex-direction: column; gap: 26px; }
+.qql-scene .qql-note {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  border-left: 6px solid var(--accent);
+  padding-left: 22px;
+}
+.qql-scene .qql-k {
+  font-family: var(--font-mono);
+  font-size: 18px;
+  letter-spacing: 0.08em;
+  color: var(--text-mute);
+}
+.qql-scene .qql-v {
+  font-family: var(--font-display-cn);
+  font-size: 42px;
+  line-height: 1.2;
+}
+.qql-scene .qql-p {
+  font-family: var(--font-body);
+  font-size: 24px;
+  line-height: 1.6;
+  color: var(--text-2);
+  margin: 0;
+}
+.qql-scene .qql-boxes {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+}
+.qql-scene .qql-equal {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  justify-content: center;
+}
+.qql-scene .qql-eq-line {
+  height: 2px;
+  width: 120px;
+  background: var(--rule);
+}
+
+.qql-split > *, .qql-split2 > * {
+  position: relative !important;
+  inset: auto !important;
+  min-width: 0;
+  min-height: 0;
+  width: 100%;
+  height: 100%;
+}
+.qql-split svg, .qql-split2 svg { width: 100%; height: 100%; overflow: hidden; }

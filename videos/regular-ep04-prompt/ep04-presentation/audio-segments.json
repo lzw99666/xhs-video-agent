@@ -1,0 +1,104 @@
+[
+  {
+    "chapter": "hook",
+    "step": 1,
+    "text": "你有没有这种经历——同样一句话问 AI，它有时答得贼好，有时答得驴唇不对马嘴。问题往往不出在模型，出在你那句 Prompt。",
+    "audio": "hook/1.mp3"
+  },
+  {
+    "chapter": "hook",
+    "step": 2,
+    "text": "我是 Ziv，中国地质大学，非科班，正在自学 AI。今天两分钟，聊聊写 Prompt 最容易踩的三个坑，看完你至少知道怎么让它听话。",
+    "audio": "hook/2.mp3"
+  },
+  {
+    "chapter": "what",
+    "step": 1,
+    "text": "先说结论：Prompt 不是你丢给搜索引擎的那个词，它是给 AI 的任务说明书。写清楚了，它才听得懂。",
+    "audio": "what/1.mp3"
+  },
+  {
+    "chapter": "what",
+    "step": 2,
+    "text": "对比一下就懂：你说「帮我写个总结」，AI 只能瞎猜你要啥。但你要是说「你是资深编辑，把这篇 500 字文章总结成 3 条要点，每条不超 20 字」——结果一下就对齐了。",
+    "audio": "what/2.mp3"
+  },
+  {
+    "chapter": "what",
+    "step": 3,
+    "text": "差别就在三个要素：你是谁、要它干啥、输出长啥样。这三样写全了，AI 才不跑偏。",
+    "audio": "what/3.mp3"
+  },
+  {
+    "chapter": "cost",
+    "step": 1,
+    "text": "坑一，最典型的：把 AI 当搜索引擎，一句话甩过去。「帮我写个周报」「给我讲讲区块链」——这种模糊指令，AI 只能赌你的意图。",
+    "audio": "cost/1.mp3"
+  },
+  {
+    "chapter": "cost",
+    "step": 2,
+    "text": "它又不是你肚子里的蛔虫。没给背景、没给目标，它只能按最常见的理解答，答非所问太正常了。",
+    "audio": "cost/2.mp3"
+  },
+  {
+    "chapter": "cost",
+    "step": 3,
+    "text": "破法就一句：先写「你是谁 + 要啥 + 有啥约束」。角色、任务、格式这三样给齐，对齐率立刻上来。",
+    "audio": "cost/3.mp3"
+  },
+  {
+    "chapter": "window",
+    "step": 1,
+    "text": "坑二：一次贪心，塞五个要求进去，还不说要什么格式。AI 也懵，只能一样给你来一点。",
+    "audio": "window/1.mp3"
+  },
+  {
+    "chapter": "window",
+    "step": 2,
+    "text": "结果就是东一榔头西一棒，给你一大段黏在一起的文字，你想摘重点还得自己再整理一遍。",
+    "audio": "window/2.mp3"
+  },
+  {
+    "chapter": "window",
+    "step": 3,
+    "text": "破法：要求分点列清楚，再指定输出格式——要列表就写「用 markdown 列表」，要结构化就写「输出 JSON」。把活儿说细，它才交得整齐。",
+    "audio": "window/3.mp3"
+  },
+  {
+    "chapter": "save",
+    "step": 1,
+    "text": "坑三最可惜：拿到不满意的结果，第一反应是换模型、骂它笨，从来不想着改 Prompt。",
+    "audio": "save/1.mp3"
+  },
+  {
+    "chapter": "save",
+    "step": 2,
+    "text": "但你没给它示例啊。复杂任务不带 few-shot，同一类指令能反复翻车。模型背锅，其实是你没教它。",
+    "audio": "save/2.mp3"
+  },
+  {
+    "chapter": "save",
+    "step": 3,
+    "text": "破法：给一两个示例，再一轮一轮改。Prompt 是调出来的，不是一次写对的。改 Prompt 比换模型管用得多。",
+    "audio": "save/3.mp3"
+  },
+  {
+    "chapter": "count",
+    "step": 1,
+    "text": "回头看这三个坑：指令模糊、贪心没格式、不迭代。对应三句话——给角色、给格式、给示例。",
+    "audio": "count/1.mp3"
+  },
+  {
+    "chapter": "count",
+    "step": 2,
+    "text": "怎么练？就从这最小公式开始：你是谁 + 要啥 + 怎么输出。写一条、看结果、改一条，手感是这么磨出来的。",
+    "audio": "count/2.mp3"
+  },
+  {
+    "chapter": "ending",
+    "step": 1,
+    "text": "所以写 Prompt 是个技术活，踩完这三个坑就入门了。我是 Ziv，AI 这么大，一次啃一口。下期聊聊 Agent——怎么让 AI 自己一步步把活干完。",
+    "audio": "ending/1.mp3"
+  }
+]

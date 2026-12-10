@@ -1,0 +1,86 @@
+[
+  {
+    "chapter": "hook",
+    "step": 1,
+    "text": "你让 AI 写个后台页面，三分钟出稿。打开一看，一眼就是 AI 做的。同一个页面，左边直接写，右边先查规则。",
+    "audio": "hook/1.mp3"
+  },
+  {
+    "chapter": "hook",
+    "step": 2,
+    "text": "差的就是一张表，叫 UI UX Pro Max。14.7 万星，今天涨 1400。表里一百九十多条行业规则、八十来种风格、一百九十多套配色、七十多组字体搭配。",
+    "audio": "hook/2.mp3"
+  },
+  {
+    "chapter": "what",
+    "step": 1,
+    "text": "它是给 AI 用的设计数据库。不出图，给判断：这行用什么风格，配什么色，避开什么。",
+    "audio": "what/1.mp3"
+  },
+  {
+    "chapter": "what",
+    "step": 2,
+    "text": "流程是五路并查：先认产品类型，192 类挑一类；再查风格、配色、页面结构、字体配对。五路拼成一份设计规则，就叫设计系统。最后一段永远是别做什么。",
+    "audio": "what/2.mp3"
+  },
+  {
+    "chapter": "install",
+    "step": 1,
+    "text": "装它两行：npm 装命令行，uipro init 加你的 AI 名字。Claude Code、Cursor、Trae 都认。装完你提需求，它先查表。",
+    "audio": "install/1.mp3"
+  },
+  {
+    "chapter": "tree",
+    "step": 1,
+    "text": "装完先看它凭什么。846 个文件，最上层十几个目录；有用的就三个：cli 是安装器，src 是数据本体，stack 是示例。",
+    "audio": "tree/1.mp3"
+  },
+  {
+    "chapter": "tree",
+    "step": 2,
+    "text": "真正要看的只有一个：src 下的 ui-ux-pro-max。data 里全是表，风格、配色、字体、图表各一张。",
+    "audio": "tree/2.mp3"
+  },
+  {
+    "chapter": "tree",
+    "step": 3,
+    "text": "就这么一列关键词：极简、玻璃感、野兽派、黏土感。查，就是在这堆词里找最近的那条。",
+    "audio": "tree/3.mp3"
+  },
+  {
+    "chapter": "skill1",
+    "step": 1,
+    "text": "它的能力分三类：第一类，出设计系统——美容 SPA，首屏加评价，软阴影，主色 E8B4B8 配草绿，按钮金色，字体 Cormorant。",
+    "audio": "skill1/1.mp3"
+  },
+  {
+    "chapter": "skill1",
+    "step": 2,
+    "text": "但最有用的是最下面那段：深色、霓虹、AI 紫粉渐变，全写进别做。银行、诊所各有禁区。",
+    "audio": "skill1/2.mp3"
+  },
+  {
+    "chapter": "skill23",
+    "step": 1,
+    "text": "第二类，交付前检查：图标别拿 emoji 凑，对比度至少 4.5 比 1，tab 键要看得见焦点，开了减少动效别硬上动画。",
+    "audio": "skill23/1.mp3"
+  },
+  {
+    "chapter": "skill23",
+    "step": 2,
+    "text": "第三类，救老项目。不用推倒重来：先读你现有的颜色变量，一个组件一个组件换，换完再验深色模式。",
+    "audio": "skill23/2.mp3"
+  },
+  {
+    "chapter": "foryou",
+    "step": 1,
+    "text": "谁该装：用 AI 写前端、自己不是设计师的人。谁别装：已经有设计规范，或者你只想要一张效果图。",
+    "audio": "foryou/1.mp3"
+  },
+  {
+    "chapter": "verdict",
+    "step": 1,
+    "text": "回到开头那两张图。差的不是模型，是它动手前有没有查表。今天就一件事：记住一句话，写 UI 之前先出设计系统，写进项目里给 AI 看的说明书。第四期完。",
+    "audio": "verdict/1.mp3"
+  }
+]

@@ -1,0 +1,16 @@
+file 'D:/workbuddy_project/video/videos/regular-ep10-60s/ep10-presentation/raw/shots/step-hook-1.png'
+duration 5.750
+file 'D:/workbuddy_project/video/videos/regular-ep10-60s/ep10-presentation/raw/shots/step-hook-2.png'
+duration 6.750
+file 'D:/workbuddy_project/video/videos/regular-ep10-60s/ep10-presentation/raw/shots/step-mech-1.png'
+duration 6.150
+file 'D:/workbuddy_project/video/videos/regular-ep10-60s/ep10-presentation/raw/shots/step-mech-2.png'
+duration 4.776
+file 'D:/workbuddy_project/video/videos/regular-ep10-60s/ep10-presentation/raw/shots/step-risk-1.png'
+duration 6.075
+file 'D:/workbuddy_project/video/videos/regular-ep10-60s/ep10-presentation/raw/shots/step-risk-2.png'
+duration 6.100
+file 'D:/workbuddy_project/video/videos/regular-ep10-60s/ep10-presentation/raw/shots/step-fix-1.png'
+duration 5.275
+file 'D:/workbuddy_project/video/videos/regular-ep10-60s/ep10-presentation/raw/shots/step-fix-2.png'
+duration 8.575

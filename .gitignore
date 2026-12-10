@@ -1,0 +1,50 @@
+# ==== 凭据（绝不入库） ====
+cookies.json
+mcp/cookies*.json
+mcp/*.bak-*.json
+mcp/cookies.bak-*
+tools/metrics/session.json
+tools/metrics/login-result.txt
+*.cookies.json
+
+# ==== 二进制 / 可执行 ====
+mcp/*.exe
+mcp/*.exe.bak-*
+videos/**/*.exe
+videos/**/*.node
+
+# ==== 视频与音频产物（体积大，可由源码重生成） ====
+videos/**/*.mp4
+videos/**/*.webm
+videos/**/*.mov
+videos/**/*.wav
+videos/**/*.mp3
+videos/**/*.pcm
+videos/**/*.m4a
+
+# ==== 依赖 ====
+node_modules/
+**/node_modules/
+
+# ==== 运行时缓存与日志 ====
+cache/
+.cheat-cache/
+.screenshots/
+*.log
+mcp/login-*.log
+**/__pycache__/
+err.txt
+_shots_ctx/
+
+# ==== 编辑器 / 工具 ====
+.trae/
+.workbuddy/
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+
+# ==== 内嵌独立仓库（自带 .git，作为整体忽略） ====
+.codebuddy/skills/cheat-on-content/
+publish/xhs-video-agent/
+skills/cheat-on-content/

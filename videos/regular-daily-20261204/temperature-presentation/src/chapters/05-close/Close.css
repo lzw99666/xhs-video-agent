@@ -1,0 +1,38 @@
+.tk-close .band-top {
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  gap: 4px;
+}
+.tk-close .tk-ch {
+  font-family: var(--font-display-cn);
+  font-size: 68px;
+  line-height: 1.1;
+  margin: 0;
+}
+.tk-loop {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+.tk-loop .viz {
+  position: relative;
+  width: 600px;
+  height: 600px;
+  flex: 0 0 auto;
+}
+.tk-pole {
+  font-family: var(--font-display-cn);
+  font-size: 40px;
+  color: var(--text-2);
+  border-bottom: 4px solid var(--rule);
+  padding-bottom: 6px;
+}
+.tk-pole--r {
+  border-bottom-color: var(--accent);
+  color: var(--accent);
+}

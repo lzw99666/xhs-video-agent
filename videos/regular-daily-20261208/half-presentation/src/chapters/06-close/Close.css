@@ -1,0 +1,26 @@
+.cl-top { flex-direction: column; align-items: flex-start; gap: 10px; }
+.cl-h2 {
+  font-family: var(--font-display-cn);
+  font-size: 74px;
+  font-weight: 900;
+  line-height: 1.12;
+}
+.cl-main {
+  width: 100%;
+  justify-items: stretch;
+  align-content: center;
+  gap: 20px;
+}
+.cl-main > * { width: 100%; }
+.cl-chat { width: 100%; height: 330px; overflow: hidden; }
+.cl-chat svg { width: 100%; height: 100%; display: block; }
+.cl-chat .viz-dim { opacity: 0.86; }
+.cl-line {
+  font-family: var(--font-display-cn);
+  font-size: 50px;
+  font-weight: 800;
+  line-height: 1.3;
+  text-align: center;
+  color: var(--text);
+}
+.cl-em { color: var(--accent); }

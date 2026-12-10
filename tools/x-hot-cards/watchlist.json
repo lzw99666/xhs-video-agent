@@ -1,0 +1,19 @@
+{
+  "spokespeople": [
+    { "handle": "thsottiaux", "name": "Tibo (OpenAI Codex / Dots)", "topics": ["Codex reset", "Dots", "OpenAI product"] },
+    { "handle": "OfficialLoganK", "name": "Logan Kilpatrick (Google Gemini / AI Studio)", "topics": ["Gemini", "AI Studio", "Antigravity"] },
+    { "handle": "_mohansolo", "name": "Varun Mohan (Google DeepMind / Antigravity)", "topics": ["Antigravity", "Gemini quota", "Agentic coding"] },
+    { "handle": "OpenAI", "name": "OpenAI Official", "topics": ["GPT", "ChatGPT", "Codex", "Dots"] },
+    { "handle": "GoogleDeepMind", "name": "Google DeepMind Official", "topics": ["Gemini", "DeepMind research"] },
+    { "handle": "AnthropicAI", "name": "Anthropic Official", "topics": ["Claude", "AI safety", "Agent"] }
+  ],
+  "trackers": [
+    "https://tiboreset.com"
+  ],
+  "general_ai_hotspots": true,
+  "rules": {
+    "default_max_per_day": 6,
+    "min_interval_hours": 1.5,
+    "publish_channel": "http://localhost:18060/mcp"
+  }
+}

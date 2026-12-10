@@ -1,0 +1,113 @@
+/* 02 · cut —— 前缀 .cut- */
+.cut-top {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.cut-kick {
+  font-family: var(--font-mono);
+  font-size: 22px;
+  letter-spacing: 0.16em;
+  color: var(--text-mute);
+}
+
+.cut-h2 {
+  font-family: var(--font-display-cn);
+  font-size: 62px;
+  line-height: 1.15;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--text);
+  margin: 0;
+}
+
+.cut-h2 em {
+  font-style: normal;
+  color: var(--accent);
+}
+
+.cut-split {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.cut-tiles {
+  width: 100%;
+  height: 100%;
+}
+
+/* 截图 + 数字，双栏 */
+.cut-duo {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-columns: 1.45fr 1fr;
+  gap: 28px;
+  align-items: center;
+}
+
+.cut-framebox {
+  width: 100%;
+  align-self: center;
+  min-height: 0;
+}
+
+/* 截图框按图片原生比例定高：避免 contain 后上下留大片空白 */
+/* 直接给高：容器是 grid item，aspect-ratio 在无确定高时会塌成 chrome 条 */
+.cut-framebox--wide { height: 224px; }
+.cut-framebox--tall { height: 398px; }
+
+.cut-num-col {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.cut-hero {
+  font-family: var(--font-display-en);
+  font-size: 132px;
+  font-weight: 900;
+  letter-spacing: -0.05em;
+  line-height: 1;
+  color: var(--accent);
+}
+
+.cut-formula {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-family: var(--font-mono);
+  font-size: 30px;
+  color: var(--text);
+}
+
+.cut-op {
+  color: var(--text-mute);
+  font-size: 26px;
+}
+
+.cut-note {
+  margin-top: 10px;
+  font-family: var(--font-body);
+  font-size: 24px;
+  color: var(--text-mute);
+}
+
+.cut-foot {
+  justify-content: space-between;
+  font-family: var(--font-body);
+  font-size: 26px;
+  color: var(--text-2);
+}
+
+.cut-src {
+  font-family: var(--font-mono);
+  font-size: 20px;
+  color: var(--text-faint);
+}

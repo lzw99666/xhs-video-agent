@@ -1,0 +1,165 @@
+/* 01 · hook —— 前缀 hk- */
+.hk-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 46px;
+  width: 100%;
+  height: 100%;
+}
+
+.hk-stack {
+  position: relative;
+  width: 100%;
+  height: 520px;
+}
+
+.hk-card {
+  position: absolute;
+  width: 470px;
+  height: 400px;
+  background: var(--surface-2);
+}
+
+.hk-c1 {
+  left: 0;
+  top: 70px;
+  transform: rotate(-5deg);
+  opacity: 0.65;
+}
+
+.hk-c2 {
+  left: 150px;
+  top: 36px;
+  transform: rotate(-1.5deg);
+  opacity: 0.82;
+}
+
+.hk-c3 {
+  left: 300px;
+  top: 0;
+}
+
+.hk-stamp {
+  right: 40px;
+  top: 190px;
+  bottom: auto;
+  font-size: 40px;
+}
+
+.hk-title {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-self: center;
+  text-align: center;
+}
+
+.hk-split {
+  height: 100%;
+}
+
+.hk-vert {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  width: 100%;
+  height: 100%;
+}
+
+.hk-window {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.hk-repo {
+  flex: 1 1 auto;
+  min-height: 0;
+  height: 0;
+  object-fit: cover;
+  object-position: top left;
+}
+
+.hk-bottom {
+  display: flex;
+  align-items: stretch;
+  gap: 18px;
+  height: 220px;
+  flex: none;
+}
+
+.hk-stat {
+  flex: 1 1 42%;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 6px;
+}
+
+.hk-stat .n {
+  font-size: 76px;
+}
+
+.hk-shot-col {
+  justify-content: flex-start;
+  min-width: 0;
+}
+
+
+.hk-mini {
+  display: flex;
+  gap: 14px;
+  flex: 1 1 58%;
+  min-width: 0;
+}
+
+.hk-mini-card {
+  flex: 1;
+  justify-content: space-between;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px 14px 12px;
+  border: 2px solid var(--rule);
+  border-radius: 12px;
+  background: var(--surface-2);
+}
+
+.hk-mini-card.is-on {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.hk-mini-line {
+  height: 9px;
+  border-radius: 4px;
+  background: var(--text-faint);
+  opacity: 0.65;
+}
+
+.hk-mini-line.w45 { width: 45%; }
+.hk-mini-line.w50 { width: 50%; }
+.hk-mini-line.w60 { width: 60%; }
+.hk-mini-line.w65 { width: 65%; }
+.hk-mini-line.w70 { width: 70%; }
+.hk-mini-line.w75 { width: 75%; }
+.hk-mini-line.w80 { width: 80%; }
+
+.hk-mini-card span {
+  margin-top: 10px;
+  font-family: var(--font-mono);
+  font-size: 21px;
+  color: var(--text-mute);
+}
+
+.hk-mini-card.is-on span {
+  color: var(--accent);
+}
+
+.hk-side-note {
+  margin-top: 6px;
+}

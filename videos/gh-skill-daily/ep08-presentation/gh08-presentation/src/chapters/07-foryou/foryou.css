@@ -1,0 +1,42 @@
+/* 07 · foryou —— 前缀 fy- */
+.fy-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  height: 100%;
+}
+
+.fy-panel {
+  flex: 1 1 0;
+  justify-content: flex-start;
+  gap: 16px;
+  padding: 26px 24px;
+}
+
+.fy-items {
+  flex: 1 1 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px 22px;
+  align-content: flex-start;
+  padding-top: 8px;
+}
+
+.fy-panel .g-verdict-item {
+  font-size: 31px;
+}
+
+.fy-panel .g-verdict-h {
+  font-size: 42px;
+}
+
+.fy-tail {
+  margin-top: auto;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+  font-family: var(--font-body);
+  font-size: 22px;
+  line-height: 1.45;
+  color: var(--text-mute);
+}

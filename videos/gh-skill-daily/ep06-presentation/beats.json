@@ -1,0 +1,114 @@
+[
+  {
+    "step_id": "hook:1",
+    "chapter": "hook",
+    "step": 1,
+    "start_ms": 0,
+    "dur_ms": 6330,
+    "text": "你用 AI 十分钟做完一个页面。上线三周，搜索里搜不到自己的站。"
+  },
+  {
+    "step_id": "hook:2",
+    "chapter": "hook",
+    "step": 2,
+    "start_ms": 6530,
+    "dur_ms": 10080,
+    "text": "有个仓库专治这个，叫 claude-seo。三个多月三万三千星，它只管一件事：让页面被机器读懂——你的页面也一样。"
+  },
+  {
+    "step_id": "what:1",
+    "chapter": "what",
+    "step": 1,
+    "start_ms": 16810,
+    "dur_ms": 10680,
+    "text": "页面有两个读者。人看标题、按钮、图片；机器只看标签。标签上写着：这页是什么，写了谁。这一段叫结构化数据。"
+  },
+  {
+    "step_id": "what:2",
+    "chapter": "what",
+    "step": 2,
+    "start_ms": 27690,
+    "dur_ms": 9830,
+    "text": "AI 默认只交给人看的那一半。它按「看起来对不对」写，不按「机器认不认」写。所以不是内容差，是标签空着。"
+  },
+  {
+    "step_id": "install:1",
+    "chapter": "install",
+    "step": 1,
+    "start_ms": 37720,
+    "dur_ms": 10480,
+    "text": "那就装它。三条命令：plugin marketplace add 加仓库全名、plugin install、seo setup。它会自己建一套环境，不动你的系统。"
+  },
+  {
+    "step_id": "tree:1",
+    "chapter": "tree",
+    "step": 1,
+    "start_ms": 48400,
+    "dur_ms": 11030,
+    "text": "装完先别急着跑。六百三十三个文件，三个目录有用：skills 是检查清单，agents 是二十个专家，tests 是二百零六份测试。"
+  },
+  {
+    "step_id": "tree:2",
+    "chapter": "tree",
+    "step": 2,
+    "start_ms": 59630,
+    "dur_ms": 11000,
+    "text": "打开 skills，里面二十九个目录就是二十九项检查。技术、内容、结构化数据、站点地图、AI 搜索，等等，一项一个文件夹。"
+  },
+  {
+    "step_id": "skill1:1",
+    "chapter": "skill1",
+    "step": 1,
+    "start_ms": 70830,
+    "dur_ms": 13950,
+    "text": "这二十九项不用你点。跑一次是 audit 加网址，audit 就是体检：先看你是什么站，卖订阅的、本地店、电商还是出版站，再让二十个专家里最多十八个同时看。"
+  },
+  {
+    "step_id": "skill1:2",
+    "chapter": "skill1",
+    "step": 2,
+    "start_ms": 84980,
+    "dur_ms": 9430,
+    "text": "十到十五分钟，交的不是一堵警告墙，是排好序的修复单。每条写清依据、依赖谁，和修完怎么验证。"
+  },
+  {
+    "step_id": "skill23:1",
+    "chapter": "skill23",
+    "step": 1,
+    "start_ms": 94610,
+    "dur_ms": 11150,
+    "text": "报告长这样：结构化数据三块，硬伤两条，通过十八条，总评 B+。硬伤挑一条看——页面上有两位创始人，标记里只写了一位。"
+  },
+  {
+    "step_id": "skill23:2",
+    "chapter": "skill23",
+    "step": 2,
+    "start_ms": 105960,
+    "dur_ms": 11550,
+    "text": "至于有没有用，它自己公布的成绩：自家站点头十二周，搜索点击一万零八百次，曝光三十二万四千，移动端速度九十九分。"
+  },
+  {
+    "step_id": "foryou:1",
+    "chapter": "foryou",
+    "step": 1,
+    "start_ms": 117710,
+    "dur_ms": 9600,
+    "text": "谁该装：自己做的站、接单做的站、公司里没人管的站。谁别装：还没上线的、内部工具、只想听概念的。"
+  },
+  {
+    "step_id": "verdict:1",
+    "chapter": "verdict",
+    "step": 1,
+    "start_ms": 127510,
+    "dur_ms": 9000,
+    "text": "回到开头。搜不到不是内容差，是标签缺了。今晚先做一件事：跑一次 audit，让它把缺的列出来。"
+  },
+  {
+    "step_id": "verdict:2",
+    "chapter": "verdict",
+    "step": 2,
+    "start_ms": 136710,
+    "dur_ms": 11050,
+    "text": "再补三样：结构化数据、站点地图、canonical，就是这页的正式地址，只留一个。记住这三样，机器才读得懂你。第六期完。"
+  }
+]

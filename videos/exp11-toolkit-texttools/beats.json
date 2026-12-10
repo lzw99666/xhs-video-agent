@@ -1,0 +1,170 @@
+[
+  {
+    "step_id": "hook:1",
+    "chapter": "hook",
+    "step": 1,
+    "start_ms": 0,
+    "dur_ms": 8204,
+    "text": "把 PDF 复制进对话框，表格散了、公式丢了、页眉页脚全混在一起。为什么？"
+  },
+  {
+    "step_id": "hook:2",
+    "chapter": "hook",
+    "step": 2,
+    "start_ms": 8204,
+    "dur_ms": 7317,
+    "text": "因为 PDF 存的是排版，不是文字；网页存的是整个页面，不是正文。"
+  },
+  {
+    "step_id": "hook:3",
+    "chapter": "hook",
+    "step": 3,
+    "start_ms": 15521,
+    "dur_ms": 5543,
+    "text": "三个免费命令行工具，把这些东西还原成干净的纯文本。"
+  },
+  {
+    "step_id": "part1:1",
+    "chapter": "part1",
+    "step": 1,
+    "start_ms": 21064,
+    "dur_ms": 11308,
+    "text": "第一个工具，微软开源的 markitdown，把文档转成 Markdown，一种带标题和列表的纯文本。"
+  },
+  {
+    "step_id": "part1:2",
+    "chapter": "part1",
+    "step": 2,
+    "start_ms": 32372,
+    "dur_ms": 7761,
+    "text": "PDF、Word、PPT、Excel，连图片里的字，它都能试着抽出来。"
+  },
+  {
+    "step_id": "part1:3",
+    "chapter": "part1",
+    "step": 3,
+    "start_ms": 40133,
+    "dur_ms": 7317,
+    "text": "安装就一行：pip install，加个 all，把依赖一次装齐。"
+  },
+  {
+    "step_id": "part1:4",
+    "chapter": "part1",
+    "step": 4,
+    "start_ms": 47450,
+    "dur_ms": 5765,
+    "text": "用起来也短：命令后面跟文件名，再加一个参数指定输出。"
+  },
+  {
+    "step_id": "part1:5",
+    "chapter": "part1",
+    "step": 5,
+    "start_ms": 53215,
+    "dur_ms": 4435,
+    "text": "它不帮你排版，只把能读的字按顺序交给你。"
+  },
+  {
+    "step_id": "part2:1",
+    "chapter": "part2",
+    "step": 1,
+    "start_ms": 57650,
+    "dur_ms": 5765,
+    "text": "第二个工具管网页。整页存成文本，会带一堆导航和广告。"
+  },
+  {
+    "step_id": "part2:2",
+    "chapter": "part2",
+    "step": 2,
+    "start_ms": 63415,
+    "dur_ms": 6874,
+    "text": "trafilatura 只留正文，菜单、评论、推荐位都被扔掉。"
+  },
+  {
+    "step_id": "part2:3",
+    "chapter": "part2",
+    "step": 3,
+    "start_ms": 70289,
+    "dur_ms": 6874,
+    "text": "安装还是一行：pip install trafilatura。"
+  },
+  {
+    "step_id": "part2:4",
+    "chapter": "part2",
+    "step": 4,
+    "start_ms": 77163,
+    "dur_ms": 5543,
+    "text": "抓一页更简单：命令后面跟一个网址，正文就打印出来。"
+  },
+  {
+    "step_id": "part2:5",
+    "chapter": "part2",
+    "step": 5,
+    "start_ms": 82706,
+    "dur_ms": 2882,
+    "text": "它还会顺手给你标题和日期。"
+  },
+  {
+    "step_id": "part3:1",
+    "chapter": "part3",
+    "step": 1,
+    "start_ms": 85588,
+    "dur_ms": 4878,
+    "text": "第三个工具是视频。读讲座，最省事的是拿字幕。"
+  },
+  {
+    "step_id": "part3:2",
+    "chapter": "part3",
+    "step": 2,
+    "start_ms": 90466,
+    "dur_ms": 6208,
+    "text": "yt-dlp 本来是下载器，但它可以只拿字幕、不下视频。"
+  },
+  {
+    "step_id": "part3:3",
+    "chapter": "part3",
+    "step": 3,
+    "start_ms": 96674,
+    "dur_ms": 5100,
+    "text": "加两个参数，指定语言，字幕就安安静静落在本地。"
+  },
+  {
+    "step_id": "part3:4",
+    "chapter": "part3",
+    "step": 4,
+    "start_ms": 101774,
+    "dur_ms": 5765,
+    "text": "字幕是纯文本，一行一句话带时间码，丢给模型就能总结。"
+  },
+  {
+    "step_id": "ending:1",
+    "chapter": "ending",
+    "step": 1,
+    "start_ms": 107539,
+    "dur_ms": 6652,
+    "text": "三个工具都免费，GitHub 和 PyPI 上搜名字就能装。"
+  },
+  {
+    "step_id": "ending:2",
+    "chapter": "ending",
+    "step": 2,
+    "start_ms": 114191,
+    "dur_ms": 4435,
+    "text": "转完别一次全塞进去，先挑出相关的那几段。"
+  },
+  {
+    "step_id": "ending:3",
+    "chapter": "ending",
+    "step": 3,
+    "start_ms": 118626,
+    "dur_ms": 12417,
+    "text": "建议这个顺序：文档用 markitdown，网页用 trafilatura，视频用 yt-dlp，三个不用都装。"
+  },
+  {
+    "step_id": "ending:4",
+    "chapter": "ending",
+    "step": 4,
+    "start_ms": 131043,
+    "dur_ms": 5765,
+    "text": "回到开头那堆资料：格式不是障碍，先转文字，再喂给它。"
+  }
+]

@@ -1,0 +1,128 @@
+[
+  {
+    "chapter": "hook",
+    "step": 1,
+    "text": "你把一份三百页的报告丢给 AI，问它第三页写了什么，答得很好；问第一百八十页，它开始一本正经地编。为什么换个位置，答案就变了？",
+    "audio": "hook/1.mp3"
+  },
+  {
+    "chapter": "hook",
+    "step": 2,
+    "text": "同一份文件，同一个模型，只是问的地方不一样。",
+    "audio": "hook/2.mp3"
+  },
+  {
+    "chapter": "hook",
+    "step": 3,
+    "text": "这不是它偷懒。是它一次能装下的东西，本来就有上限。",
+    "audio": "hook/3.mp3"
+  },
+  {
+    "chapter": "part1",
+    "step": 1,
+    "text": "这个上限叫上下文窗口，就是模型一次请求能塞进去的字数。",
+    "audio": "part1/1.mp3"
+  },
+  {
+    "chapter": "part1",
+    "step": 2,
+    "text": "这里的单位叫 token，就是它切字的最小单位，一个词、一个标点都算一个。",
+    "audio": "part1/2.mp3"
+  },
+  {
+    "chapter": "part1",
+    "step": 3,
+    "text": "窗口算的不只是你输入的字，还有它写出的回答和思考的步骤。",
+    "audio": "part1/3.mp3"
+  },
+  {
+    "chapter": "part1",
+    "step": 4,
+    "text": "官方文档写得很直白：那个数，是输入、输出、推理加起来。",
+    "audio": "part1/4.mp3"
+  },
+  {
+    "chapter": "part1",
+    "step": 5,
+    "text": "装不下怎么办？超出的部分直接截掉，你还没看见，它就已经没了。",
+    "audio": "part1/5.mp3"
+  },
+  {
+    "chapter": "part2",
+    "step": 1,
+    "text": "那窗口大一点，是不是就好了？2023 年有一篇论文，专门测了这件事。",
+    "audio": "part2/1.mp3"
+  },
+  {
+    "chapter": "part2",
+    "step": 2,
+    "text": "他们把关键信息放在长文的不同位置，再问同一个问题。",
+    "audio": "part2/2.mp3"
+  },
+  {
+    "chapter": "part2",
+    "step": 3,
+    "text": "结果是一条 U 形：放开头，答得准；放结尾，也准；放中间，明显掉。",
+    "audio": "part2/3.mp3"
+  },
+  {
+    "chapter": "part2",
+    "step": 4,
+    "text": "连专门为长上下文训练的模型，也没躲过这条曲线。",
+    "audio": "part2/4.mp3"
+  },
+  {
+    "chapter": "part2",
+    "step": 5,
+    "text": "所以它不是看不见，是看见了，却没抓住。",
+    "audio": "part2/5.mp3"
+  },
+  {
+    "chapter": "part3",
+    "step": 1,
+    "text": "2025 年 Chroma 又补了一刀，他们测了 18 个模型。",
+    "audio": "part3/1.mp3"
+  },
+  {
+    "chapter": "part3",
+    "step": 2,
+    "text": "难度不变，只把无关内容越塞越多，分数一路往下掉。",
+    "audio": "part3/2.mp3"
+  },
+  {
+    "chapter": "part3",
+    "step": 3,
+    "text": "更反直觉的是，上下文写得越连贯，成绩反而越差。",
+    "audio": "part3/3.mp3"
+  },
+  {
+    "chapter": "part3",
+    "step": 4,
+    "text": "真实对话也一样：十几万 token，不如只给三百个。",
+    "audio": "part3/4.mp3"
+  },
+  {
+    "chapter": "ending",
+    "step": 1,
+    "text": "所以别只问窗口有多大，要问你要它看哪一段。",
+    "audio": "ending/1.mp3"
+  },
+  {
+    "chapter": "ending",
+    "step": 2,
+    "text": "你可以先筛：只把相关的那几页贴进去，别整本丢。",
+    "audio": "ending/2.mp3"
+  },
+  {
+    "chapter": "ending",
+    "step": 3,
+    "text": "建议把最关键的放开头或结尾，中间那一段最容易丢。",
+    "audio": "ending/3.mp3"
+  },
+  {
+    "chapter": "ending",
+    "step": 4,
+    "text": "回到开头那份报告：先挑三页再喂，比整本塞进去强。",
+    "audio": "ending/4.mp3"
+  }
+]

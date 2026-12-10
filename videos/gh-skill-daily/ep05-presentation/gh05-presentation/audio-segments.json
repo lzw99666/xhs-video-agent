@@ -1,0 +1,86 @@
+[
+  {
+    "chapter": "hook",
+    "step": 1,
+    "text": "问 AI：落地页的留资表单留几个字段？它答得很快，可你装的转化技能，它一次都没翻。",
+    "audio": "hook/1.mp3"
+  },
+  {
+    "chapter": "hook",
+    "step": 2,
+    "text": "有个仓库专治这个，叫 marketing skills。五十三份技能，六万星，三天涨五百多。最狠的不是技能，是自带考卷。",
+    "audio": "hook/2.mp3"
+  },
+  {
+    "chapter": "what",
+    "step": 1,
+    "text": "技能就是说明书写给 AI 看。模型不会读完五十三份，它只看每份开头那一句：什么时候该用我。",
+    "audio": "what/1.mp3"
+  },
+  {
+    "chapter": "what",
+    "step": 2,
+    "text": "所以技能白装，多半不是写得差，是这一句没写到点上。该翻的时候，它没想起来。",
+    "audio": "what/2.mp3"
+  },
+  {
+    "chapter": "install",
+    "step": 1,
+    "text": "装它一行：n p x skills add，加仓库全名，再指定 claude code。装完先别用，看它凭什么。",
+    "audio": "install/1.mp3"
+  },
+  {
+    "chapter": "tree",
+    "step": 1,
+    "text": "打开仓库，顶层十个目录。有用的三个：skills 是说明书，evals 是考卷，tools 是对外接口。",
+    "audio": "tree/1.mp3"
+  },
+  {
+    "chapter": "tree",
+    "step": 2,
+    "text": "打开转化技能。开头一句管四件事：用户想干什么、会怎么问、管哪些页面、该找哪个隔壁技能。",
+    "audio": "tree/2.mp3"
+  },
+  {
+    "chapter": "tree",
+    "step": 3,
+    "text": "再往下第一句更实在：动手前先读产品定义文件。五十三份技能，全都先读它。",
+    "audio": "tree/3.mp3"
+  },
+  {
+    "chapter": "skill1",
+    "step": 1,
+    "text": "说明书看完，回到 evals。考卷在这：一份 prompts，一百五十九条题；四份 heldout，每份一百零六道题，是留出来不看的题库。",
+    "audio": "skill1/1.mp3"
+  },
+  {
+    "chapter": "skill1",
+    "step": 2,
+    "text": "每个技能三道题：直接问、绕着问、加一道擦边。擦边最狠，问定价页留几个字段，本该转化技能接；写成文案题，就被写文案的抢走。",
+    "audio": "skill1/2.mp3"
+  },
+  {
+    "chapter": "skill23",
+    "step": 1,
+    "text": "判分六种：答对、挑错自家、挑到别家、没触发、误触发、跑挂。跑挂不算分。",
+    "audio": "skill23/1.mp3"
+  },
+  {
+    "chapter": "skill23",
+    "step": 2,
+    "text": "它自己公布的成绩：该不该、选哪个这类问法，不装别的技能考七成三，装了九十个掉到五成八；改完描述回到九成七。同一批题重跑三次，八十、八十四、八十八。",
+    "audio": "skill23/2.mp3"
+  },
+  {
+    "chapter": "foryou",
+    "step": 1,
+    "text": "但分数高不高，跟你要不要装是两件事。谁该装：自己写落地页、定价页，没有营销同事的人。谁别装：只想要一句 slogan，那是文案，不是判断。",
+    "audio": "foryou/1.mp3"
+  },
+  {
+    "chapter": "verdict",
+    "step": 1,
+    "text": "回到开头。它没翻技能，不是不会，是没人告诉它什么时候该翻。这件事不用重写技能，记住改开头那一句就够。给你自己的技能，写一句「当用户想要……」，再补一道擦边反例。第五期完。",
+    "audio": "verdict/1.mp3"
+  }
+]

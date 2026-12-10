@@ -1,0 +1,45 @@
+/* 03 · 加一句废话就崩 —— 类前缀 n9- */
+.n9-top {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.n9-kick {
+  font-family: var(--font-mono);
+  font-size: 24px;
+  letter-spacing: 0.16em;
+  color: var(--text-mute);
+}
+
+.n9-h2 {
+  margin: 0;
+  font-family: var(--font-display-cn);
+  font-size: 78px;
+  line-height: 1.14;
+  color: var(--text);
+}
+
+.n9 em {
+  font-style: normal;
+  color: var(--accent);
+}
+
+.n9-stack {
+  height: 100%;
+  width: 94%;
+  margin: 0 auto;
+}
+
+.n9-foot {
+  justify-content: space-between;
+  font-size: 25px;
+  color: var(--text-mute);
+}
+
+.n9-src {
+  font-family: var(--font-mono);
+  font-size: 21px;
+  color: var(--text-faint);
+}

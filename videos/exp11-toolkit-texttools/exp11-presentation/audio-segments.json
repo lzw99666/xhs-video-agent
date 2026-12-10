@@ -1,0 +1,128 @@
+[
+  {
+    "chapter": "hook",
+    "step": 1,
+    "text": "把 PDF 复制进对话框，表格散了、公式丢了、页眉页脚全混在一起。为什么？",
+    "audio": "hook/1.mp3"
+  },
+  {
+    "chapter": "hook",
+    "step": 2,
+    "text": "因为 PDF 存的是排版，不是文字；网页存的是整个页面，不是正文。",
+    "audio": "hook/2.mp3"
+  },
+  {
+    "chapter": "hook",
+    "step": 3,
+    "text": "三个免费命令行工具，把这些东西还原成干净的纯文本。",
+    "audio": "hook/3.mp3"
+  },
+  {
+    "chapter": "part1",
+    "step": 1,
+    "text": "第一个工具，微软开源的 markitdown，把文档转成 Markdown，一种带标题和列表的纯文本。",
+    "audio": "part1/1.mp3"
+  },
+  {
+    "chapter": "part1",
+    "step": 2,
+    "text": "PDF、Word、PPT、Excel，连图片里的字，它都能试着抽出来。",
+    "audio": "part1/2.mp3"
+  },
+  {
+    "chapter": "part1",
+    "step": 3,
+    "text": "安装就一行：pip install，加个 all，把依赖一次装齐。",
+    "audio": "part1/3.mp3"
+  },
+  {
+    "chapter": "part1",
+    "step": 4,
+    "text": "用起来也短：命令后面跟文件名，再加一个参数指定输出。",
+    "audio": "part1/4.mp3"
+  },
+  {
+    "chapter": "part1",
+    "step": 5,
+    "text": "它不帮你排版，只把能读的字按顺序交给你。",
+    "audio": "part1/5.mp3"
+  },
+  {
+    "chapter": "part2",
+    "step": 1,
+    "text": "第二个工具管网页。整页存成文本，会带一堆导航和广告。",
+    "audio": "part2/1.mp3"
+  },
+  {
+    "chapter": "part2",
+    "step": 2,
+    "text": "trafilatura 只留正文，菜单、评论、推荐位都被扔掉。",
+    "audio": "part2/2.mp3"
+  },
+  {
+    "chapter": "part2",
+    "step": 3,
+    "text": "安装还是一行：pip install trafilatura。",
+    "audio": "part2/3.mp3"
+  },
+  {
+    "chapter": "part2",
+    "step": 4,
+    "text": "抓一页更简单：命令后面跟一个网址，正文就打印出来。",
+    "audio": "part2/4.mp3"
+  },
+  {
+    "chapter": "part2",
+    "step": 5,
+    "text": "它还会顺手给你标题和日期。",
+    "audio": "part2/5.mp3"
+  },
+  {
+    "chapter": "part3",
+    "step": 1,
+    "text": "第三个工具是视频。读讲座，最省事的是拿字幕。",
+    "audio": "part3/1.mp3"
+  },
+  {
+    "chapter": "part3",
+    "step": 2,
+    "text": "yt-dlp 本来是下载器，但它可以只拿字幕、不下视频。",
+    "audio": "part3/2.mp3"
+  },
+  {
+    "chapter": "part3",
+    "step": 3,
+    "text": "加两个参数，指定语言，字幕就安安静静落在本地。",
+    "audio": "part3/3.mp3"
+  },
+  {
+    "chapter": "part3",
+    "step": 4,
+    "text": "字幕是纯文本，一行一句话带时间码，丢给模型就能总结。",
+    "audio": "part3/4.mp3"
+  },
+  {
+    "chapter": "ending",
+    "step": 1,
+    "text": "三个工具都免费，GitHub 和 PyPI 上搜名字就能装。",
+    "audio": "ending/1.mp3"
+  },
+  {
+    "chapter": "ending",
+    "step": 2,
+    "text": "转完别一次全塞进去，先挑出相关的那几段。",
+    "audio": "ending/2.mp3"
+  },
+  {
+    "chapter": "ending",
+    "step": 3,
+    "text": "建议这个顺序：文档用 markitdown，网页用 trafilatura，视频用 yt-dlp，三个不用都装。",
+    "audio": "ending/3.mp3"
+  },
+  {
+    "chapter": "ending",
+    "step": 4,
+    "text": "回到开头那堆资料：格式不是障碍，先转文字，再喂给它。",
+    "audio": "ending/4.mp3"
+  }
+]

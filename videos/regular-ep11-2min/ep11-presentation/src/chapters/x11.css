@@ -1,0 +1,506 @@
+/* x11.css —— ep11 五章共用样式（类前缀 x11- / hk- / mc- / kb- / tn- / fx-，颜色字体全走 token） */
+
+.x11-scene {
+  width: 100%;
+  height: 100%;
+}
+
+/* 竖版里 kicker 会被大标题挤成一列 → 顶部带改上下堆叠 */
+.x11-scene .band-top {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.x11-kick {
+  font-family: var(--font-mono);
+  font-size: 26px;
+  letter-spacing: 0.14em;
+  color: var(--text-mute);
+}
+
+.x11-h1 {
+  margin: 10px 0 0;
+  font-family: var(--font-display-cn);
+  font-weight: 800;
+  font-size: 84px;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  color: var(--text);
+}
+
+.x11-h1 em {
+  font-style: normal;
+  color: var(--accent);
+}
+
+.x11-foot {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  width: 100%;
+  font-size: 26px;
+  color: var(--text-2);
+}
+
+.x11-src {
+  font-family: var(--font-mono);
+  font-size: 19px;
+  color: var(--text-faint);
+  white-space: nowrap;
+}
+
+.x11-rel {
+  position: absolute;
+  inset: 0;
+}
+
+.x11-box {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.x11-chip {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-body);
+  font-size: 24px;
+  line-height: 1.2;
+  padding: 10px 20px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  border: 1px solid var(--rule);
+  color: var(--text-mute);
+}
+
+.x11-chip.on {
+  background: var(--accent-soft);
+  border-color: var(--accent-glow);
+  color: var(--text);
+}
+
+/* ── hook ─────────────────────────────────────────────────────────── */
+
+.hk-bubbles {
+  position: absolute;
+  inset: 0 0 9% 0;
+}
+
+.hk-bubbles .viz {
+  transform: scale(1.14);
+  transform-origin: center center;
+}
+
+.hk-times {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+}
+
+.hk-time {
+  font-family: var(--font-body);
+  font-size: 24px;
+  padding: 9px 18px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  border: 1px solid var(--rule);
+  color: var(--text-mute);
+}
+
+.hk-time.on {
+  background: var(--accent-soft);
+  border-color: var(--accent-glow);
+  color: var(--text);
+}
+
+.hk-tag {
+  position: absolute;
+  right: 0;
+  bottom: 16%;
+  font-size: 26px;
+  padding: 12px 22px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  border: 1px solid var(--accent);
+  color: var(--text);
+}
+
+.hk-dice-note {
+  position: absolute;
+  right: 0;
+  bottom: 4%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-end;
+}
+
+.hk-dice-note .x11-chip {
+  font-size: 26px;
+}
+
+/* ── mech ─────────────────────────────────────────────────────────── */
+
+.mc-wrap {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-rows: 72% 1fr;
+  row-gap: 14px;
+}
+
+.mc-chart,
+.mc-rail {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.mc-legend {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  align-content: center;
+}
+
+.mc-two {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-rows: 40% 1fr;
+  row-gap: 14px;
+}
+
+.mc-branch {
+  width: 100%;
+  height: 100%;
+}
+
+.mc-branch-note {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  font-size: 26px;
+  color: var(--text-2);
+}
+
+/* ── knob ─────────────────────────────────────────────────────────── */
+
+.kb-chart {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.kb-wrap {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-rows: 74% 1fr;
+  row-gap: 8px;
+}
+
+.kb-scale {
+  position: relative;
+  height: 100%;
+  margin: 0 24px;
+}
+
+.kb-line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 34px;
+  height: 2px;
+  background: var(--rule);
+}
+
+.kb-tick {
+  position: absolute;
+  top: 26px;
+  width: 2px;
+  height: 18px;
+  background: var(--rule);
+}
+
+.kb-tick-label {
+  position: absolute;
+  top: 56px;
+  transform: translateX(-50%);
+  font-family: var(--font-mono);
+  font-size: 22px;
+  color: var(--text-faint);
+  white-space: nowrap;
+}
+
+.kb-mark {
+  position: absolute;
+  top: 0;
+  width: 6px;
+  height: 34px;
+  border-radius: 3px;
+  background: var(--accent);
+  transform: translateX(-50%);
+  transition: left 520ms var(--dur-slow, ease);
+}
+
+.kb-mark-label {
+  position: absolute;
+  top: -34px;
+  transform: translateX(-50%);
+  font-size: 26px;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.kb-words {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  height: 100%;
+  align-items: center;
+}
+
+.kb-word {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 12px;
+  min-height: 210px;
+  padding: 26px 30px;
+  border-radius: 28px;
+  background: var(--surface-2);
+  border: 1px solid var(--rule);
+}
+
+.kb-word .kb-word-tag {
+  font-family: var(--font-mono);
+  font-size: 20px;
+  color: var(--text-faint);
+}
+
+.kb-word .kb-word-txt {
+  font-family: var(--font-display-cn);
+  font-weight: 700;
+  font-size: 44px;
+  line-height: 1.2;
+  color: var(--text);
+}
+
+.kb-word.on {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.kb-blade {
+  position: absolute;
+  right: auto;
+  bottom: auto;
+  width: 0;
+  top: 22%;
+  height: 48%;
+  width: 0;
+  border-left: 3px dashed var(--accent);
+}
+
+.kb-blade-label {
+  position: absolute;
+  top: -36px;
+  transform: translateX(-50%);
+  font-family: var(--font-mono);
+  font-size: 22px;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.kb-cut {
+  position: absolute;
+  top: 22%;
+  height: 48%;
+  right: 0;
+  bottom: auto;
+  width: auto;
+  background: linear-gradient(90deg, var(--shell) 0%, var(--shell) 78%, transparent 100%);
+  opacity: 0.55;
+}
+
+/* ── turn ─────────────────────────────────────────────────────────── */
+
+.tn-cards,
+.tn-chart,
+.tn-rail {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.tn-wrap {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-rows: 72% 1fr;
+  row-gap: 10px;
+}
+
+.tn-same {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  font-family: var(--font-mono);
+  font-size: 22px;
+  color: var(--text-faint);
+}
+
+.tn-note {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  color: var(--text-2);
+}
+
+.tn-pointer {
+  position: absolute;
+  top: 30%;
+  width: 0;
+  height: 0;
+  border-left: 18px solid transparent;
+  border-right: 18px solid transparent;
+  border-top: 26px solid var(--accent);
+  transform: translateX(-50%);
+}
+
+.tn-half {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-rows: 44% 1fr;
+  row-gap: 12px;
+}
+
+.tn-fork {
+  width: 100%;
+  height: 100%;
+}
+
+.tn-bignum {
+  display: flex;
+  gap: 28px;
+  align-items: baseline;
+  justify-content: center;
+}
+
+.tn-bignum .n {
+  font-family: var(--font-display-en);
+  font-weight: 900;
+  font-size: 92px;
+  line-height: 1;
+  color: var(--accent);
+  letter-spacing: -0.03em;
+}
+
+.tn-bignum .l {
+  font-size: 26px;
+  color: var(--text-mute);
+}
+
+/* ── fix ──────────────────────────────────────────────────────────── */
+
+.fx-cards {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.fx-wrap {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-rows: 70% 1fr;
+  row-gap: 12px;
+}
+
+.fx-scale {
+  position: relative;
+  height: 100%;
+  margin: 0 24px;
+}
+
+.fx-band {
+  position: absolute;
+  top: 40px;
+  height: 16px;
+  border-radius: 8px;
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-glow);
+}
+
+.fx-band-txt {
+  position: absolute;
+  top: 66px;
+  transform: translateX(-50%);
+  font-family: var(--font-mono);
+  font-size: 22px;
+  color: var(--text-2);
+  white-space: nowrap;
+}
+
+.fx-line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 48px;
+  height: 2px;
+  background: var(--rule);
+}
+
+.fx-quote {
+  font-family: var(--font-display-cn);
+  font-weight: 800;
+  font-size: 76px;
+  line-height: 1.14;
+  color: var(--text);
+}
+
+.fx-quote em {
+  font-style: normal;
+  color: var(--accent);
+}
+
+/* 收尾清单不要顶到注释行 */
+.fx-list {
+  position: relative;
+  width: 100%;
+  height: 88%;
+}
+
+/* 管道流不要顶到注释行 */
+.tn-pipe {
+  position: relative;
+  width: 100%;
+  height: 94%;
+}
+
+/* 进度条：更粗的概率刻度 + 两端标签 */
+.fx-band {
+  height: 22px;
+}
+
+.kb-cap,
+.fx-cap {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 6%;
+  text-align: center;
+  font-size: 24px;
+  color: var(--text-mute);
+}

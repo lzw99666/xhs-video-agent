@@ -1,0 +1,80 @@
+[
+  {
+    "chapter": "hook",
+    "step": 1,
+    "text": "你给 AI 一份长文档，关键那句塞在第三段，它很可能当没看见。标着 128K 的窗口，看着能装十来万字，也不是每一段都算数。",
+    "audio": "hook/1.mp3"
+  },
+  {
+    "chapter": "hook",
+    "step": 2,
+    "text": "OpenAI 2023 年的 GPT-3.5，同一道题：答案放开头，答对 75.8%。放到中间，只剩 53.8%。七成半掉到五成出头，比一篇文档都不给它，还低两个点。",
+    "audio": "hook/2.mp3"
+  },
+  {
+    "chapter": "experiment",
+    "step": 1,
+    "text": "这个实验用了二十篇文档，只有一篇藏着答案。平均三千 token。token 就是模型读写的最小单位，中文大概一个字上下。",
+    "audio": "experiment/1.mp3"
+  },
+  {
+    "chapter": "experiment",
+    "step": 2,
+    "text": "三千 token，一篇课程论文的长度。连四千 token 的窗口都没填满，它就开始漏了。所以不是超长才出问题。",
+    "audio": "experiment/2.mp3"
+  },
+  {
+    "chapter": "mechanism",
+    "step": 1,
+    "text": "为什么会漏？现在的大模型，底层都是 Transformer。它让每两个字互相比一遍。一万 token，一亿对；十万 token，一百亿对。",
+    "audio": "mechanism/1.mp3"
+  },
+  {
+    "chapter": "mechanism",
+    "step": 2,
+    "text": "比不过来，注意力就不够分。Anthropic，做 Claude 的那家，工程博客写得很直白：上下文越长，模型越难准确回忆起里面的信息。他们叫它 context rot。",
+    "audio": "mechanism/2.mp3"
+  },
+  {
+    "chapter": "mechanism",
+    "step": 3,
+    "text": "所以你觉得它读完了，其实它是跳着读的。像手电筒照一张长桌，两头亮，中间那截是暗的。",
+    "audio": "mechanism/3.mp3"
+  },
+  {
+    "chapter": "capacity",
+    "step": 1,
+    "text": "换张更长的桌子呢？一个叫 RULER 的公开测试，量了十七个模型。只有一半在三万 token 真合格。表里还有一行：宣称十二万八，有效六万四。",
+    "audio": "capacity/1.mp3"
+  },
+  {
+    "chapter": "capacity",
+    "step": 2,
+    "text": "也不是所有模型都这么糟，有的只差三个点。但换个更笨的任务再测：十八个模型，十九万次调用，塞得够长，谁都漏。",
+    "audio": "capacity/2.mp3"
+  },
+  {
+    "chapter": "action",
+    "step": 1,
+    "text": "既然都会漏，最要紧的那句话，写在第一句，或者最后一行。三十页的 PDF，你要问第十二页的条款，就这么写，别夹在中间。",
+    "audio": "action/1.mp3"
+  },
+  {
+    "chapter": "action",
+    "step": 2,
+    "text": "整篇文档，没法只放一句。那就先让它出提纲，再按段问。一次只喂一章，比整本塞进去准得多。",
+    "audio": "action/2.mp3"
+  },
+  {
+    "chapter": "action",
+    "step": 3,
+    "text": "还不放心，就让它先摘原句，再回答。它摘不出来，你就知道，这段它没真读到。",
+    "audio": "action/3.mp3"
+  },
+  {
+    "chapter": "action",
+    "step": 4,
+    "text": "128K 是能装下，不是都看见。关键那句，放手电筒照得到的地方。",
+    "audio": "action/4.mp3"
+  }
+]

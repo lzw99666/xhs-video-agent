@@ -1,0 +1,180 @@
+/* d07 — 《8G 显卡能跑多大的 AI》章节共用样式
+   只做版式与局部图形；颜色一律走 token（warm-keynote）。 */
+
+.d07-scene {
+  color: var(--text);
+  font-family: var(--font-body);
+}
+
+/* ── 顶部 ── */
+.d07-kick {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--text-mute);
+  white-space: nowrap;
+}
+.d07-kick::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.d07-h1 {
+  font-family: var(--font-display-cn);
+  font-size: 82px;
+  line-height: 1.1;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin: 22px 0 0;
+  color: var(--text);
+}
+.d07-h1 em {
+  font-style: normal;
+  color: var(--accent);
+}
+.d07-h1 .small {
+  font-size: 0.62em;
+  color: var(--text-mute);
+}
+
+/* ── 底部 ── */
+.d07-foot {
+  justify-content: space-between;
+  align-items: flex-end;
+  font-size: 28px;
+  line-height: 1.4;
+  color: var(--text-2);
+  border-top: 1px solid var(--rule);
+  padding-top: 18px;
+}
+.d07-src {
+  font-size: 22px;
+  color: var(--text-faint);
+  white-space: nowrap;
+  padding-left: 24px;
+}
+
+/* ── 显存条（本片的核心图形） ── */
+.d07-mem {
+  position: relative;
+  width: 100%;
+  height: 96px;
+  border-radius: 18px;
+  background: var(--surface-3);
+  border: 2px solid var(--rule);
+  overflow: hidden;
+}
+.d07-mem-fill {
+  position: absolute;
+  inset: 0 auto 0 0;
+  border-radius: 16px 0 0 16px;
+  background: var(--accent);
+  transition: width 110ms linear;
+}
+.d07-mem-fill.over {
+  background: #c2503c;
+  border-radius: 16px;
+}
+.d07-mem-text {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 26px;
+  font-family: var(--font-mono);
+  font-size: 30px;
+  color: var(--text);
+}
+.d07-mem-cap {
+  margin-top: 14px;
+  font-size: 24px;
+  color: var(--text-mute);
+}
+
+/* ── 数字牌 ── */
+.d07-big {
+  font-family: var(--font-display-en);
+  font-weight: 900;
+  font-size: 150px;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: var(--accent);
+}
+.d07-unit {
+  font-size: 0.34em;
+  font-weight: 700;
+  margin-left: 8px;
+  color: var(--text-mute);
+}
+
+/* ── 真实截图框 ── */
+.d07-shot {
+  position: relative;
+  border-radius: 22px;
+  overflow: hidden;
+  border: 2px solid var(--rule);
+  background: var(--surface-2);
+  box-shadow: 0 18px 40px rgba(67, 48, 43, 0.14);
+}
+.d07-shot-kv {
+  background-repeat: no-repeat;
+  background-size: 152% auto;
+  background-position: 13% 46%;
+}
+.d07-shot-repo {
+  background-repeat: no-repeat;
+  background-size: 118% auto;
+  background-position: 0% 0%;
+}
+.d07-shot-tag {
+  position: absolute;
+  right: 16px;
+  top: 14px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--text-mute);
+  font-size: 20px;
+}
+
+/* ── 组合版式 ── */
+.d07-col {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+  width: 100%;
+  height: 100%;
+}
+.d07-split {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 30px;
+  width: 100%;
+  height: 100%;
+  align-items: stretch;
+}
+
+/* ── 参数方块阵列（70 亿的示意） ── */
+.d07-grid {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: 10px;
+  width: 100%;
+}
+.d07-cell {
+  aspect-ratio: 1 / 1;
+  border-radius: 6px;
+  background: var(--surface-3);
+  border: 1px solid var(--rule);
+}
+.d07-cell.on {
+  background: var(--accent);
+  border-color: var(--accent);
+}

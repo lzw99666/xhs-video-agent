@@ -1,0 +1,713 @@
+/* ─────────────────────────────────────────────────────────────────────
+ * ep09 · Skill 日报第 9 期（Skill_Seekers）— 章节共享样式
+ * 主题 github-dark；所有颜色走 token，禁止硬编码调色板。
+ * 类名统一 gh- 前缀，避免与 base.css 的 .row/.card 等原语撞名。
+ * ───────────────────────────────────────────────────────────────────── */
+
+.gh-scene {
+  color: var(--text);
+  font-family: var(--font-body);
+}
+/* viz 里没写内联 fill 的文字（PipelineFlow / CardGrid / ChatBubbles /
+   LoopArrow 的 CN 文本）默认是黑色，深色主题下必须补默认填充 */
+.gh-scene svg text {
+  fill: var(--text);
+}
+/* 未点亮的 viz 行在深色底上 0.32 几乎不可读（viz.css 后加载，必须带前缀） */
+.gh-scene .band-main .viz-dim {
+  opacity: 0.62;
+}
+.gh-scene .band-main {
+  overflow: hidden;
+}
+.gh-scene .gh-win {
+  max-height: 100%;
+}
+
+/* 顶部钩子行 */
+.gh-top {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+}
+.gh-kicker {
+  font-family: var(--font-mono);
+  font-size: 24px;
+  letter-spacing: 0.14em;
+  color: var(--text-mute);
+  text-transform: uppercase;
+}
+.gh-h1 {
+  margin: 0;
+  font-family: var(--font-display-cn);
+  font-size: 96px;
+  line-height: 1.08;
+  letter-spacing: -0.01em;
+}
+.gh-h2 {
+  margin: 0;
+  font-family: var(--font-display-cn);
+  font-size: 62px;
+  line-height: 1.16;
+}
+.gh-h2 em {
+  font-style: normal;
+  color: var(--accent);
+}
+.gh-sub {
+  margin: 0;
+  font-size: 30px;
+  line-height: 1.5;
+  color: var(--text-mute);
+}
+
+/* 底部注释行 */
+.gh-foot {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.gh-foot p {
+  margin: 0;
+  font-size: 26px;
+  line-height: 1.45;
+  color: var(--text-mute);
+}
+.gh-src {
+  font-family: var(--font-mono);
+  font-size: 20px;
+  color: var(--text-faint);
+  letter-spacing: 0.02em;
+}
+.gh-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--accent);
+  margin-right: 10px;
+  vertical-align: 2px;
+}
+
+/* 通用卡片 / 窗口 */
+.gh-win {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border: 1px solid var(--rule);
+  border-radius: 14px;
+  background: var(--surface);
+  overflow: hidden;
+}
+.gh-win-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 54px;
+  padding: 0 20px;
+  background: var(--surface-2);
+  border-bottom: 1px solid var(--rule);
+}
+.gh-win-bar i {
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: var(--text-faint);
+  display: block;
+}
+.gh-win-url {
+  margin-left: 12px;
+  font-family: var(--font-mono);
+  font-size: 20px;
+  color: var(--text-mute);
+}
+.gh-win-body {
+  position: absolute;
+  inset: 54px 0 0 0;
+  display: grid;
+  place-items: center;
+  padding: 10px 0;
+}
+.gh-win-body img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+/* 数字徽章 */
+.gh-stats {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.gh-stat {
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  background: var(--surface-2);
+  padding: 12px 18px;
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+.gh-stat b {
+  font-family: var(--font-mono);
+  font-size: 40px;
+  font-weight: 600;
+  color: var(--text);
+  letter-spacing: -0.02em;
+}
+.gh-stat span {
+  font-size: 21px;
+  color: var(--text-mute);
+}
+
+/* chip */
+.gh-chips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 12px;
+}
+.gh-chip {
+  align-self: flex-start;
+  line-height: 1.2;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  padding: 10px 20px;
+  font-size: 24px;
+  color: var(--text-2);
+  background: var(--surface-2);
+  white-space: nowrap;
+}
+.gh-chip.on {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--text);
+}
+
+/* ── 01 hook ──────────────────────────────────────────────────────── */
+.gh-hook-main {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+}
+.gh-doc {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 76%;
+  height: 100%;
+}
+.gh-doc-tag {
+  position: absolute;
+  left: 4%;
+  top: 6%;
+  font-family: var(--font-mono);
+  font-size: 22px;
+  color: var(--text-mute);
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  padding: 6px 16px;
+  background: var(--surface);
+}
+.gh-bubble {
+  position: absolute;
+  right: 0;
+  top: 19%;
+  width: 60%;
+  border: 1px solid var(--accent-glow);
+  border-radius: 18px;
+  background: var(--surface-2);
+  padding: 26px 26px 22px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+}
+.gh-bubble .q {
+  font-size: 24px;
+  color: var(--text-mute);
+  margin: 0 0 14px;
+}
+.gh-bubble .a {
+  font-size: 30px;
+  line-height: 1.5;
+  margin: 0;
+  color: var(--text);
+}
+.gh-bubble .a span {
+  display: block;
+}
+.gh-stamp {
+  position: absolute;
+  right: -14px;
+  top: -30px;
+  transform: rotate(-11deg);
+  border: 6px solid var(--neg);
+  color: var(--neg);
+  border-radius: 12px;
+  padding: 6px 18px;
+  font-family: var(--font-display-cn);
+  font-size: 46px;
+  letter-spacing: 0.18em;
+  background: rgba(13, 17, 23, 0.72);
+}
+
+/* ── 02 what ──────────────────────────────────────────────────────── */
+.gh-dir-card {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  border: 1px solid var(--accent);
+  background: var(--accent-soft);
+  border-radius: 12px;
+  padding: 18px 22px;
+}
+.gh-dir-card b {
+  font-family: var(--font-mono);
+  font-size: 28px;
+}
+.gh-dir-card span {
+  font-size: 24px;
+  color: var(--text-2);
+}
+.gh-files {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-auto-rows: 140px;
+  gap: 14px;
+}
+.gh-file {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  background: var(--surface);
+  padding: 14px 16px;
+  font-family: var(--font-mono);
+  font-size: 22px;
+  color: var(--text-2);
+}
+.gh-file i {
+  display: block;
+  font-style: normal;
+  font-size: 17px;
+  color: var(--text-faint);
+  margin-top: 6px;
+}
+.gh-what-stack {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-columns: 1.02fr 1.18fr;
+  grid-template-rows: auto auto;
+  gap: 16px 22px;
+  align-content: center;
+}
+.gh-what-stack .gh-docx {
+  grid-row: 1 / span 2;
+  height: 660px;
+}
+.gh-what-stack .gh-dir-card {
+  grid-column: 2;
+}
+.gh-mag {
+  display: none;
+}
+.gh-sources {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-rows: 1fr auto;
+  gap: 16px;
+}
+.gh-sources .gh-win {
+  height: 100%;
+}
+
+/* ── 03 install ───────────────────────────────────────────────────── */
+.gh-term {
+  border: 1px solid var(--rule);
+  border-radius: 14px;
+  background: #010409;
+  overflow: hidden;
+}
+.gh-term-bar {
+  height: 52px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 18px;
+  border-bottom: 1px solid var(--rule);
+  background: var(--surface-2);
+}
+.gh-term-bar i {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--text-faint);
+}
+.gh-term-bar span {
+  margin-left: auto;
+  font-family: var(--font-mono);
+  font-size: 19px;
+  color: var(--text-faint);
+}
+.gh-term {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.gh-term-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 26px 26px 30px;
+  font-family: var(--font-mono);
+  font-size: 27px;
+  line-height: 1.9;
+  color: var(--text-2);
+}
+.gh-term-dim {
+  opacity: 0.55;
+}
+.gh-term-out {
+  color: var(--text-mute);
+  padding-left: 30px;
+}
+.gh-term-body b {
+  color: var(--gh-green);
+  font-weight: 500;
+}
+.gh-term-body em {
+  font-style: normal;
+  color: var(--accent);
+}
+.gh-install {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-rows: 1.7fr auto auto;
+  gap: 26px;
+  align-content: stretch;
+}
+.gh-zip-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.gh-zip {
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  background: var(--surface-2);
+  padding: 12px 20px;
+  font-family: var(--font-mono);
+  font-size: 24px;
+  color: var(--text);
+}
+.gh-arrow {
+  color: var(--accent);
+  font-size: 30px;
+}
+
+/* ── 04 tree ──────────────────────────────────────────────────────── */
+.gh-tree-wrap {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+.gh-tree-thumb {
+  position: absolute;
+  right: -10px;
+  bottom: 0;
+  width: 34%;
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--surface);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5);
+}
+.gh-tree-thumb img {
+  width: 100%;
+  display: block;
+}
+.gh-docs-grid {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  gap: 16px;
+  align-items: center;
+}
+.gh-docs-img {
+  height: 92%;
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--surface);
+  display: grid;
+  place-items: center;
+}
+.gh-docs-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.gh-dir-cards {
+  display: grid;
+  gap: 14px;
+  align-content: center;
+}
+.gh-dir-card2 {
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  background: var(--surface);
+  padding: 18px 18px;
+}
+.gh-dir-card2 b {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 27px;
+  color: var(--text);
+}
+.gh-dir-card2 span {
+  font-size: 21px;
+  color: var(--text-mute);
+}
+.gh-zh {
+  border-color: var(--gh-orange) !important;
+  color: var(--gh-orange);
+}
+
+/* ── 05 skill1 ────────────────────────────────────────────────────── */
+.gh-flow-wrap {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  gap: 16px;
+  overflow: hidden;
+}
+.gh-score {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-rows: auto auto;
+  gap: 22px;
+  align-content: center;
+}
+.gh-score-list {
+  position: relative;
+  border: 1px solid var(--rule);
+  border-radius: 14px;
+  background: var(--surface);
+  padding: 26px 28px 30px;
+  display: grid;
+  gap: 18px;
+}
+.gh-score-row {
+  display: grid;
+  grid-template-columns: 120px 1fr 96px;
+  align-items: center;
+  gap: 16px;
+}
+.gh-score-row span {
+  font-family: var(--font-mono);
+  font-size: 24px;
+  color: var(--text-mute);
+}
+.gh-score-row b {
+  font-family: var(--font-mono);
+  font-size: 30px;
+  text-align: right;
+}
+.gh-bar {
+  height: 22px;
+  border-radius: 999px;
+  background: var(--surface-3);
+  overflow: hidden;
+}
+.gh-bar i {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: var(--accent);
+}
+.gh-bar.fail i {
+  background: var(--neg);
+}
+.gh-threshold {
+  display: none;
+}
+.gh-note {
+  font-family: var(--font-mono);
+  font-size: 21px;
+  color: var(--text-faint);
+}
+.gh-note b {
+  color: var(--neg);
+  font-weight: 500;
+}
+.gh-why {
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--surface);
+}
+.gh-why img {
+  width: 100%;
+  display: block;
+}
+
+/* ── 06 skill23 ───────────────────────────────────────────────────── */
+.gh-targets {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  gap: 26px;
+  align-content: start;
+}
+.gh-hub {
+  justify-self: center;
+  border: 1px solid var(--accent);
+  background: var(--accent-soft);
+  border-radius: 12px;
+  padding: 14px 26px;
+  font-family: var(--font-mono);
+  font-size: 26px;
+}
+.gh-search {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-rows: auto auto;
+  gap: 18px;
+  align-content: center;
+}
+.gh-search-box {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border: 1px solid var(--accent);
+  border-radius: 12px;
+  background: var(--surface);
+  padding: 16px 22px;
+}
+.gh-search-box span {
+  font-family: var(--font-mono);
+  font-size: 30px;
+  color: var(--text);
+}
+.gh-search-box i {
+  width: 20px;
+  height: 20px;
+  border: 3px solid var(--text-mute);
+  border-radius: 50%;
+  display: block;
+  position: relative;
+}
+.gh-hit {
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  background: var(--surface-2);
+  padding: 18px 22px;
+}
+.gh-hit b {
+  font-family: var(--font-mono);
+  font-size: 25px;
+  color: var(--accent);
+  display: block;
+}
+.gh-hit p {
+  margin: 10px 0 0;
+  font-size: 23px;
+  line-height: 1.5;
+  color: var(--text-2);
+}
+.gh-search-main {
+  display: grid;
+  grid-template-columns: 400px 1fr;
+  gap: 22px;
+  align-items: center;
+  min-height: 0;
+}
+.gh-mag2 {
+  width: 400px;
+  height: 400px;
+}
+
+/* ── 07 for-you ───────────────────────────────────────────────────── */
+.gh-foryou .viz-dim {
+  opacity: 0.72;
+}
+
+/* ── 08 verdict ───────────────────────────────────────────────────── */
+.gh-end {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-rows: 1fr auto;
+  gap: 16px;
+  align-content: center;
+}
+.gh-og {
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--surface);
+}
+.gh-og img {
+  width: 100%;
+  display: block;
+}
+
+/* 06 第二拍：读整本 vs 读一节 */
+.gh-compare {
+  display: grid;
+  gap: 12px;
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  background: var(--surface);
+  padding: 18px 22px;
+}
+.gh-compare-row {
+  display: grid;
+  grid-template-columns: 120px 1fr 90px;
+  align-items: center;
+  gap: 14px;
+}
+.gh-compare-row span {
+  font-size: 23px;
+  color: var(--text-mute);
+}
+.gh-compare-row b {
+  font-family: var(--font-mono);
+  font-size: 23px;
+  text-align: right;
+  color: var(--text-2);
+}
+.gh-compare-bar {
+  height: 18px;
+  border-radius: 999px;
+  background: var(--surface-3);
+  position: relative;
+}
+.gh-compare-bar::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  border-radius: 999px;
+}
+.gh-compare-bar.full::after {
+  width: 100%;
+  background: rgba(145, 152, 161, 0.5);
+}
+.gh-compare-bar.one::after {
+  width: 7%;
+  background: var(--accent);
+}

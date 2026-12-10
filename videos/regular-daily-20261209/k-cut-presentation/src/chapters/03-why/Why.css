@@ -1,0 +1,52 @@
+.wy-top { flex-direction: column; align-items: flex-start; gap: 10px; }
+.wy-h2 { font-family: var(--font-display-cn); font-size: 66px; font-weight: 900; line-height: 1.12; }
+.wy-em { color: var(--accent); }
+
+.wy-main {
+  width: 100%;
+  height: 100%;
+  justify-items: stretch;
+  align-content: center;
+  gap: 34px;
+}
+.wy-main > * { width: 100%; }
+
+.wy-rail-wrap { position: relative; width: 100%; height: 470px; }
+.wy-rail-wrap svg { width: 100%; height: 100%; display: block; }
+.wy-rail-wrap .viz-dim { opacity: 0.25; }
+
+.wy-dark {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 33%;
+  height: 100%;
+  background: color-mix(in srgb, var(--text) 7%, transparent);
+  border-right: 4px solid var(--accent);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  pointer-events: none;
+}
+.wy-dark-num {
+  font-family: var(--font-display-en);
+  font-size: 96px;
+  font-weight: 900;
+  color: var(--accent);
+  line-height: 1;
+}
+.wy-dark-unit { font-size: 28px; color: var(--text-2); letter-spacing: 1px; }
+
+.wy-param {
+  display: flex;
+  align-items: baseline;
+  gap: 18px;
+  padding: 24px 32px;
+  border: 3px solid var(--rule);
+  border-radius: 18px;
+  background: var(--surface);
+}
+.wy-param-key { font-family: var(--font-display-cn); font-size: 40px; font-weight: 900; color: var(--accent); }
+.wy-param-val { font-size: 31px; color: var(--text-2); line-height: 1.35; }

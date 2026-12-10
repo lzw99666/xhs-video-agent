@@ -1,0 +1,86 @@
+[
+  {
+    "chapter": "hook",
+    "step": 1,
+    "text": "你把一份两百页的文档丢给 AI，问它第三章讲了什么。它答得很顺，页码和条款，全是编的。",
+    "audio": "hook/1.mp3"
+  },
+  {
+    "chapter": "hook",
+    "step": 2,
+    "text": "有个开源项目专治这个，叫 Skill Seekers，一万五千星。它干的第一件事，不是让 AI 记住，是先给文档编成一本有目录的书。",
+    "audio": "hook/2.mp3"
+  },
+  {
+    "chapter": "what",
+    "step": 1,
+    "text": "不管文档还是网页，它都会拆成一个个小文件，前面放一份总目录。AI 先看目录，问哪章翻哪章，不用全塞进去。",
+    "audio": "what/1.mp3"
+  },
+  {
+    "chapter": "what",
+    "step": 2,
+    "text": "能抓的不只是网页。官网文档、GitHub、PDF、Word、PPT、视频、Notion，都行；一共十八种来源，一条命令一种。",
+    "audio": "what/2.mp3"
+  },
+  {
+    "chapter": "install",
+    "step": 1,
+    "text": "想试就装，三步：pip install skill-seekers，create 建库，package 打包，打成一个 zip，直接装进 Claude、Cursor，一共支持十九种。",
+    "audio": "install/1.mp3"
+  },
+  {
+    "chapter": "tree",
+    "step": 1,
+    "text": "说回仓库本身：三千三百多项文件，最多的是 docs 文档目录，两千两百多项，中文文档单独一个目录。",
+    "audio": "tree/1.mp3"
+  },
+  {
+    "chapter": "tree",
+    "step": 2,
+    "text": "除了 docs，三个目录值得记：src 放抓取和打包的代码，分了十六个包；configs 是十二份现成配置；tests 三百八十四项，是它的底气。",
+    "audio": "tree/2.mp3"
+  },
+  {
+    "chapter": "skill1",
+    "step": 1,
+    "text": "仓库大，是因为它真干活。抓代码不是复制粘贴：拆成结构，认得出函数和类，还能认出常见的设计模式，比如单例、工厂。",
+    "audio": "skill1/1.mp3"
+  },
+  {
+    "chapter": "skill1",
+    "step": 2,
+    "text": "抓完还不算完，先打分，满分十分。线你自己定，比如七分，低于线的先别用。这条比吹抓了多少页实在。",
+    "audio": "skill1/2.mp3"
+  },
+  {
+    "chapter": "skill23",
+    "step": 1,
+    "text": "分数够了才谈导出。一次准备，能导出二十二种目标：Claude 技能包、LangChain 文档块、向量库切片。",
+    "audio": "skill23/1.mp3"
+  },
+  {
+    "chapter": "skill23",
+    "step": 2,
+    "text": "还有个参数，index，它给资料建一份关键词表。AI 先搜词、定位到文件，再读那一页。省的是读偏的概率。",
+    "audio": "skill23/2.mp3"
+  },
+  {
+    "chapter": "foryou",
+    "step": 1,
+    "text": "那它适合谁？该装：有内部文档、课程视频，还会被反复问的人。别装：只问一次、不想碰命令行。",
+    "audio": "foryou/1.mp3"
+  },
+  {
+    "chapter": "verdict",
+    "step": 1,
+    "text": "回到开头。AI 答得编，不是它笨，是你丢给它的不是书，是一堆碎片。",
+    "audio": "verdict/1.mp3"
+  },
+  {
+    "chapter": "verdict",
+    "step": 2,
+    "text": "去 GitHub 搜 Skill Seekers。今晚挑一份最熟的 PDF，跑一次 create，看它编出来的目录。",
+    "audio": "verdict/2.mp3"
+  }
+]

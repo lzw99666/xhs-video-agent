@@ -1,0 +1,347 @@
+.sy.evidence .band-top {
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  gap: 6px;
+}
+.sy-e-h2 {
+  font-family: var(--font-display-cn);
+  font-size: 68px;
+  line-height: 1.05;
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+.sy-e-h2 em {
+  font-style: normal;
+  color: var(--accent);
+}
+
+/* 拍 3：论文摘要 + 三步实验设计 */
+.sy-ev-design {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 26px;
+  align-items: stretch;
+}
+.sy-shot--paper {
+  margin: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+}
+.sy-shot--paper img {
+  width: 100%;
+  height: auto;
+  max-height: 100%;
+  object-fit: contain;
+  border-radius: 16px;
+  border: 3px solid var(--rule);
+  background: var(--surface);
+}
+.sy-design-steps {
+  height: 100%;
+  width: 100%;
+  max-height: 100%;
+}
+
+/* 拍 4：柱状图 + 98% 卡 */
+.sy-ev-bars {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.sy-bars {
+  flex: 1 1 auto;
+  width: 100%;
+  min-height: 0;
+}
+.sy-98 {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  padding: 16px 28px;
+  border-radius: 22px;
+  background: var(--accent-soft);
+  border: 3px solid var(--accent);
+}
+.sy-98-n {
+  font-family: var(--font-display-cn);
+  font-size: 84px;
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1;
+}
+.sy-98-k {
+  font-family: var(--font-display-cn);
+  font-size: 30px;
+  line-height: 1.3;
+  color: var(--text);
+}
+.sy-98-k b {
+  color: var(--accent);
+}
+
+/* 拍 5：方向 */
+.sy-ev-dir {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 26px;
+  align-items: center;
+}
+.sy-pipe {
+  width: 100%;
+  height: 100%;
+  max-height: 100%;
+}
+.sy-dir-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.sy-dcard {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  padding: 18px 24px;
+  border-radius: 20px;
+  background: var(--surface-3);
+  border: 3px solid var(--rule);
+  opacity: 0.62;
+}
+.sy-dcard--on {
+  opacity: 1;
+  background: var(--surface);
+  border-color: var(--accent);
+}
+.sy-dk {
+  font-family: var(--font-display-cn);
+  font-size: 34px;
+  color: var(--text);
+}
+.sy-dv {
+  font-family: var(--font-display-cn);
+  font-size: 30px;
+  color: var(--text-mute);
+}
+.sy-dcard--on .sy-dv {
+  color: var(--accent);
+  font-weight: 700;
+}
+.sy-dnote {
+  font-family: var(--font-display-cn);
+  font-size: 26px;
+  line-height: 1.35;
+  color: var(--text-mute);
+  padding-left: 4px;
+}
+
+.sy-paper-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 14px;
+  min-height: 0;
+}
+.sy-paper-strip {
+  margin: 0;
+}
+.sy-paper-strip img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 3px solid var(--rule);
+  background: var(--surface);
+}
+.sy-paper-doc {
+  height: 42%;
+  width: 100%;
+  min-height: 0;
+}
+.sy-paper-doc.viz {
+  height: 42%;
+}
+
+.sy-ev-design {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  height: 100%;
+}
+.sy-paper-strip {
+  position: relative;
+  margin: 0;
+  flex: 0 0 auto;
+}
+.sy-paper-strip img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 3px solid var(--rule);
+  background: var(--surface);
+}
+.sy-paper-mag {
+  position: absolute;
+  right: 12px;
+  bottom: -22px;
+  width: 120px;
+  height: auto;
+}
+.sy-steps {
+  flex: 1 1 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 16px;
+  min-height: 0;
+}
+.sy-step {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8px;
+  padding: 20px;
+  border-radius: 20px;
+  background: var(--surface-3);
+  border: 3px solid var(--rule);
+  opacity: 0.72;
+}
+.sy-step--on {
+  opacity: 1;
+  background: var(--surface);
+  border-color: var(--accent);
+}
+.sy-step-n {
+  font-family: var(--font-mono);
+  font-size: 26px;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+}
+.sy-step-t {
+  font-family: var(--font-display-cn);
+  font-size: 40px;
+  line-height: 1.15;
+  color: var(--text);
+}
+.sy-step-d {
+  font-family: var(--font-display-cn);
+  font-size: 24px;
+  line-height: 1.35;
+  color: var(--text-mute);
+}
+
+.sy-step {
+  justify-content: flex-start;
+}
+.sy-step-d {
+  margin-top: auto;
+}
+.sy-step-mag {
+  width: 78%;
+  height: auto;
+  margin: 6px auto 0;
+}
+
+/* 两栏：左侧整页摘要，右侧三步竖排 */
+.sy-ev-design {
+  display: grid;
+  grid-template-columns: 1.18fr 1fr;
+  gap: 24px;
+  align-items: center;
+}
+.sy-paper-strip {
+  position: relative;
+  margin: 0;
+}
+.sy-paper-strip img {
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  border: 3px solid var(--rule);
+  background: var(--surface);
+}
+.sy-paper-mag {
+  position: absolute;
+  right: -18px;
+  bottom: -20px;
+  width: 108px;
+  height: auto;
+}
+.sy-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-height: 0;
+  height: auto;
+}
+.sy-step {
+  padding: 18px 20px;
+  min-height: 0;
+  justify-content: flex-start;
+  gap: 6px;
+}
+.sy-step-t {
+  font-size: 34px;
+}
+.sy-step-d {
+  margin-top: 0;
+  font-size: 23px;
+}
+.sy-step-mag {
+  display: none;
+}
+
+/* 最终：关键句通栏 + 三张横排卡（高度固定，避免中部空洞） */
+.sy-ev-design {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 22px;
+  height: 100%;
+}
+.sy-paper-strip img {
+  border-radius: 12px;
+}
+.sy-paper-mag {
+  right: 6px;
+  bottom: -26px;
+  width: 96px;
+}
+.sy-steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  height: 440px;
+}
+.sy-step {
+  padding: 24px;
+  justify-content: flex-start;
+  gap: 10px;
+}
+.sy-step-n {
+  font-size: 30px;
+}
+.sy-step-t {
+  font-size: 42px;
+}
+.sy-step-d {
+  margin-top: auto;
+  font-size: 24px;
+}
+
+.sy-steps {
+  flex: 0 0 auto;
+}
+.sy-step-mag {
+  display: block;
+  width: 62%;
+  height: auto;
+  margin: 8px auto 0;
+}

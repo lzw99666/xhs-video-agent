@@ -1,0 +1,12 @@
+.qcl-scene .qcl-h2 {
+  font-family: var(--font-display-cn);
+  font-size: 96px;
+  line-height: 1.08;
+  margin: 14px 0 0;
+}
+.qcl-scene .qcl-h2-sm { font-size: 76px; }
+.qcl-scene .qcl-h2 em {
+  font-family: var(--font-display-en);
+  font-style: italic;
+  color: var(--accent);
+}

@@ -1,0 +1,128 @@
+[
+ {
+  "step_id": "hook:1",
+  "chapter": "hook",
+  "step": 1,
+  "start_ms": 0,
+  "dur_ms": 6136,
+  "text": "浏览器自己打开，填完表，点了提交，还截了图。写这段代码的，是 AI。",
+  "est_s": 6.14
+ },
+ {
+  "step_id": "hook:2",
+  "chapter": "hook",
+  "step": 2,
+  "start_ms": 6136,
+  "dur_ms": 6136,
+  "text": "以前它只会写，不会跑。你手上那些活——点后台、导表格、截图——它接不了。",
+  "est_s": 6.14
+ },
+ {
+  "step_id": "what:1",
+  "chapter": "what",
+  "step": 1,
+  "start_ms": 12272,
+  "dur_ms": 9545,
+  "text": "工具叫 playwright-skill，补的就是这一段：一份说明管怎么想，一个执行器管真跑。",
+  "est_s": 9.54
+ },
+ {
+  "step_id": "what:2",
+  "chapter": "what",
+  "step": 2,
+  "start_ms": 21817,
+  "dur_ms": 8182,
+  "text": "说明叫 SKILL.md，两百一十五行。进网页先探本机服务、再写、跑完核对，都写在这。",
+  "est_s": 8.18
+ },
+ {
+  "step_id": "install:1",
+  "chapter": "install",
+  "step": 1,
+  "start_ms": 29999,
+  "dur_ms": 13864,
+  "text": "那先用上它，两步：一条 npx skills add，后面跟仓库名；再跑 npm run setup，它会把浏览器内核一起装好。Node 要二十以上。",
+  "est_s": 13.86
+ },
+ {
+  "step_id": "tree:1",
+  "chapter": "tree",
+  "step": 1,
+  "start_ms": 43863,
+  "dur_ms": 12045,
+  "text": "仓库三十三个文件，二十四项是配置、测试和文档；真代码只在 skills 里那九项；干活的是四样：说明、执行器、接口手册、小工具。",
+  "est_s": 12.04
+ },
+ {
+  "step_id": "tree:2",
+  "chapter": "tree",
+  "step": 2,
+  "start_ms": 55908,
+  "dur_ms": 10227,
+  "text": "说明两百一十五行；执行器 run.js 九十六行；手册十六 KB，要用才读；一组小工具管截图、关弹窗、敲端口。",
+  "est_s": 10.23
+ },
+ {
+  "step_id": "skill1:1",
+  "chapter": "skill1",
+  "step": 1,
+  "start_ms": 66135,
+  "dur_ms": 9545,
+  "text": "所以规矩都写在说明里，一共三条：第一条：别按坐标找，按人看得见的东西找——按钮上的字、输入框的标签。",
+  "est_s": 9.54
+ },
+ {
+  "step_id": "skill1:2",
+  "chapter": "skill1",
+  "step": 2,
+  "start_ms": 75680,
+  "dur_ms": 15909,
+  "text": "Playwright 是做浏览器自动化的库，官方文档也这么建议：按角色找、按标签找——按钮就是按钮，标题就是标题。字还在，脚本就还能跑；元素什么时候来，也交给它等。",
+  "est_s": 15.91
+ },
+ {
+  "step_id": "skill23:1",
+  "chapter": "skill23",
+  "step": 1,
+  "start_ms": 91589,
+  "dur_ms": 10227,
+  "text": "第二条：先看你在跑什么。默认敲十扇门，就是十个常用端口，每个等半秒，敲到就用；一个都没开，它会问你要地址。",
+  "est_s": 10.23
+ },
+ {
+  "step_id": "skill23:2",
+  "chapter": "skill23",
+  "step": 2,
+  "start_ms": 101816,
+  "dur_ms": 7955,
+  "text": "第三条：跑得起来才算数。脚本统一走那个执行器；默认开着可见浏览器，你能看着它点。",
+  "est_s": 7.96
+ },
+ {
+  "step_id": "foryou:1",
+  "chapter": "foryou",
+  "step": 1,
+  "start_ms": 109771,
+  "dur_ms": 9545,
+  "text": "什么时候用它？要留下脚本的活，每天点一遍后台、批量截图、回归测试。只点两下看看，微软官方那个更轻。",
+  "est_s": 9.54
+ },
+ {
+  "step_id": "verdict:1",
+  "chapter": "verdict",
+  "step": 1,
+  "start_ms": 119316,
+  "dur_ms": 7727,
+  "text": "它没让 AI 变聪明，只是让手能落地。会写不等于会跑，中间差的就是这一层：执行器。",
+  "est_s": 7.73
+ },
+ {
+  "step_id": "verdict:2",
+  "chapter": "verdict",
+  "step": 2,
+  "start_ms": 127043,
+  "dur_ms": 12955,
+  "text": "今天一件事：把每天手动点的那页交给它，说一句，帮我点一遍，截图给我。开头那个自己动起来的浏览器，就是你明天的工作台，今天就能换上。",
+  "est_s": 12.96
+ }
+]

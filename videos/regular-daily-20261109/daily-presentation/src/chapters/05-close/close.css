@@ -1,0 +1,45 @@
+/* 05 · 回到那三张报价单 —— 类前缀 z9- */
+.z9-top {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.z9-kick {
+  font-family: var(--font-mono);
+  font-size: 24px;
+  letter-spacing: 0.16em;
+  color: var(--text-mute);
+}
+
+.z9-h2 {
+  margin: 0;
+  font-family: var(--font-display-cn);
+  font-size: 78px;
+  line-height: 1.14;
+  color: var(--text);
+}
+
+.z9 em {
+  font-style: normal;
+  color: var(--accent);
+}
+
+.z9-stack {
+  height: 100%;
+  width: 96%;
+  margin: 0 auto;
+}
+
+.z9-foot {
+  justify-content: space-between;
+  font-size: 25px;
+  color: var(--text-mute);
+}
+
+.z9-src {
+  font-family: var(--font-mono);
+  font-size: 21px;
+  color: var(--text-faint);
+}

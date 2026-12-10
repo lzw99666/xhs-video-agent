@@ -1,0 +1,50 @@
+[
+  {
+    "chapter": "hook",
+    "step": 1,
+    "text": "一天之内，五千台开发机里，多了一把别人的钥匙。",
+    "audio": "hook/1.mp3"
+  },
+  {
+    "chapter": "hook",
+    "step": 2,
+    "text": "不是 Anthropic 做的，是 Cursor 货架被改过的 2.1.313。",
+    "audio": "hook/2.mp3"
+  },
+  {
+    "chapter": "mech",
+    "step": 1,
+    "text": "SSH 名单就是允许谁免密进门的名单，它加了一把。",
+    "audio": "mech/1.mp3"
+  },
+  {
+    "chapter": "mech",
+    "step": 2,
+    "text": "再装个开机自启，每六十秒重连。",
+    "audio": "mech/2.mp3"
+  },
+  {
+    "chapter": "risk",
+    "step": 1,
+    "text": "好消息：开 SSH 要管理员权限，多数机器失败了。",
+    "audio": "risk/1.mp3"
+  },
+  {
+    "chapter": "risk",
+    "step": 2,
+    "text": "可失败不等于干净：钥匙和自启还在，卸载也删不掉。",
+    "audio": "risk/2.mp3"
+  },
+  {
+    "chapter": "fix",
+    "step": 1,
+    "text": "十秒自查：名单里有没有 svc-telemetry。",
+    "audio": "fix/1.mp3"
+  },
+  {
+    "chapter": "fix",
+    "step": 2,
+    "text": "有就修复脚本换凭据；没有，升到 2.1.314。改的不是 Anthropic，是货架。",
+    "audio": "fix/2.mp3"
+  }
+]

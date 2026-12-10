@@ -1,0 +1,13 @@
+.qac-scene .qac-h2 {
+  font-family: var(--font-display-cn);
+  font-size: 92px;
+  line-height: 1.08;
+  margin: 14px 0 0;
+}
+.qac-scene .qac-h2-sm { font-size: 76px; }
+.qac-scene .qac-h2 em {
+  font-family: var(--font-display-en);
+  font-style: italic;
+  color: var(--accent);
+}
+.qac-scene .viz-fill > svg { width: 100%; height: 100%; }

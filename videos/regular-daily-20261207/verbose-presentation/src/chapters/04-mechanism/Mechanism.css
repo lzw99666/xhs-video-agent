@@ -1,0 +1,71 @@
+.mc-top { flex-direction: column; align-items: flex-start; gap: 12px; }
+.mc-h2 {
+  font-family: var(--font-display-cn);
+  font-size: 72px;
+  font-weight: 900;
+  line-height: 1.12;
+}
+.mc-em { color: var(--accent); }
+.mc-arrow { color: var(--accent); font-size: 60px; }
+
+.mc-main {
+  width: 100%;
+  display: grid;
+  grid-template-rows: auto auto auto;
+  gap: 24px;
+  align-content: center;
+}
+.mc-judge {
+  display: flex;
+  align-items: baseline;
+  gap: 20px;
+  padding: 20px 30px;
+  border-radius: 20px;
+  background: var(--accent-soft);
+  border: 2px solid var(--accent-glow);
+}
+.mc-judge-badge {
+  font-size: 52px;
+  font-weight: 900;
+  color: var(--accent);
+  font-family: var(--font-display-cn);
+}
+.mc-judge-sub { font-size: 30px; color: var(--text-2); }
+.mc-cards { width: 100%; height: 430px; overflow: hidden; }
+.mc-cards svg { height: 100%; width: auto; display: block; margin: 0 auto; }
+.mc-hint {
+  font-size: 34px;
+  font-weight: 800;
+  color: var(--text-2);
+  padding: 18px 24px;
+  border-radius: 16px;
+  background: var(--surface);
+  border: 2px solid var(--rule);
+}
+
+.mc-bars { width: 100%; height: 520px; }
+.mc-bars svg { width: 100%; height: 100%; }
+.mc-ruler { display: flex; align-items: center; gap: 20px; }
+.mc-ruler-line {
+  flex: 1;
+  height: 6px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, var(--accent) 0%, var(--accent) 30%, var(--rule) 30%, var(--rule) 100%);
+}
+.mc-ruler-cap { font-size: 32px; color: var(--text-2); font-weight: 700; }
+
+.mc-shot {
+  margin: 0;
+  background: #fff;
+  border: 2px solid var(--rule);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: var(--card-shadow);
+}
+.mc-shot img { display: block; width: 100%; height: auto; }
+.mc-shot figcaption { padding: 12px 18px; color: var(--text-mute); background: var(--surface); }
+.mc-loop { width: 100%; height: 360px; }
+.mc-loop svg { width: 100%; height: 100%; }
+
+.mc-main { justify-items: stretch; }
+.mc-main > * { width: 100%; }
